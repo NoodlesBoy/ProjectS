@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s10_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "f",
+"speaker": "F",
+"text": "Chiếc rương linh kiện trong tiệm đã mở rồi kìa Sam! Trong đó có bộ giáp tay hoàn chỉnh và mảnh Galaxy S10!"
+}, {
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Chúc mừng Sam! Wireless Power Share đã kích hoạt hồi máu tự động mặc định và bộ giáp LV2 của cậu đã hoàn thiện toàn bộ!"
+}])

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/wave_data.gd" id="1_wd"]
+
+[resource]
+script = ExtResource("1_wd")
+mission_id = "s7"
+wave_index = 2
+start_time = 48.0
+end_time = 96.0
+spawn_interval = 0.82
+max_active = 36
+enemy_weights = {
+"enemy_tra_su_bee": 0.26,
+"enemy_tra_su_mosquito": 0.37,
+"enemy_tra_su_snake": 0.37
+}

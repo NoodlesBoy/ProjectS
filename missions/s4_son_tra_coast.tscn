@@ -1,0 +1,44 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://missions/s4_son_tra_coast.gd" id="1_s4st"]
+
+[node name="S4SonTraCoast" type="Node2D"]
+script = ExtResource("1_s4st")
+
+[node name="World" type="Node2D" parent="."]
+
+[node name="FloorTileMap" type="TileMapLayer" parent="World"]
+z_index = -10
+
+[node name="WallTileMap" type="TileMapLayer" parent="World"]
+
+[node name="Obstacles" type="Node2D" parent="World"]
+
+[node name="Pickups" type="Node2D" parent="World"]
+
+[node name="Enemies" type="Node2D" parent="World"]
+y_sort_enabled = true
+
+[node name="Actors" type="Node2D" parent="World"]
+y_sort_enabled = true
+
+[node name="Effects" type="Node2D" parent="World"]
+z_index = 5
+
+[node name="ColorFilterLayer" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="ColorOverlay" type="ColorRect" parent="ColorFilterLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 1)
+
+[node name="UILayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="ModalLayer" type="CanvasLayer" parent="."]
+layer = 15

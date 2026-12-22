@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_shadow_drone"
+name = "Drone Bóng Tối Đường Hầm"
+role = "runner"
+max_hp = 56.0
+move_speed = 182.0
+contact_damage = 16.0
+knockback_resist = 0.1
+xp_value = 26
+sprite_path = "res://assets/sprites/enemy_shadow_drone.png"
+radius = 14.0
+shoots_projectiles = true
+fire_interval = 2.2
+preferred_range = 220.0
+is_prototype_proposal = false

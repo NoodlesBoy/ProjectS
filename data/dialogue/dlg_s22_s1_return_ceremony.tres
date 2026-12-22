@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s22_s1_return_ceremony"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Viện Nghiên Cứu Hà Nội đây rồi... Hệ thống phục hồi đã chữa lành toàn bộ thương tích và đồng bộ xong Giáp 3 xanh-vàng cùng chuỗi Combo Bắn!"
+}, {
+"portrait": "f",
+"speaker": "F",
+"text": "Bộ giáp mới tuyệt đẹp luôn Sam! Năng lượng S22 cũng mở được chiếc rương ẩn ở S20 nữa đấy — giờ thì tiến thẳng tới Chợ Bến Thành S23 thôi!"
+}])

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlgs5v"]
+
+[resource]
+script = ExtResource("1_dlgs5v")
+id = "dlg_s5_dragon_bridge_victory"
+is_canon = false
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Thủ Lĩnh Cầu Rồng đã bị đánh bại và Giáp thân IP67 đã hoàn thiện! Toàn bộ khu vực Đà Nẵng đã thông suốt!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Hệ thống ổn định hoàn toàn. Điểm đến tiếp theo: Miền Tây."
+}])

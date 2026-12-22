@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_6y7hd"]
+
+[resource]
+script = ExtResource("1_6y7hd")
+id = "perm_s21_s_pen"
+generation_id = "s21"
+name = "Súng Spen"
+item_name = "Di vật của Neo"
+description = "Mở khóa vũ khí Súng S-Pen của Neo và cộng thêm +1.5 giáp bảo vệ."
+category = "weapon"
+stat_modifiers = {
+"armor_flat": 1.5,
+"unlock_weapon_s_pen": 1.0
+}
+is_canon = true
+notes = "Đã chốt S21: mở khóa Súng S-Pen từ di vật của Neo và +1.5 giáp."

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_t68er"]
+
+[resource]
+script = ExtResource("1_t68er")
+id = "s3"
+index = 3
+code = "S3"
+region_name = "Bãi biển / Đà Nẵng"
+feature_name = "S-Beam"
+permanent_upgrade_id = "perm_s3_s_beam"
+permanent_upgrade_name = "S-Beam — Mở khóa gươm"
+permanent_upgrade_desc = "Mở khóa vũ khí Gươm S-Beam từ chặng S3 trở đi."
+suggested_item = "Gươm S-Beam"
+is_playable_in_build = true
+notes = "Đã chốt (Vũ khí mở từ S3)"

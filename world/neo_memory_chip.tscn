@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://world/neo_memory_chip.gd" id="1_chip"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_chip"]
+radius = 28.0
+
+[node name="NeoMemoryChip" type="Area2D"]
+collision_layer = 64
+collision_mask = 2
+script = ExtResource("1_chip")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_chip")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 4
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="ChipBody" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.16, 0.24, 0.42, 1)
+polygon = PackedVector2Array(-14, -14, 14, -14, 14, 14, -14, 14)
+
+[node name="CyanCore" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.28, 0.96, 1, 1)
+polygon = PackedVector2Array(-7, -7, 7, -7, 7, 7, -7, 7)

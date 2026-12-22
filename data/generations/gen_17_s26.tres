@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_6yeje"]
+
+[resource]
+script = ExtResource("1_6yeje")
+id = "s26"
+index = 17
+code = "S26"
+region_name = "Hang ổ của iPhone"
+feature_name = "Privacy Display"
+permanent_upgrade_id = "perm_s26_privacy_display"
+permanent_upgrade_name = "Privacy Display — Bộ Đệm Pha Ngắn"
+permanent_upgrade_desc = "Tích hợp vĩnh viễn Bộ Đệm Pha Ngắn: +0.45 giây bất tử sau khi trúng đòn, tránh bị sốc sát thương."
+suggested_item = "Bộ Đệm Pha Ngắn"
+is_playable_in_build = true
+is_item_canon = true
+notes = "S26: Hang ổ IP, nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn (+0.45s i-frames) và cổng chòm sao Orion."

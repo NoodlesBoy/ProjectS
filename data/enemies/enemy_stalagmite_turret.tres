@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_stalagmite_turret"
+name = "Tháp Nhũ Đá Bắn Tia"
+role = "ranged"
+max_hp = 68.0
+move_speed = 68.0
+contact_damage = 13.0
+knockback_resist = 0.35
+xp_value = 25
+sprite_path = "res://assets/sprites/enemy_stalagmite_turret.png"
+radius = 17.0
+shoots_projectiles = true
+fire_interval = 2.05
+preferred_range = 250.0
+is_prototype_proposal = false

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s21_tunnel_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Đường hầm này tối mịt... nhưng ở cuối đường hầm đã thấy ánh đèn của tòa tháp Bitexco rồi."
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Cẩn thận nhé Sam... Đây chính là cột mốc S21 trong lời tiên tri của HTC. Cảm giác có trận phục kích lớn ngay ngoài cửa hầm!"
+}, {
+"portrait": "f",
+"speaker": "F",
+"text": "Dù có gì ngoài kia, tụi mình sẽ cùng nhau xông qua!"
+}])

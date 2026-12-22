@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_1t2yt"]
+
+[resource]
+script = ExtResource("1_1t2yt")
+id = "s2"
+index = 2
+code = "S2"
+region_name = "Viện Nghiên Cứu Hà Nội"
+feature_name = "Thiết kế mỏng"
+permanent_upgrade_id = "perm_s2_slim_design"
+permanent_upgrade_name = "Thiết kế mỏng — Tăng tốc độ di chuyển"
+permanent_upgrade_desc = "Giảm khối lượng khung giáp, tăng tốc độ di chuyển cơ bản của Sam."
+suggested_item = "Giáp chân"
+is_playable_in_build = true
+notes = "Đã chốt (Kết chặng R&D + Boss Neo ở Giai đoạn 2)"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/weapon_data.gd" id="1_v0am2"]
+
+[resource]
+script = ExtResource("1_v0am2")
+id = "weapon_s_beam"
+name = "Gươm S-Beam"
+base_damage = 36.0
+cooldown = 0.8
+range_px = 104.0
+arc_deg = 135.0
+knockback = 180.0
+icon_path = "res://assets/icons/weapon_s_beam.png"
+required_permanent_upgrade_id = "perm_s3_s_beam"
+notes = "Chỉ mở từ mốc S3 (perm_s3_s_beam); thông số tạm."

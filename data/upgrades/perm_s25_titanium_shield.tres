@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_un65o"]
+
+[resource]
+script = ExtResource("1_un65o")
+id = "perm_s25_titanium_shield"
+generation_id = "s25"
+name = "Khiên nâng cấp"
+item_name = "Khiên kim loại"
+description = "Nâng cấp khiên Titanium (+3.0 giáp, +40 HP tối đa) giảm 50% sát thương đòn Boss mỗi 5 giây."
+category = "defense"
+stat_modifiers = {
+"armor_flat": 3.0,
+"max_hp_flat": 40.0,
+"titanium_shield": 1.0
+}
+is_canon = true
+notes = "Đã chốt S25: Khung viền Titanium, +3.0 giáp, +40 HP và giảm 50% sát thương Boss."

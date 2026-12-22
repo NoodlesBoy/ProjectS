@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s6_mekong_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Cuối cùng cũng có một nơi để nghỉ ngơi... Bờ sông nước Miền Tây với ghe trái cây và cò trắng thật yên bình."
+}, {
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Cẩn thận đấy Sam! Phía trước có lũ chuột đồng và rắn nước đang lao tới. Hãy vừa đánh vừa lần theo các cầu gỗ, ván nổi và thuyền thúng để tìm chiếc thuyền chài qua sông nhé!"
+}])

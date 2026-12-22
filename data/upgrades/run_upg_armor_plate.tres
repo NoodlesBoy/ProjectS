@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_dxa45"]
+
+[resource]
+script = ExtResource("1_dxa45")
+id = "upg_armor_plate"
+name = "Tấm Giáp Phụ"
+description_template = "+20 HP tối đa, hồi 20 HP ngay lập tức & +2 giảm sát thương."
+icon_path = "res://assets/icons/upg_armor.png"
+max_level = 4
+category = "defense"
+rarity = 0
+effects_per_level = {
+"armor_flat": 2.0,
+"instant_heal": 20.0,
+"max_hp_flat": 20.0
+}

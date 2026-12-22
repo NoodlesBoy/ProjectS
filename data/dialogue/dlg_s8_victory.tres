@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s8_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Làm tốt lắm Sam! Mảnh Galaxy S8 đã về tay và tầm nhìn Màn Hình Vô Cực đã cố định vĩnh viễn."
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Ký ức vẫn còn mơ hồ, nhưng tôi chắc chắn câu trả lời nằm tại Chợ Điện Tử phía trước."
+}])

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_thm"]
+
+[resource]
+script = ExtResource("1_thm")
+id = "upg_thermal_core"
+name = "Lõi Nhiệt Quá Tải"
+description_template = "Thả lõi pin quá nhiệt tạo vùng plasma thiêu đốt mặt đất theo thời gian (tăng số vùng, bán kính & sát thương mỗi cấp)."
+icon_path = "res://assets/icons/upg_thermal_core.png"
+max_level = 5
+category = "weapon"
+rarity = 2
+effects_per_level = {
+"thermal_core_level": 1.0
+}

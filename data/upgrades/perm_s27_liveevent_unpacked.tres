@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_s27p"]
+
+[resource]
+script = ExtResource("1_s27p")
+id = "perm_s27_liveevent_unpacked"
+generation_id = "s27"
+name = "mở khóa kỷ nguyên"
+item_name = "Kỷ Nguyên Galaxy Mới"
+description = "Mở khóa Kỷ Nguyên Galaxy Mới: tăng +20% sát thương toàn diện và +50 HP tối đa vĩnh viễn."
+category = "utility"
+stat_modifiers = {
+"damage_pct": 0.2,
+"epoch_unlocked": 1.0,
+"max_hp_flat": 50.0
+}
+is_canon = true
+notes = "Đã chốt S27: LIVEEVENT UNPACKED, mở khóa kỷ nguyên Galaxy Mới (+20% sát thương, +50 HP)."

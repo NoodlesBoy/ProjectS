@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_pulse_turret"
+name = "Tháp Xung Từ Phòng Cũ"
+role = "ranged"
+max_hp = 104.0
+move_speed = 74.0
+contact_damage = 19.0
+knockback_resist = 0.42
+xp_value = 42
+sprite_path = "res://assets/sprites/enemy_pulse_turret.png"
+radius = 18.0
+shoots_projectiles = true
+fire_interval = 1.6
+preferred_range = 290.0
+is_prototype_proposal = false

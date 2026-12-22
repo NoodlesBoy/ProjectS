@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_f8mwh"]
+
+[resource]
+script = ExtResource("1_f8mwh")
+id = "s8"
+index = 8
+code = "S8"
+region_name = "Miền Tây"
+feature_name = "Màn Hình Vô Cực"
+permanent_upgrade_id = "perm_s8_infinity_display"
+permanent_upgrade_name = "Màn Hình Vô Cực — Mở rộng góc nhìn"
+permanent_upgrade_desc = "Mở rộng góc nhìn camera chiến trường (+0.14 zoom out) giúp phát hiện kẻ địch ẩn nấp."
+suggested_item = "AI Input giúp"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S8: Thạch động Hà Tiên, đồng hành Neo, mở rộng FOV và Boss iPhone 8."

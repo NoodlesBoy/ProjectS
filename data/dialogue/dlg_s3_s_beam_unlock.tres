@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlgs3u"]
+
+[resource]
+script = ExtResource("1_dlgs3u")
+id = "dlg_s3_s_beam_unlock"
+is_canon = false
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Tuyệt vời! Năng lượng S-Beam của Galaxy S3 đã đồng bộ thành Gươm S-Beam — từ giờ ngươi có thêm lưỡi kiếm điện tử tầm rộng!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Gươm S-Beam đã kích hoạt. Sóng năng lượng phản hồi rất ổn định — tiến về phía bán đảo Sơn Trà thôi."
+}])

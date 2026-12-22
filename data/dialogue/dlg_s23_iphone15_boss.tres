@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s23_iphone15_boss"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "iphone15",
+"speaker": "iPhone 15",
+"text": "Khung Titanium và cổng mới đã sẵn sàng nghiền nát kẻ mạo danh. Đừng mơ tiến tới hang ổ của chúng ta!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Với Giáp 3 và F nâng cấp bên cạnh, chúng tôi sẽ xuyên phá ngay tại đây!"
+}])

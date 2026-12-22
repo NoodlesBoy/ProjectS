@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_2omgt"]
+
+[resource]
+script = ExtResource("1_2omgt")
+id = "s21"
+index = 12
+code = "S21"
+region_name = "Thành phố về đêm"
+feature_name = "Spen"
+permanent_upgrade_id = "perm_s21_s_pen"
+permanent_upgrade_name = "Súng Spen — Di vật của Neo"
+permanent_upgrade_desc = "Mở khóa vũ khí Súng S-Pen từ di vật của Neo và cộng thêm +1.5 giáp bảo vệ."
+suggested_item = "Di vật của Neo"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S21: Đường hầm tối nhìn thấy Bitexco, phục kích, hy sinh của Neo và KCC/KCD biến mất."

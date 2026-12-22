@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_33vec"]
+
+[resource]
+script = ExtResource("1_33vec")
+id = "s6"
+index = 6
+code = "S6"
+region_name = "Miền Tây"
+feature_name = "Màn Hình Cong"
+permanent_upgrade_id = "perm_s6_curved_display"
+permanent_upgrade_name = "Quét Rộng 360 — Màn hình cong & Gia cố"
+permanent_upgrade_desc = "Mở rộng góc quét cận chiến thành 360°, tăng +2 giáp, +25 HP tối đa và +12% tầm đánh."
+suggested_item = "Kính VR"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S6: Màn Hình Cong, Quét Rộng 360, Kính VR và màn thuyền chợ nổi Miền Tây."

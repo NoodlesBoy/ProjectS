@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_acc"]
+
+[resource]
+script = ExtResource("1_acc")
+id = "upg_accelerator_rail"
+name = "Ray Gia Tốc Từ"
+description_template = "+15% tốc độ tia đạn & tốc độ xoay vệ tinh vi mạch mỗi cấp."
+icon_path = "res://assets/icons/upg_accelerator_rail.png"
+max_level = 4
+category = "offense"
+rarity = 0
+effects_per_level = {
+"projectile_speed_pct": 0.15
+}

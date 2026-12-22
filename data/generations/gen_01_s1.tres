@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_u024k"]
+
+[resource]
+script = ExtResource("1_u024k")
+id = "s1"
+index = 1
+code = "S1"
+region_name = "Viện Nghiên Cứu Hà Nội"
+feature_name = "Super AMOLED"
+permanent_upgrade_id = "perm_s1_super_amoled"
+permanent_upgrade_name = "Super AMOLED — Mở màu thế giới"
+permanent_upgrade_desc = "Khôi phục toàn bộ phổ màu sống động của thế giới vĩnh viễn."
+suggested_item = "Galaxy S1"
+is_playable_in_build = true
+notes = "Đã chốt (Màn S1 Giai đoạn 1)"

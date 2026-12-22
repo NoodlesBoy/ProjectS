@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_pax"]
+
+[resource]
+script = ExtResource("1_pax")
+id = "upg_plasma_axe"
+name = "Rìu Plasma Trọng Lực"
+description_template = "Phóng rìu plasma xoay vòng bay vút lên cao rồi rơi xuyên qua hàng quái (+số rìu & sát thương mỗi cấp)."
+icon_path = "res://assets/icons/upg_plasma_axe.png"
+max_level = 5
+category = "weapon"
+rarity = 2
+effects_per_level = {
+"plasma_axe_level": 1
+}

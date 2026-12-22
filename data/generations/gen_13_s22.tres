@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_4dblb"]
+
+[resource]
+script = ExtResource("1_4dblb")
+id = "s22"
+index = 13
+code = "S22"
+region_name = "Thành phố về đêm"
+feature_name = "Thay giáp, combo bắn"
+permanent_upgrade_id = "perm_s22_armor_combo"
+permanent_upgrade_name = "Đổi thiết kế — Giáp 3 & Combo bắn"
+permanent_upgrade_desc = "Trang bị Giáp LV3 hoàn chỉnh (+3.0 giáp, +12% sát thương) và kích hoạt chuỗi Combo bắn cho Súng S-Pen."
+suggested_item = "Giáp 3"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S22: Nóc Bitexco, Marina, Landmark, mini-boss Xiaomi 13 Ultra và nghi thức Quay về S1."

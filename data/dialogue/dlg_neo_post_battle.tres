@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_uk37q"]
+
+[resource]
+script = ExtResource("1_uk37q")
+id = "dlg_neo_post_battle"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Người cũng mạnh đấy ! Đúng là thời thế loạn lạc, kẻ mạnh như vậy mà phải đi ăn trộm, ăn cắp để kiếm ăn."
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Ta nhắc lại lần nữa, ta không phải kẻ trộm, những đồ này là ta nhặt được và Kiên Cún Con đồng ý cho ta."
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Ồ...Hoá ra ngươi là người quen của Kiên Cún Con, anh em 1 nhà cả. Ta nóng vội rồi, cậu đi qua đi"
+}])

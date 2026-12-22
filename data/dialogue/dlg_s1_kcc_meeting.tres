@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_kcc_m"]
+
+[resource]
+script = ExtResource("1_kcc_m")
+id = "dlg_s1_kcc_meeting"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Thành công rồi, cuối cùng cũng thành công rồi, dự án Project S của chúng ta cũng thành công rồi. Ta sẽ gọi ngươi là Sam"
+}, {
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Chỉ còn 1 bước nữa thôi là hoàn chỉnh rồi, hãy nhặt lấy chiếc màn hình Super AMOLED ở phía kia để nhìn thế giới này màu sắc hơn đi"
+}])

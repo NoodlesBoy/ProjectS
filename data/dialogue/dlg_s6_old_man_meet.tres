@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s6_old_man_meet"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "old_man",
+"speaker": "Ông Lão Chèo Thuyền",
+"text": "2 người có thể giúp ghe của tui qua bên kia không? Lũ Cá Rô Máy, Muỗi Drone, Cóc Pháo và cả con Cá Tra Khổng Lồ đang chặn ngang khúc sông rồi!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Cứ yên tâm bác ơi! Bác lên cầm lái đi, tôi sẽ bước lên boong bảo vệ ghe vượt sông an toàn!"
+}, {
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Sam! Hãy bước lên boong thuyền chài — cứ dọn sạch từng đợt quái là bác lái đò sẽ chèo thuyền tiến thêm một đoạn sang bờ bên kia!"
+}])

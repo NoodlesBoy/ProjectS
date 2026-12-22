@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/weapon_data.gd" id="1_47g7d"]
+
+[resource]
+script = ExtResource("1_47g7d")
+id = "weapon_crowbar"
+name = "Xà Beng bảo trì"
+icon_path = "res://assets/icons/weapon_crowbar.png"
+is_prototype_proposal = false
+notes = "Vũ khí chính đã chốt tại Viện Nghiên Cứu Hà Nội; chỉ số sát thương/hồi chiêu là mặc định prototype."

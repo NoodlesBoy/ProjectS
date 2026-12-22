@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_bu4v4"]
+
+[resource]
+script = ExtResource("1_bu4v4")
+id = "s24"
+index = 15
+code = "S24"
+region_name = "Hang ổ của iPhone"
+feature_name = "Kỷ Nguyên Galaxy AI"
+permanent_upgrade_id = "perm_s24_galaxy_ai_drone"
+permanent_upgrade_name = "Drone Hỗ trợ — Kỷ nguyên Galaxy AI"
+permanent_upgrade_desc = "Mở khóa Drone Galaxy AI bay quanh Sam bắn xung plasma hỗ trợ và đánh dấu mục tiêu (+15% sát thương nhận vào)."
+suggested_item = "Drone hỗ trợ"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S24: Thành phố dẫn vào hang ổ, 2 mini-boss và Galaxy AI dẫn đường độc lập."

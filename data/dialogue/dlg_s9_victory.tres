@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s9_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Cỗ máy Hàn Hồ Quang đã bị phá hủy! Giáp hông Eo 2 / 2 kiếm cùng tính năng Khẩu Độ Kép của S9 đã tăng tốc độ tấn công lên rõ rệt!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Tốc độ ra đòn đã nhanh hơn hẳn. Tiến vào khu Chợ Linh Kiện ngay thôi."
+}])

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_4ni81"]
+
+[resource]
+script = ExtResource("1_4ni81")
+id = "perm_s7_dual_pixel"
+generation_id = "s7"
+name = "Dual Pixel"
+item_name = "AI Input Giúp"
+description = "Tăng +12% tốc độ tấn công, +15% tốc độ di chuyển, +4% tỉ lệ chí mạng và +0.15 giây bất tử sau khi trúng đòn."
+category = "attack_speed"
+stat_modifiers = {
+"attack_speed_pct": 0.12,
+"crit_chance_pct": 0.04,
+"invuln_bonus_sec": 0.15,
+"move_speed_pct": 0.15
+}
+is_canon = true
+notes = "Đã chốt S7: Dual Pixel, +12% tốc độ tấn công, +15% di chuyển, +4% chí mạng và +0.15s bất tử."

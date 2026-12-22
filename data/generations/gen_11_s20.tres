@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_13umv"]
+
+[resource]
+script = ExtResource("1_13umv")
+id = "s20"
+index = 11
+code = "S20"
+region_name = "Chợ điện tử"
+feature_name = "120Hz"
+permanent_upgrade_id = "perm_s20_120hz"
+permanent_upgrade_name = "120Hz — Tăng tốc độ tấn công"
+permanent_upgrade_desc = "Đồng bộ tần số quét 120Hz giúp tăng +15% tốc độ tấn công cho mọi vũ khí."
+suggested_item = "AI Input Giúp"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S20: Phòng nghiên cứu bỏ hoang, hồi phục ký ức, Boss iPhone SE 2020 và rương khóa S22."

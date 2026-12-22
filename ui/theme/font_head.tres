@@ -1,0 +1,10 @@
+[gd_resource type="FontVariation" load_steps=4 format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/ChakraPetch-Bold.ttf" id="1_chakra_bold"]
+[ext_resource type="FontFile" uid="uid://c6bc17h4qqhxo" path="res://assets/fonts/Galmuri11.ttf" id="2_galmuri"]
+[ext_resource type="Font" uid="uid://b2v2lwbxxqiqf" path="res://ui/theme/vietnamese_font.tres" id="3_fallback"]
+
+[resource]
+base_font = ExtResource("1_chakra_bold")
+fallbacks = Array[Font]([ExtResource("2_galmuri"), ExtResource("3_fallback")])
+spacing_glyph = 1

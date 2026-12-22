@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s23_ben_thanh_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "Chợ Bến Thành đêm nay tối đen bất thường... Nhưng đôi cánh nâng cấp của mình và Giáp 3 của cậu đã sẵn sàng rồi, Sam!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Cảm nhận được lõi Galaxy S23 gần đây. Một khi kích hoạt Chiến Thần Bóng Đêm 200MP, bóng tối này sẽ tan biến."
+}])

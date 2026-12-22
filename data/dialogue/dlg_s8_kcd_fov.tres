@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s8_kcd_fov"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "kcd",
+"speaker": "Kiên Côn Đồ",
+"text": "Hai người bị đánh lén liên tục vì góc khuất hang đá đấy! Để ta sửa chữa, bung nẹp và kích hoạt Màn Hình Vô Cực mở rộng góc nhìn cho Sam và Neo!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Tầm nhìn đã mở rộng rõ rệt! Lộ hết lũ quái ẩn trong bóng tối rồi — tiến lên sâu trong hang thôi Neo!"
+}])

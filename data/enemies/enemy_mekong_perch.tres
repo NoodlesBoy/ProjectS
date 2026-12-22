@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_mekong_perch"
+name = "Cá Rô Máy"
+role = "chaser"
+max_hp = 34.0
+move_speed = 74.0
+contact_damage = 8.0
+knockback_resist = 0.05
+xp_value = 14
+sprite_path = "res://assets/sprites/enemy_mekong_perch.png"
+radius = 15.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s27_finale_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "iPhone Duo / iPhone 18 Pro Max đã sụp đổ! Ánh sáng LIVEEVENT UNPACKED đang lan tỏa khắp thế giới..."
+}, {
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "Chúng ta làm được rồi! Kỷ Nguyên Galaxy Mới chính thức bắt đầu!"
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Từ Viện Nghiên Cứu Hà Nội tới sân khấu Unpacked — vinh dự chiến đấu cùng cậu, Sam!"
+}, {
+"portrait": "galaxy_ai",
+"speaker": "Galaxy AI",
+"text": "Chúc mừng toàn đội Chronicles of S! Kỷ Nguyên Galaxy Mới đã mở khóa hoàn toàn!"
+}])

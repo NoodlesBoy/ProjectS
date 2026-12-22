@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_lab_phantom"
+name = "Bóng Ma Phòng Thí Nghiệm"
+role = "runner"
+max_hp = 50.0
+move_speed = 176.0
+contact_damage = 15.0
+knockback_resist = 0.1
+xp_value = 24
+sprite_path = "res://assets/sprites/enemy_lab_phantom.png"
+radius = 14.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

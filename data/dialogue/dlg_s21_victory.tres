@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s21_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Súng S-Pen của Neo... sức mạnh xuyên phá thực sự quá khủng khiếp. Tôi giữ chặt chip ký ức của anh đây rồi, Neo."
+}, {
+"portrait": "f",
+"speaker": "F",
+"text": "Chúng ta mất dấu KCC rồi... nhưng manh mối cho thấy họ có thể đang ở trên nóc các tòa nhà Bitexco, Marina hoặc Landmark. Đi tìm ngay thôi Sam!"
+}])

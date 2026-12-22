@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/wave_data.gd" id="1_s2w1"]
+
+[resource]
+script = ExtResource("1_s2w1")
+mission_id = "s2"
+wave_index = 1
+start_time = 0.0
+end_time = 37.5
+spawn_interval = 1.15
+max_active = 22
+enemy_weights = {
+"enemy_chassis_heavy": 0.25,
+"enemy_drone_chaser": 0.2,
+"enemy_spark_runner": 0.45,
+"enemy_turret_probe": 0.1
+}

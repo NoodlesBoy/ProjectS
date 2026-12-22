@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_mekong_snake"
+name = "Rắn Nước Miền Tây"
+role = "chaser"
+max_hp = 44.0
+move_speed = 108.0
+contact_damage = 11.0
+knockback_resist = 0.12
+xp_value = 18
+sprite_path = "res://assets/sprites/enemy_mekong_snake.png"
+radius = 16.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

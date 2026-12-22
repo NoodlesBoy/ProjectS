@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s23_nightography_unlock"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Chiến Thần Bóng Đêm + 200MP đã kích hoạt! Toàn bộ Chợ Bến Thành đã sáng rực và tỉ lệ chí mạng vừa tăng lên!"
+}, {
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "Ánh sáng đó quét sạch màn đêm luôn rồi! Cẩn thận phía cổng chợ — nguồn áp lực cực mạnh đang tiến tới!"
+}])

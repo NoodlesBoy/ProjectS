@@ -1,0 +1,175 @@
+{
+  "policy_version": 1,
+  "project_name": "Chronicles of S",
+  "zone_precedence": ["C", "B", "A"],
+  "default_unclassified_zone": "B",
+  "zones": {
+    "C": [
+      "project.godot",
+      "default_bus_layout.tres",
+      "export_presets.cfg",
+      "AGENTS.md",
+      "README.md",
+      ".gitignore",
+      ".agents/**",
+      "systems/save/**",
+      "systems/run/**",
+      "systems/i18n/**",
+      "systems/campaign/campaign_progress.gd",
+      "systems/campaign/campaign_progress.gd.uid",
+      "systems/debug/**",
+      "actors/sam/**",
+      "assets/sprites/sam_*",
+      "assets/sprites/weapon_held_*",
+      "assets/sprites/s1_awakening_*",
+      "combat/weapons/crowbar_weapon.gd*",
+      "combat/weapons/s_beam_weapon.gd*",
+      "combat/weapons/s_pen_weapon.gd*",
+      "combat/weapons/galaxy_ai_drone_weapon.gd*",
+      "combat/weapons/tech_arsenal.gd*",
+      "ui/**",
+      "tests/**",
+      "addons/**",
+      "tools/collab/**",
+      "docs/**"
+    ],
+    "B": [
+      "systems/campaign/campaign_catalog.gd",
+      "systems/campaign/campaign_catalog.gd.uid",
+      "systems/campaign/scene_router.gd",
+      "systems/campaign/scene_router.gd.uid",
+      "missions/mission_controller_base.gd",
+      "missions/mission_controller_base.gd.uid",
+      "data/dialogue/*.tres",
+      "data/upgrades/*.tres",
+      "data/weapons/*.tres",
+      "assets/icons/**",
+      "assets/ui/**"
+    ],
+    "A": {
+      "map": [
+        "missions/s*.gd",
+        "missions/s*.gd.uid",
+        "missions/s*.tscn",
+        "data/missions/*.tres",
+        "data/waves/*.tres",
+        "assets/tiles/**",
+        "assets/sprites/prop_*",
+        "assets/sprites/dn_*",
+        "assets/sprites/dn_s5_*",
+        "assets/sprites/dn_vehicle_*",
+        "assets/sprites/rd_*_prop*",
+        "assets/sprites/exit_gate*",
+        "assets/sprites/orion_gate*",
+        "assets/sprites/s1_return_portal*",
+        "world/**"
+      ],
+      "vfx": [
+        "assets/vfx/**",
+        "combat/effects/**",
+        "combat/weapons/neon_vfx_layer.gd*",
+        "combat/weapons/pixelfx_vfx_library.gd*",
+        "systems/vfx/**",
+        "shaders/*.gdshader",
+        "shaders/*.gdshader.uid",
+        "assets/sprites/s_beam_slash*",
+        "assets/sprites/s_pen_slash*",
+        "assets/sprites/neo_slash_wave*",
+        "assets/sprites/dragon_fire_wave*"
+      ],
+      "monster": [
+        "data/enemies/*.tres",
+        "actors/enemies/**",
+        "actors/bosses/**",
+        "assets/sprites/enemy_*",
+        "assets/sprites/boss_*",
+        "assets/sprites/*_sheet.png*"
+      ],
+      "audio": [
+        "assets/audio/**",
+        "systems/audio/audio_manager.gd",
+        "systems/audio/audio_manager.gd.uid"
+      ],
+      "docs": [
+        "assets/ASSET_MANIFEST.md"
+      ]
+    }
+  },
+  "ignored_patterns": [
+    ".godot/",
+    ".godot/**",
+    ".agent_out/",
+    ".agent_out/**",
+    ".forge/",
+    ".forge/**",
+    "builds/",
+    "builds/**",
+    "export/",
+    "export/**",
+    "graphify-out/",
+    "graphify-out/**",
+    "tools/collab/baseline_manifest.json",
+    "tools/collab/local_paths.json",
+    "*.log",
+    "*.tmp",
+    "*.zip",
+    "*.exe",
+    "*.pck",
+    "*.wasm",
+    "__pycache__/",
+    "**/__pycache__/**",
+    "*.pyc"
+  ],
+  "protected_project_settings": {
+    "application": {
+      "config/features_contains": ["4.7", "GL Compatibility"],
+      "run/max_fps": 165
+    },
+    "display": {
+      "window/size/viewport_width": 1080,
+      "window/size/viewport_height": 1920,
+      "window/stretch/mode": "\"canvas_items\"",
+      "window/stretch/aspect": "\"keep\"",
+      "window/stretch/scale": 2.0,
+      "window/vsync/vsync_mode": 0
+    },
+    "physics": {
+      "common/physics_jitter_fix": 0.0,
+      "common/physics_interpolation": true
+    },
+    "rendering": {
+      "renderer/rendering_method": "\"gl_compatibility\"",
+      "renderer/rendering_method.mobile": "\"gl_compatibility\""
+    },
+    "required_autoloads": [
+      "SaveManager",
+      "CampaignProgress",
+      "L10n",
+      "SceneRouter",
+      "AudioManager"
+    ]
+  },
+  "required_stages": [
+    "s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8", "s9", "s10",
+    "s20", "s21", "s22", "s23", "s24", "s25", "s26", "s27"
+  ],
+  "forbidden_stages": [
+    "s11", "s12", "s13", "s14", "s15", "s16", "s17", "s18", "s19"
+  ],
+  "catalog_invariants": {
+    "generation_count": 18,
+    "perm_upgrade_count": 18,
+    "run_upgrade_count": 37,
+    "append_only_arrays": [
+      "ENEMY_RESOURCE_PATHS",
+      "WAVE_RESOURCE_PATHS",
+      "MISSION_RESOURCE_PATHS",
+      "DIALOGUE_RESOURCE_PATHS"
+    ]
+  },
+  "forbidden_path_patterns": [
+    "(?i)[a-z]:\\\\users\\\\",
+    "(?i)[a-z]:\\\\vampire\\\\",
+    "(?i)/users/[^/\\s\"]+/desktop"
+  ]
+}

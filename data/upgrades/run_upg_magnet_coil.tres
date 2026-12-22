@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_xtdqy"]
+
+[resource]
+script = ExtResource("1_xtdqy")
+id = "upg_magnet_coil"
+name = "Cuộn Hút Dữ Liệu"
+description_template = "+40% bán kính hút XP & +10% tốc độ di chuyển."
+icon_path = "res://assets/icons/upg_magnet.png"
+max_level = 4
+category = "utility"
+rarity = 0
+effects_per_level = {
+"move_speed_pct": 0.1,
+"pickup_radius_pct": 0.4
+}

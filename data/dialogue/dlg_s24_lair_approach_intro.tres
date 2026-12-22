@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s24_lair_approach_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "KCC vẫn chưa có tin tức gì... Từ đây trở đi chúng ta phải tự mình dò đường xuyên qua tuyến phố dẫn vào hang ổ iPhone."
+}, {
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "Phía trước có tới hai Hộ Vệ Thành Phố khổng lồ đang chặn cổng! Đánh gục cả hai để lấy mảnh Galaxy S24!"
+}])

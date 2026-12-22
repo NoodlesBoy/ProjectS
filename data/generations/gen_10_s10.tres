@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_3u184"]
+
+[resource]
+script = ExtResource("1_3u184")
+id = "s10"
+index = 10
+code = "S10"
+region_name = "Chợ điện tử"
+feature_name = "Wireless Power Share"
+permanent_upgrade_id = "perm_s10_powershare"
+permanent_upgrade_name = "Wireless Power Share — Tăng tốc độ hồi máu mặc định"
+permanent_upgrade_desc = "Kích hoạt hồi máu tự động (+1.2 HP/giây) và +1.5 giáp tay hoàn thiện bộ giáp LV2."
+suggested_item = "AI Input Giúp"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S10: Chợ linh kiện, giải cứu F và hoàn thiện giáp tay LV2."

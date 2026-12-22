@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://world/s1_return_portal.gd" id="1_portal"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_portal"]
+radius = 44.0
+
+[node name="S1ReturnPortal" type="Area2D"]
+collision_layer = 64
+collision_mask = 2
+script = ExtResource("1_portal")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_portal")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 4
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="Ring" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.22, 0.72, 1, 0.45)
+polygon = PackedVector2Array(0, -40, 28, -28, 40, 0, 28, 28, 0, 40, -28, 28, -40, 0, -28, -28)

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_scrap_hound"
+name = "Chó Sắt Bãi Phế Liệu"
+role = "runner"
+max_hp = 44.0
+move_speed = 172.0
+contact_damage = 14.0
+knockback_resist = 0.08
+xp_value = 21
+sprite_path = "res://assets/sprites/enemy_scrap_hound.png"
+radius = 14.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

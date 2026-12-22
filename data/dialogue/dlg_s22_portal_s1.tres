@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s22_portal_s1"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "f",
+"speaker": "F",
+"text": "Chiếc rương trên nóc Marina chứa mảnh Galaxy S22 và bản thiết kế Giáp 3! Khoan đã — một cổng dịch chuyển quay về Viện Nghiên Cứu S1 vừa mở ra!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Trở về S1 là nơi duy nhất có buồng lắp ráp để kích hoạt toàn bộ Giáp 3. Bước qua cổng thôi, F!"
+}])

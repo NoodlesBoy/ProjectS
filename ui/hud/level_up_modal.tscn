@@ -1,0 +1,249 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/game_theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/hud/level_up_modal.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/quiz_cyberpunk_frame.png" id="3_cyber_frame"]
+[ext_resource type="FontVariation" path="res://ui/theme/font_head.tres" id="4_font_head"]
+[ext_resource type="FontVariation" path="res://ui/theme/font_subhead.tres" id="5_font_subhead"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cyberpunk_quiz"]
+texture = ExtResource("3_cyber_frame")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+content_margin_left = 22.0
+content_margin_top = 24.0
+content_margin_right = 22.0
+content_margin_bottom = 24.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_question_box"]
+content_margin_left = 14.0
+content_margin_top = 12.0
+content_margin_right = 14.0
+content_margin_bottom = 12.0
+bg_color = Color(0.039, 0.047, 0.118, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.176, 0.886, 0.902, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_size = 0
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_normal"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(1, 0.62, 0.12, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.953, 0.612, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_size = 0
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_hover"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(1, 0.776, 0.18, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.98, 0.78, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_size = 0
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cta_pressed"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(0.82, 0.259, 0.039, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.882, 0.302, 1)
+
+[node name="LevelUpModal" type="CanvasLayer"]
+process_mode = 3
+layer = 20
+visible = false
+script = ExtResource("2_script")
+
+[node name="Overlay" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+color = Color(0.031, 0.027, 0.078, 0.86)
+
+[node name="CenterContainer" type="CenterContainer" parent="Overlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ModalPanel" type="PanelContainer" parent="Overlay/CenterContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(496, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_cyberpunk_quiz")
+
+[node name="ContentMargin" type="MarginContainer" parent="Overlay/CenterContainer/ModalPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="RootVBox" type="VBoxContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="QuizView" type="VBoxContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="QuizHeaderRow" type="HBoxContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="QuizTitleLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView/QuizHeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.882, 0.302, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("4_font_head")
+theme_override_font_sizes/font_size = 24
+text = "THĂNG CẤP"
+horizontal_alignment = 1
+
+[node name="QuizTopicLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView/QuizHeaderRow"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176, 0.886, 0.902, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("5_font_subhead")
+theme_override_font_sizes/font_size = 13
+text = "Galaxy S"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="QuizSubtitleLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.85, 1, 0.95)
+theme_override_font_sizes/font_size = 14
+text = "Để nâng cấp sức mạnh hãy trả lời câu hỏi sau."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="QuizQuestionPanel" type="PanelContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_question_box")
+
+[node name="QuizQuestionLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView/QuizQuestionPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.99, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "Câu hỏi về Samsung"
+autowrap_mode = 3
+
+[node name="QuizOptionsBox" type="VBoxContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="QuizFeedbackBox" type="VBoxContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="QuizResultLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView/QuizFeedbackBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "Chính xác!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="QuizExplanationLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView/QuizFeedbackBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.89, 0.97, 1)
+theme_override_font_sizes/font_size = 13
+text = "Giải thích."
+autowrap_mode = 3
+
+[node name="QuizContinueButton" type="Button" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/QuizView/QuizFeedbackBox"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.078, 0.035, 0.016, 1)
+theme_override_colors/font_hover_color = Color(0.078, 0.035, 0.016, 1)
+theme_override_colors/font_focus_color = Color(0.078, 0.035, 0.016, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.953, 0.612, 1)
+theme_override_constants/outline_size = 0
+theme_override_fonts/font = ExtResource("4_font_head")
+theme_override_styles/normal = SubResource("StyleBoxFlat_cta_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cta_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_cta_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cta_pressed")
+text = "Chọn nâng cấp →"
+
+[node name="UpgradeView" type="VBoxContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/UpgradeView"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.882, 0.302, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("4_font_head")
+theme_override_font_sizes/font_size = 24
+text = "CHỌN NÂNG CẤP"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SubtitleLabel" type="Label" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/UpgradeView"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.824, 0.886, 0.969, 1)
+theme_override_font_sizes/font_size = 13
+text = "Chọn bằng chuột hoặc [1] [2] [3]"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="CardsContainer" type="VBoxContainer" parent="Overlay/CenterContainer/ModalPanel/ContentMargin/RootVBox/UpgradeView"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1

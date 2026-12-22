@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s26_orion_gate"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Bộ Đệm Pha Ngắn từ S26 đã tích hợp hoàn thiện! Nhìn lên bầu trời trần hang kìa — các ngôi sao chòm Orion đang phát sáng rực rỡ!"
+}, {
+"portrait": "galaxy_ai",
+"speaker": "Galaxy AI",
+"text": "Cổng tinh tú Orion đã mở! Phía sau cánh cổng là sân khấu LIVEEVENT UNPACKED — nơi định đoạt trận chiến cuối cùng!"
+}])

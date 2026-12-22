@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://actors/allies/old_man_boat_npc.gd" id="1_old_man"]
+
+[node name="OldManBoatNpc" type="Node2D"]
+z_index = 2
+script = ExtResource("1_old_man")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 4
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="Body" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.32, 0.24, 0.16, 1)
+polygon = PackedVector2Array(-9, -8, 9, -8, 11, 14, -11, 14)
+
+[node name="Hat" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.88, 0.78, 0.48, 1)
+polygon = PackedVector2Array(0, -28, 18, -14, -18, -14)

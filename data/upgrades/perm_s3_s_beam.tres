@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_28uc8"]
+
+[resource]
+script = ExtResource("1_28uc8")
+id = "perm_s3_s_beam"
+generation_id = "s3"
+name = "S-Beam"
+item_name = "Gươm S-Beam"
+description = "Mở khóa vũ khí Gươm S-Beam."
+category = "weapon"
+stat_modifiers = {
+"unlock_weapon_s_beam": 1.0
+}
+is_canon = true
+notes = "Đã chốt mở khóa vũ khí Gươm S-Beam từ chặng S3."

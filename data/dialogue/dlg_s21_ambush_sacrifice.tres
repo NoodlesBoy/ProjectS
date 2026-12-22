@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s21_ambush_sacrifice"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "neo",
+"speaker": "Neo",
+"text": "KHÔNG KỊP RỒI! SAM, CẨN THẬN PHÍA SAU — TRÁNH RA!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "NEO!! Anh bị trúng đòn chí mạng rồi! Kiên Cún Con, Kiên Côn Đồ — hai người đâu rồi?! Sao tín hiệu liên lạc biến mất hoàn toàn?!"
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Lời tiên tri của HTC... là thật... KCC và KCD đã biến mất... Hãy cầm lấy Súng S-Pen và chip ký ức của tôi... Sống tiếp và tìm sự thật nhé, Sam..."
+}, {
+"portrait": "f",
+"speaker": "F",
+"text": "Sam! Đừng gục ngã! Lũ phục kích đang tràn tới — hãy dùng Súng S-Pen của Neo quét sạch chúng!"
+}])

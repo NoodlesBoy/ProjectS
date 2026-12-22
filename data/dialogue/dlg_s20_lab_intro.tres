@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s20_lab_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Phòng nghiên cứu bỏ hoang này... những buồng kính vỡ và bảng mạch cũ... ký ức của tôi đang bắt đầu ùa về từng mảnh!"
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Sam, tôi và F đã nâng cấp trang bị sẵn sàng rồi. Nhưng hãy cẩn thận, cảm biến báo có tín hiệu Boss mạnh hơn trước rất nhiều!"
+}, {
+"portrait": "f",
+"speaker": "F",
+"text": "Mình sẽ khóa chặt vòng ngoài cùng Neo! Hãy giữ vững đội hình!"
+}])

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_tskmm"]
+
+[resource]
+script = ExtResource("1_tskmm")
+id = "s5"
+index = 5
+code = "S5"
+region_name = "Bãi biển / Đà Nẵng"
+feature_name = "Kháng nước IP67"
+permanent_upgrade_id = "perm_s5_ip67"
+permanent_upgrade_name = "Kháng nước IP67 — Tăng khả năng chống chịu"
+permanent_upgrade_desc = "Gia cố lớp bảo vệ chống môi trường khắc nghiệt và sát thương."
+suggested_item = "Giáp thân"
+is_playable_in_build = true
+notes = "Đã chốt liên kết nâng cấp/vật phẩm (Thông số tạm)"

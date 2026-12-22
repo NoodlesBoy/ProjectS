@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s20_boss_se2020"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "iphonese",
+"speaker": "iPhone SE 2020",
+"text": "Phiên bản nâng cấp đã hoàn tất! Lũ tàn dư Galaxy các ngươi sẽ bị chôn vùi trong phòng thí nghiệm bỏ hoang này!"
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Hắn đã cường hóa tốc độ xử lý! Sam, F — hợp lực dứt điểm iPhone SE 2020!"
+}])

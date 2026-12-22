@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s9_scrapyard_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Chào mừng tới Bãi Phế Liệu của Chợ Điện Tử! Đống linh kiện phế thải ở đây đã tự lắp ráp thành lũ người máy không đầu cực kỳ hung hãn!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Không có đầu nhưng chúng vẫn lao thẳng theo tín hiệu nhiệt. Tôi sẽ càn quét bãi phế liệu và tìm mảnh Galaxy S9."
+}])

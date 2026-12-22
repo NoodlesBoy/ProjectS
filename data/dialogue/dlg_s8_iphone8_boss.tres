@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s8_iphone8_boss"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "iphone8",
+"speaker": "iPhone 8",
+"text": "Kẻ xâm nhập Project S... Mạng lưới hang cổ này thuộc quyền kiểm soát của gia tộc Táo. Thử thách thực sự bắt đầu từ đây!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Ư... đau đầu quá! Hình như tôi gặp nó ở đâu rồi... Những mảnh ký ức mờ nhấp nhoáng này là gì thế?!"
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Đừng phân tâm Sam! Giáp của cậu đã nâng cấp rất mạnh rồi, tôi sẽ yểm trợ bên cạnh — cùng hạ gục iPhone 8 nào!"
+}])

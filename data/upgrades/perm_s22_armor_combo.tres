@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_3u2ui"]
+
+[resource]
+script = ExtResource("1_3u2ui")
+id = "perm_s22_armor_combo"
+generation_id = "s22"
+name = "Đổi thiết kế"
+item_name = "Giáp 3"
+description = "Chuyển sang Giáp LV3 hoàn chỉnh (+3.0 giáp, +12% sát thương) và kích hoạt chuỗi Combo bắn S-Pen."
+category = "defense"
+stat_modifiers = {
+"armor_flat": 3.0,
+"combo_shot_unlocked": 1.0,
+"damage_pct": 0.12,
+"sam_armor_tier": 3.0
+}
+is_canon = true
+notes = "Đã chốt S22: Giáp 3, sam_armor_tier=3, combo bắn và +12% sát thương / +3.0 giáp."

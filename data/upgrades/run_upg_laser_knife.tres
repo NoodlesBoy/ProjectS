@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_knf"]
+
+[resource]
+script = ExtResource("1_knf")
+id = "upg_laser_knife"
+name = "Dao Găm Quang Học"
+description_template = "Phóng loạt dao laser tốc độ cao theo hướng Sam đang di chuyển."
+icon_path = "res://assets/icons/upg_laser_knife.png"
+max_level = 5
+category = "weapon"
+rarity = 1
+effects_per_level = {
+"laser_knife_level": 1
+}

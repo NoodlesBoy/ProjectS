@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_s27g"]
+
+[resource]
+script = ExtResource("1_s27g")
+id = "s27"
+index = 18
+code = "S27"
+region_name = "Phòng boss"
+feature_name = "LIVEEVENT UNPACKED"
+permanent_upgrade_id = "perm_s27_liveevent_unpacked"
+permanent_upgrade_name = "LIVEEVENT UNPACKED — Mở khóa kỷ nguyên"
+permanent_upgrade_desc = "Mở khóa Kỷ Nguyên Galaxy Mới: tăng +20% sát thương toàn diện và +50 HP tối đa vĩnh viễn."
+suggested_item = "Kỷ Nguyên Galaxy Mới"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S27: Phòng boss LIVEEVENT UNPACKED, trùm cuối iPhone Duo / iPhone 18 Pro Max và cái kết kỷ nguyên mới."

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_cv7l0"]
+
+[resource]
+script = ExtResource("1_cv7l0")
+id = "perm_s24_galaxy_ai_drone"
+generation_id = "s24"
+name = "Drone Hỗ trợ"
+item_name = "Drone hỗ trợ"
+description = "Mở khóa Drone Galaxy AI bay quanh Sam bắn plasma hỗ trợ và đánh dấu mục tiêu."
+category = "weapon"
+stat_modifiers = {
+"unlock_weapon_drone": 1.0
+}
+is_canon = true
+notes = "Đã chốt S24: mở khóa Drone Galaxy AI hỗ trợ chiến đấu và dẫn đường độc lập."

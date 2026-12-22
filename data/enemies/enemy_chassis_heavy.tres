@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_tluwd"]
+
+[resource]
+script = ExtResource("1_tluwd")
+id = "enemy_chassis_heavy"
+name = "Khung Thử Nghiệm Nặng"
+role = "heavy"
+max_hp = 95.0
+move_speed = 56.0
+contact_damage = 15.0
+knockback_resist = 0.65
+xp_value = 25
+sprite_path = "res://assets/sprites/enemy_heavy.png"
+radius = 20.0
+fire_interval = 0.0
+preferred_range = 0.0

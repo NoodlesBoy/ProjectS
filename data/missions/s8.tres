@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/mission_data.gd" id="1_s8m"]
+
+[resource]
+script = ExtResource("1_s8m")
+id = "s8"
+generation_id = "s8"
+title = "Màn 08 — S8: Thạch Động Hà Tiên"
+subtitle = "Cùng Neo vượt bầy dơi hang đá cổ và đối đầu Boss iPhone 8"
+region_name = "Miền Tây"
+duration_sec = 150.0
+antenna_spawn_time = 50.0
+arena_half_size = Vector2(768, 1365)

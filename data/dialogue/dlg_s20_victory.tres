@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s20_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Tuyệt lắm! Mảnh ký ức Galaxy S20 cùng chip lập trình 120Hz đã giúp tốc độ tấn công của Sam tăng vọt!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Tôi nhớ ra rồi... con đường phía trước dẫn thẳng tới đường hầm về phía tòa tháp Bitexco. Chuẩn bị tiến vào S21."
+}])

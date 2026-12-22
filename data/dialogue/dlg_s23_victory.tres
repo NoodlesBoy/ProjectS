@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s23_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "iPhone 15 gục rồi! Nhìn kìa Sam — ngọn tháp tín hiệu phát sáng ở phía xa kia đang phát tọa độ dẫn thẳng vào hang ổ của iPhone!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Mảnh Galaxy S23 đã thu hồi. Hướng thẳng tới ngọn tháp tín hiệu — chuẩn bị đột nhập hang ổ của chúng."
+}])

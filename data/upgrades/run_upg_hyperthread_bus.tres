@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_hyp"]
+
+[resource]
+script = ExtResource("1_hyp")
+id = "upg_hyperthread_bus"
+name = "Đa Luồng Xử Lý"
+description_template = "+1 số lượng đạn, vệ tinh & đòn đánh bổ sung cho mọi vũ khí mỗi cấp."
+icon_path = "res://assets/icons/upg_hyperthread_bus.png"
+max_level = 2
+category = "offense"
+rarity = 3
+effects_per_level = {
+"extra_strikes": 1.0
+}

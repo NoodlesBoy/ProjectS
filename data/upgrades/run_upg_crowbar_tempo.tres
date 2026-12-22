@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_c23ux"]
+
+[resource]
+script = ExtResource("1_c23ux")
+id = "upg_crowbar_tempo"
+name = "Nhịp Quét Nhanh"
+description_template = "-12% thời gian hồi Xà Beng mỗi cấp."
+icon_path = "res://assets/icons/upg_speed.png"
+max_level = 5
+category = "offense"
+rarity = 0
+effects_per_level = {
+"cooldown_reduction_pct": 0.12
+}

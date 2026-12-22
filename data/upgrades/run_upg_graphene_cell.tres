@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_grp"]
+
+[resource]
+script = ExtResource("1_grp")
+id = "upg_graphene_cell"
+name = "Lõi Pin Graphene"
+description_template = "+20% HP tối đa mỗi cấp (đồng thời hồi lượng HP vừa tăng)."
+icon_path = "res://assets/icons/upg_graphene_cell.png"
+max_level = 5
+category = "defense"
+rarity = 0
+effects_per_level = {
+"max_hp_pct": 0.2
+}

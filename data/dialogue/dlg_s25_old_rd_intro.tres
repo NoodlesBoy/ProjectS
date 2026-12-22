@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s25_old_rd_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "Sam, vết thương từ đợt phục kích ngoài cổng vẫn chưa lành hẳn đâu! Hãy cẩn thận khi quay lại Phòng Nghiên Cứu Cũ này!"
+}, {
+"portrait": "galaxy_ai",
+"speaker": "Galaxy AI",
+"text": "Đã đồng bộ Khung Viền Titanium nâng cấp chiếc khiên S6 thành Khiên Kim Loại! Giờ cậu có thể giảm 50% sát thương đòn Boss."
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Dù còn đau nhưng tôi vẫn trụ được. Có người đang đứng ở trung tâm phòng nghiên cứu..."
+}])

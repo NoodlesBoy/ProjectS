@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s24_galaxy_ai_unlock"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "galaxy_ai",
+"speaker": "Galaxy AI",
+"text": "Khởi động Kỷ Nguyên Galaxy AI thành công! Từ nay tôi sẽ đồng hành cùng Drone Hỗ Trợ dẫn đường và phân tích điểm yếu kẻ địch cho cậu, Sam — không cần phụ thuộc vào liên lạc của KCC nữa."
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Tuyệt vời, Galaxy AI. Nhưng trước khi xông thẳng vào lõi hang ổ, tôi phát hiện tín hiệu bất thường từ Phòng Nghiên Cứu Cũ ở Chợ Công Nghệ... có thể liên quan đến Neo và KCD!"
+}])

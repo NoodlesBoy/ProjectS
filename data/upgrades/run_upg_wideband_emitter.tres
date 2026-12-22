@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_uwb"]
+
+[resource]
+script = ExtResource("1_uwb")
+id = "upg_wideband_emitter"
+name = "Bộ Phát Băng Thông Rộng"
+description_template = "+12% phạm vi & tầm ảnh hưởng của mọi vũ khí mỗi cấp."
+icon_path = "res://assets/icons/upg_wideband_emitter.png"
+max_level = 4
+category = "offense"
+rarity = 1
+effects_per_level = {
+"range_pct": 0.12
+}

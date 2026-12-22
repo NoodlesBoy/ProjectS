@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_neu"]
+
+[resource]
+script = ExtResource("1_neu")
+id = "upg_neural_overclock"
+name = "Ép Xung Nơ-ron"
+description_template = "+10% lượng XP nhận được từ mọi nguồn mỗi cấp."
+icon_path = "res://assets/icons/upg_neural_overclock.png"
+max_level = 5
+category = "utility"
+rarity = 1
+effects_per_level = {
+"xp_gain_pct": 0.1
+}

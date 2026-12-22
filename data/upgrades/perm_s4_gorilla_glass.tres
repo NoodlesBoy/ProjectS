@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_f3uru"]
+
+[resource]
+script = ExtResource("1_f3uru")
+id = "perm_s4_gorilla_glass"
+generation_id = "s4"
+name = "Kính cường lực"
+item_name = "Mũ bảo hiểm full-face"
+description = "Tăng khả năng chống chịu vĩnh viễn."
+category = "defense"
+stat_modifiers = {
+"armor_flat": 1.0,
+"max_hp_flat": 15.0
+}
+notes = "Đề xuất tạm cho S4: liên kết tăng chống chịu & Mũ bảo hiểm full-face đã chốt; thông số cụ thể chưa chốt."

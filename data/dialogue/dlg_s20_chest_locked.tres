@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s20_chest_locked"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Một chiếc rương ẩn được niêm phong bằng khóa bảo mật cấp cao... Cần sức mạnh của Giáp 3 từ cột mốc S22 mới mở được."
+}])

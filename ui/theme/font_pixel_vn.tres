@@ -1,0 +1,10 @@
+[gd_resource type="FontVariation" load_steps=4 format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/VT323-Regular.ttf" id="1_vt323"]
+[ext_resource type="FontFile" path="res://assets/fonts/ChakraPetch-SemiBold.ttf" id="2_chakra"]
+[ext_resource type="FontFile" uid="uid://c6bc17h4qqhxo" path="res://assets/fonts/Galmuri11.ttf" id="3_galmuri"]
+
+[resource]
+base_font = ExtResource("1_vt323")
+fallbacks = Array[Font]([ExtResource("2_chakra"), ExtResource("3_galmuri")])
+spacing_glyph = 1

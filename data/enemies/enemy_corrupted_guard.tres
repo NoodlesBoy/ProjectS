@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_corrupted_guard"
+name = "Lính Gác Tha Hóa"
+role = "chaser"
+max_hp = 108.0
+move_speed = 136.0
+contact_damage = 22.0
+knockback_resist = 0.32
+xp_value = 40
+sprite_path = "res://assets/sprites/enemy_corrupted_guard.png"
+radius = 17.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/mission_data.gd" id="1_s22m"]
+
+[resource]
+script = ExtResource("1_s22m")
+id = "s22"
+generation_id = "s22"
+title = "Màn 13 — S22: Nóc Tòa Nhà Bitexco, Marina, Landmark"
+subtitle = "Truy tìm KCC qua 3 nóc tòa nhà, hạ Xiaomi 13 Ultra và quay về S1"
+region_name = "Thành phố về đêm"
+duration_sec = 165.0
+antenna_spawn_time = 56.0
+arena_half_size = Vector2(1800, 720)

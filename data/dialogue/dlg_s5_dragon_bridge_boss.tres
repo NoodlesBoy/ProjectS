@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlgs5b"]
+
+[resource]
+script = ExtResource("1_dlgs5b")
+id = "dlg_s5_dragon_bridge_boss"
+is_canon = false
+lines = Array[Dictionary]([{
+"portrait": "dragon",
+"speaker": "Thủ Lĩnh Cầu Rồng",
+"text": "KHÔNG KẺ NÀO ĐƯỢC BƯỚC QUA NHỊP CẦU VÀNG SÔNG HÀN! HÃY NẾM NGỌN LỬA CỦA RỒNG!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Cấu trúc bảo vệ Cầu Rồng đã bị nhiễu loạn. Tôi sẽ dập tắt ngọn lửa đó và vượt qua Đà Nẵng."
+}])

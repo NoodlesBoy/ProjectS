@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_thr"]
+
+[resource]
+script = ExtResource("1_thr")
+id = "upg_thruster_boots"
+name = "Bộ Đẩy Phản Lực"
+description_template = "+10% tốc độ di chuyển cơ động mỗi cấp."
+icon_path = "res://assets/icons/upg_thruster_boots.png"
+max_level = 4
+category = "utility"
+rarity = 1
+effects_per_level = {
+"move_speed_pct": 0.1
+}

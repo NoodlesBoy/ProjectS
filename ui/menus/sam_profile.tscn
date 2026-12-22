@@ -1,0 +1,296 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/game_theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/menus/sam_profile.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/quiz_cyberpunk_frame.png" id="3_cyber_frame"]
+[ext_resource type="FontVariation" path="res://ui/theme/font_head.tres" id="4_font_head"]
+[ext_resource type="FontVariation" path="res://ui/theme/font_subhead.tres" id="5_font_subhead"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_neon_frame"]
+texture = ExtResource("3_cyber_frame")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+content_margin_left = 22.0
+content_margin_top = 24.0
+content_margin_right = 22.0
+content_margin_bottom = 22.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_normal"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.118, 0.137, 0.286, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.306, 0.337, 0.518, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_size = 0
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_hover"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.18, 0.21, 0.42, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.176, 0.886, 0.902, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_size = 0
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_pressed"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.086, 0.227, 0.369, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.882, 0.302, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_subcard"]
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+bg_color = Color(0.039, 0.047, 0.118, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.306, 0.337, 0.518, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_size = 0
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_portrait_frame"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.031, 0.027, 0.078, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.176, 0.886, 0.902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pb_bg"]
+bg_color = Color(0.031, 0.027, 0.078, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.306, 0.337, 0.518, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pb_fill"]
+bg_color = Color(0.176, 0.886, 0.902, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.659, 0.988, 1, 1)
+
+[node name="SamProfile" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.031, 0.027, 0.078, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="MainVBox" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HeaderRow" type="HBoxContainer" parent="MarginContainer/MainVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BackButton" type="Button" parent="MarginContainer/MainVBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(134, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_back_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_back_pressed")
+text = "◄ Quay lại"
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/MainVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.882, 0.302, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("4_font_head")
+theme_override_font_sizes/font_size = 24
+text = "HỒ SƠ CHIẾN BINH — SAM"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="MainFrame" type="PanelContainer" parent="MarginContainer/MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_neon_frame")
+
+[node name="BodySplit" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="LeftPanel" type="PanelContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_subcard")
+
+[node name="LeftVBox" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="IdentityRow" type="HBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PortraitFrame" type="PanelContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox/IdentityRow"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_portrait_frame")
+
+[node name="PortraitRect" type="TextureRect" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox/IdentityRow/PortraitFrame"]
+unique_name_in_owner = true
+texture_filter = 4
+custom_minimum_size = Vector2(72, 72)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="IdentityText" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox/IdentityRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="SamName" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox/IdentityRow/IdentityText"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.953, 0.659, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_font_head")
+theme_override_font_sizes/font_size = 23
+text = "SAM"
+autowrap_mode = 3
+
+[node name="SamDesc" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox/IdentityRow/IdentityText"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.89, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "Chiến binh cyborg — Giáp trắng, xanh dương & tím than."
+autowrap_mode = 3
+
+[node name="ProgressLabel" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Tiến độ chiến dịch: 0 / 18 thế hệ Galaxy S"
+autowrap_mode = 3
+
+[node name="ProgressBar" type="ProgressBar" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_pb_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_pb_fill")
+max_value = 18.0
+show_percentage = false
+
+[node name="AmoledStatusLabel" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Thế giới màu Super AMOLED: Chưa mở"
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox"]
+layout_mode = 2
+
+[node name="StatsHeader" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.176, 0.886, 0.902, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("5_font_subhead")
+theme_override_font_sizes/font_size = 17
+text = "CHỈ SỐ HIỆN TẠI (NỀN + VĨNH VIỄN)"
+autowrap_mode = 3
+
+[node name="StatsList" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/LeftPanel/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="RightPanel" type="PanelContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit"]
+custom_minimum_size = Vector2(0, 220)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_subcard")
+
+[node name="RightVBox" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/RightPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PermHeader" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodySplit/RightPanel/RightVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.882, 0.302, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("5_font_subhead")
+theme_override_font_sizes/font_size = 18
+text = "NÂNG CẤP VĨNH VIỄN & TRANG BỊ ĐÃ MỞ KHÓA"
+autowrap_mode = 3
+
+[node name="Scroll" type="ScrollContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/RightPanel/RightVBox"]
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="PermanentUpgradeList" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodySplit/RightPanel/RightVBox/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8

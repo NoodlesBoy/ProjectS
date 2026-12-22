@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_arc"]
+
+[resource]
+script = ExtResource("1_arc")
+id = "upg_arc_lightning"
+name = "Cuộn Sét Hồ Quang"
+description_template = "Giáng tia sét hồ quang ngẫu nhiên trúng các cụm quái trên màn hình."
+icon_path = "res://assets/icons/upg_arc_lightning.png"
+max_level = 5
+category = "weapon"
+rarity = 2
+effects_per_level = {
+"arc_lightning_level": 1
+}

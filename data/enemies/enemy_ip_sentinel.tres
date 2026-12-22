@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_ip_sentinel"
+name = "Vệ Binh Táo IP"
+role = "chaser"
+max_hp = 104.0
+move_speed = 132.0
+contact_damage = 21.0
+knockback_resist = 0.35
+xp_value = 38
+sprite_path = "res://assets/sprites/enemy_ip_sentinel.png"
+radius = 17.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

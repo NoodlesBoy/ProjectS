@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://actors/bosses/htc_m7_boss.gd" id="1_script"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 52.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hitbox"]
+radius = 60.0
+
+[node name="HtcM7Boss" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_body")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+offset = Vector2(0, -24)
+scale = Vector2(1, 1)
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="BodyPoly" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.66, 0.7, 0.76, 1)
+polygon = PackedVector2Array(-64, -48, 64, -48, 72, 44, -72, 44)
+
+[node name="EyePoly" type="Polygon2D" parent="FallbackVisual"]
+color = Color(1, 0.52, 0.12, 1)
+polygon = PackedVector2Array(-12, -24, 16, -24, 16, 4, -12, 4)
+
+[node name="HitboxArea" type="Area2D" parent="."]
+collision_layer = 16
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitboxArea"]
+shape = SubResource("CircleShape2D_hitbox")

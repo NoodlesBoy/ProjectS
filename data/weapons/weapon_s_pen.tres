@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/weapon_data.gd" id="1_igxdf"]
+
+[resource]
+script = ExtResource("1_igxdf")
+id = "weapon_s_pen"
+name = "Súng S-Pen"
+base_damage = 28.0
+cooldown = 0.55
+range_px = 340.0
+arc_deg = 15.0
+knockback = 90.0
+icon_path = "res://assets/icons/weapon_s_pen.png"
+required_permanent_upgrade_id = "perm_s21_s_pen"
+is_prototype_proposal = false
+notes = "Mở khóa từ mốc S21 (perm_s21_s_pen); bắn tia bút năng lượng S-Pen xuyên mục tiêu và chém kết liễu mỗi phát thứ 4."

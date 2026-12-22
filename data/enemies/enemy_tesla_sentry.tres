@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_tesla_sentry"
+name = "Lính Gác Tesla Bỏ Hoang"
+role = "ranged"
+max_hp = 82.0
+move_speed = 76.0
+contact_damage = 15.0
+knockback_resist = 0.3
+xp_value = 28
+sprite_path = "res://assets/sprites/enemy_tesla_sentry.png"
+radius = 17.0
+shoots_projectiles = true
+fire_interval = 1.9
+preferred_range = 265.0
+is_prototype_proposal = false

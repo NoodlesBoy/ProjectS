@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_4ffab"]
+
+[resource]
+script = ExtResource("1_4ffab")
+id = "s23"
+index = 14
+code = "S23"
+region_name = "Thành phố về đêm"
+feature_name = "Chiến thần bóng đêm + 200MP"
+permanent_upgrade_id = "perm_s23_nightography"
+permanent_upgrade_name = "Phát sáng — Chiến thần bóng đêm 200MP"
+permanent_upgrade_desc = "Kích hoạt quầng sáng Chiến thần bóng đêm xua tan màn đêm và tăng +5% tỉ lệ chí mạng."
+suggested_item = "Khả năng phát sáng"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S23: Chợ Bến Thành về đêm, F nâng cấp, Boss iPhone 15 và tháp tín hiệu."

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s10_market_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Chợ Linh Kiện đang hỗn loạn! Lũ thương nhân chợ đen hung hãn đang bao vây một chiến binh cánh bướm công nghệ ở cuối dãy sạp!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Đừng lo, tôi sẽ mở đường vào giải cứu cô ấy ngay lập tức."
+}])

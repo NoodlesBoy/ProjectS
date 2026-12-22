@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s7_kcc_warning"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Mảnh ký ức Galaxy S7 và Giày mới đã đồng bộ Dual Pixel cùng Giáp Chân LV2 rồi — mang con boss lớn nhất tới đây!"
+}, {
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Tôi vừa đồng bộ xong hệ thống Dual Pixel và Giáp Chân LV2 cho cô. Thử thách thực sự đang tới, cô hãy cẩn thận!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Tôi đã sẵn sàng rồi. Lỗ cây cổ thụ vừa phát sáng — chui qua đó để tiến tới S8: Thạch Động Hà Tiên ngay!"
+}])

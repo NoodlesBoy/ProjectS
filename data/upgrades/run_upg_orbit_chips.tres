@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_orb"]
+
+[resource]
+script = ExtResource("1_orb")
+id = "upg_orbit_chips"
+name = "Vệ Tinh Vi Mạch"
+description_template = "Triệu hồi các lõi vi mạch xoay quanh Sam đẩy lùi & gây sát thương địch (tăng số lõi, tốc độ & sát thương mỗi cấp)."
+icon_path = "res://assets/icons/upg_orbit_chips.png"
+max_level = 5
+category = "weapon"
+rarity = 2
+effects_per_level = {
+"orbit_chips_level": 1.0
+}

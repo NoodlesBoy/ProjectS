@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_phs"]
+
+[resource]
+script = ExtResource("1_phs")
+id = "upg_phase_buffer"
+name = "Bộ Đệm Pha Ngắn"
+description_template = "+0.10 giây bất tử sau khi trúng đòn mỗi cấp, tránh bị sốc sát thương."
+icon_path = "res://assets/icons/upg_phase_buffer.png"
+max_level = 4
+category = "defense"
+rarity = 1
+effects_per_level = {
+"invuln_bonus_sec": 0.1
+}

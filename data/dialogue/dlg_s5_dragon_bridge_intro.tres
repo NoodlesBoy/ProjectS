@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlgs5i"]
+
+[resource]
+script = ExtResource("1_dlgs5i")
+id = "dlg_s5_dragon_bridge_intro"
+is_canon = false
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Chúng ta đang đứng trên mặt Cầu Rồng bắc qua sông Hàn! Bầu trời sắp đổ mưa năng lượng, hãy nhanh chóng tìm lõi Galaxy S5."
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Cẩn thận vùng lửa và hơi nước dọc nhịp cầu. Tôi sẽ giữ vững vị trí."
+}])

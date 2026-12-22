@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_crit"]
+
+[resource]
+script = ExtResource("1_crit")
+id = "upg_crit_strike"
+name = "Đòn Chí Mạng"
+description_template = "+5% tỉ lệ chí mạng mỗi cấp (tối đa 20%). Đòn chí mạng gây 130% sát thương."
+icon_path = "res://assets/icons/upg_crit_strike.png"
+max_level = 4
+category = "offense"
+rarity = 1
+effects_per_level = {
+"crit_chance_pct": 0.05
+}

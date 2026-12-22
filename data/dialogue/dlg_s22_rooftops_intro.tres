@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s22_rooftops_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "f",
+"speaker": "F",
+"text": "Từ nóc Bitexco qua Marina tới Landmark, gió đêm mạnh quá... Vẫn chưa thấy bóng dáng KCC đâu cả, Sam!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Tập trung quan sát. Phía trước trên sân thượng Marina có nguồn năng lượng lạ đang chặn đường chúng ta."
+}])

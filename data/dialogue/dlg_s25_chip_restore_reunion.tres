@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s25_chip_restore_reunion"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Chính là lúc này — tiếp nhận chip ký ức đi, Neo!"
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Ư... ánh sáng xanh... Sam? F? Tôi nhớ ra tất cả rồi! Cảm ơn cậu đã giữ lời hứa, Sam!"
+}, {
+"portrait": "kcd",
+"speaker": "Kiên Côn Đồ",
+"text": "Hự... đầu ta nhẹ hẳn rồi! May mà có chip của Neo kích hoạt lại đồng bộ ký ức cho cả ta lẫn cậu, Sam!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Ký ức của tôi cũng đã hồi phục hoàn toàn! Cả đội chúng ta cuối cùng đã hội ngộ — mảnh Galaxy S25 đã kích hoạt, tiến thẳng vào Hang Ổ IP!"
+}])

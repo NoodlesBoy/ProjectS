@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_emp"]
+
+[resource]
+script = ExtResource("1_emp")
+id = "upg_emp_aura"
+name = "Trường Xung Từ"
+description_template = "Tạo vùng hào quang điện từ xung quanh Sam liên tục gây sát thương & đẩy nhẹ quái áp sát (tăng bán kính & sát thương mỗi cấp)."
+icon_path = "res://assets/icons/upg_emp_aura.png"
+max_level = 5
+category = "weapon"
+rarity = 2
+effects_per_level = {
+"emp_aura_level": 1.0
+}

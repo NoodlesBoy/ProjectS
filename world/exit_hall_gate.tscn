@@ -1,0 +1,39 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://world/exit_hall_gate.gd" id="1_gate"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_blocker"]
+size = Vector2(96, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_trigger"]
+size = Vector2(92, 56)
+
+[node name="ExitHallGate" type="Node2D"]
+script = ExtResource("1_gate")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1, 1)
+hframes = 2
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+visible = false
+
+[node name="GatePanel" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.75, 0.22, 0.22, 1)
+polygon = PackedVector2Array(-44, -28, 44, -28, 44, 28, -44, 28)
+
+[node name="BlockerBody" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BlockerBody"]
+shape = SubResource("RectangleShape2D_blocker")
+
+[node name="EnterTrigger" type="Area2D" parent="."]
+collision_layer = 64
+collision_mask = 2
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnterTrigger"]
+shape = SubResource("RectangleShape2D_trigger")

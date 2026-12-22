@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://actors/bosses/neo_slash_wave.gd" id="1_wave"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wave"]
+radius = 16.0
+
+[node name="NeoSlashWave" type="Area2D"]
+collision_layer = 16
+collision_mask = 3
+script = ExtResource("1_wave")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_wave")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+scale = Vector2(0.85, 0.85)
+
+[node name="FallbackVisual" type="Polygon2D" parent="."]
+color = Color(1, 0.42, 0.24, 1)
+polygon = PackedVector2Array(18, 0, 2, 16, -10, 10, -2, 0, -10, -10, 2, -16)

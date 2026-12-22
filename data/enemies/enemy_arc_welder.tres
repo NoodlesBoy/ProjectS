@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_arc_welder"
+name = "Cỗ Máy Hàn Hồ Quang"
+role = "heavy"
+max_hp = 152.0
+move_speed = 74.0
+contact_damage = 21.0
+knockback_resist = 0.65
+xp_value = 36
+sprite_path = "res://assets/sprites/enemy_arc_welder.png"
+radius = 22.0
+shoots_projectiles = true
+fire_interval = 2.4
+preferred_range = 210.0
+is_prototype_proposal = false

@@ -1,0 +1,432 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/game_theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/menus/mission_select.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/quiz_cyberpunk_frame.png" id="3_cyber_frame"]
+[ext_resource type="Texture2D" path="res://assets/ui/stage_select_bg.png" id="4_stage_bg"]
+[ext_resource type="Font" path="res://ui/theme/font_head.tres" id="5_font_head"]
+[ext_resource type="Font" path="res://ui/theme/font_subhead.tres" id="6_font_subhead"]
+[ext_resource type="Font" path="res://ui/theme/font_arcade.tres" id="7_font_arcade"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_neon_frame"]
+texture = ExtResource("3_cyber_frame")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+content_margin_left = 16.0
+content_margin_top = 14.0
+content_margin_right = 16.0
+content_margin_bottom = 14.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_normal"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.098, 0.118, 0.259, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.306, 0.337, 0.518, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_hover"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.149, 0.184, 0.388, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.176, 0.886, 0.902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_back_pressed"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.071, 0.212, 0.349, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.882, 0.302, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_diff_panel"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.043, 0.035, 0.125, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.176, 0.886, 0.902, 0.82)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_diff_normal"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.098, 0.118, 0.259, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.306, 0.337, 0.518, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_diff_hover"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.149, 0.184, 0.388, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.176, 0.886, 0.902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_diff_pressed"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.071, 0.212, 0.349, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.882, 0.302, 1)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_neon_sep"]
+color = Color(0.306, 0.337, 0.518, 0.72)
+thickness = 2
+
+[node name="MissionSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.024, 0.02, 0.067, 1)
+
+[node name="BackgroundArt" type="TextureRect" parent="."]
+texture_filter = 4
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_stage_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BackdropScrim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.03, 0.09, 0.72)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="MainVBox" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="HeaderRow" type="HBoxContainer" parent="MarginContainer/MainVBox"]
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="BackButton" type="Button" parent="MarginContainer/MainVBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(114, 44)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_colors/font_color = Color(0.957, 0.969, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.953, 0.659, 1)
+theme_override_colors/font_focus_color = Color(1, 0.953, 0.659, 1)
+theme_override_fonts/font = ExtResource("6_font_subhead")
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_back_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_back_pressed")
+text = "◄ Quay lại"
+
+[node name="TitleBox" type="VBoxContainer" parent="MarginContainer/MainVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="EyebrowLabel" type="Label" parent="MarginContainer/MainVBox/HeaderRow/TitleBox"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.176, 0.886, 0.902, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("7_font_arcade")
+theme_override_font_sizes/font_size = 10
+text = "CHRONICLES OF S"
+horizontal_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/MainVBox/HeaderRow/TitleBox"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.882, 0.302, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("5_font_head")
+theme_override_font_sizes/font_size = 28
+text = "CHỌN MÀN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SummaryLabel" type="Label" parent="MarginContainer/MainVBox/HeaderRow/TitleBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.88, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "Hoàn thành: 0 / 18 màn"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SfxTogglePill" type="Button" parent="MarginContainer/MainVBox/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(114, 44)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_colors/font_color = Color(0.957, 0.969, 1, 1)
+theme_override_colors/font_hover_color = Color(0.659, 0.988, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 0.953, 0.659, 1)
+theme_override_fonts/font = ExtResource("6_font_subhead")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_back_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_back_pressed")
+text = "SFX: BẬT"
+
+[node name="MainFrame" type="PanelContainer" parent="MarginContainer/MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_neon_frame")
+
+[node name="BodyVBox" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 6
+
+[node name="DifficultyPanel" type="PanelContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_diff_panel")
+
+[node name="DiffVBox" type="VBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="DifficultyHeaderRow" type="HBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="DiffTitle" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox/DifficultyHeaderRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.176, 0.886, 0.902, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("5_font_head")
+theme_override_font_sizes/font_size = 20
+text = "ĐỘ KHÓ CHIẾN DỊCH"
+horizontal_alignment = 1
+
+[node name="SelectedDifficultyLabel" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox/DifficultyHeaderRow"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.176, 0.886, 0.902, 1)
+theme_override_fonts/font = ExtResource("6_font_subhead")
+theme_override_font_sizes/font_size = 12
+text = "Bình Thường (Chuẩn)"
+horizontal_alignment = 2
+autowrap_mode = 3
+
+[node name="DifficultyGrid" type="GridContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 6
+columns = 2
+
+[node name="EasyButton" type="Button" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox/DifficultyGrid"]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.84, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_diff_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_diff_pressed")
+text = "Dễ (Thử Nghiệm)"
+
+[node name="NormalButton" type="Button" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox/DifficultyGrid"]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.84, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_diff_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_diff_pressed")
+text = "Bình Thường (Chuẩn)"
+
+[node name="HardButton" type="Button" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox/DifficultyGrid"]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.84, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_diff_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_diff_pressed")
+text = "Khó (Quá Tải)"
+
+[node name="NightmareButton" type="Button" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox/DifficultyGrid"]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.84, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxFlat_diff_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_diff_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_diff_pressed")
+text = "Ác Mộng (Hủy Diệt)"
+
+[node name="DifficultyStatsLabel" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/DifficultyPanel/DiffVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.88, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "HP Quái x1.00  •  HP Boss x1.00  •  Sát thương x1.00
+Tốc độ x1.00  •  Mật độ x1.00  •  Tinh anh 1-2  •  XP x1.00"
+autowrap_mode = 3
+
+[node name="CarouselBar" type="HBoxContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="CarouselPrevButton" type="Button" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/CarouselBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 36)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.957, 0.969, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.882, 0.302, 1)
+theme_override_fonts/font = ExtResource("6_font_subhead")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_back_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_back_pressed")
+text = "«"
+
+[node name="CarouselCounterLabel" type="Label" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/CarouselBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.714, 0.984, 1, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_font_subhead")
+theme_override_font_sizes/font_size = 16
+text = "Màn 1 / 18"
+horizontal_alignment = 1
+
+[node name="CarouselNextButton" type="Button" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/CarouselBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(46, 36)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.957, 0.969, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.882, 0.302, 1)
+theme_override_fonts/font = ExtResource("6_font_subhead")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_back_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_back_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_back_pressed")
+text = "»"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/MainVBox/MainFrame/BodyVBox"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_neon_sep")
+
+[node name="MissionScroll" type="ScrollContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 0
+
+[node name="CardTrackMargin" type="MarginContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/MissionScroll"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 4
+
+[node name="MissionGrid" type="GridContainer" parent="MarginContainer/MainVBox/MainFrame/BodyVBox/MissionScroll/CardTrackMargin"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 0
+columns = 18

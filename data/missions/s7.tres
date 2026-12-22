@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/mission_data.gd" id="1_s7m"]
+
+[resource]
+script = ExtResource("1_s7m")
+id = "s7"
+generation_id = "s7"
+title = "Màn 07 — S7: Rừng Tràm Trà Sư An Giang"
+subtitle = "Phá vây dưới tán cây cổ thụ và thu hồi Galaxy S7"
+region_name = "Miền Tây"
+duration_sec = 145.0
+antenna_spawn_time = 48.0
+arena_half_size = Vector2(1024, 1536)

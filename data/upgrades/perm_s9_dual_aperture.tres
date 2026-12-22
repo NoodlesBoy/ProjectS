@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_c1ifs"]
+
+[resource]
+script = ExtResource("1_c1ifs")
+id = "perm_s9_dual_aperture"
+generation_id = "s9"
+name = "Khẩu Độ Kép"
+item_name = "Eo 2 / 2 kiếm"
+description = "Tăng +12% tốc độ tấn công và cộng +1.5 giáp từ giáp hông Eo 2 / 2 kiếm."
+category = "attack_speed"
+stat_modifiers = {
+"armor_flat": 1.5,
+"attack_speed_pct": 0.12
+}
+is_canon = true
+notes = "Đã chốt S9: Khẩu Độ Kép, Eo 2 / 2 kiếm, +12% tốc độ tấn công và +1.5 giáp."

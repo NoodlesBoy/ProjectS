@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s10_f_rescue"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "f",
+"speaker": "F",
+"text": "May quá! Cảm ơn cậu rất nhiều, mình là F! Đám thương nhân đó định cướp lõi linh kiện trên cánh bay của mình."
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Tôi là Sam. Ở đây rất nguy hiểm — hãy đi cùng tôi, đôi cánh hỏa lực của cô sẽ giúp ích rất lớn."
+}, {
+"portrait": "f",
+"speaker": "F",
+"text": "Nhất trí! Đã đến lúc cho lũ vệ sĩ chợ đen biết tay!"
+}])

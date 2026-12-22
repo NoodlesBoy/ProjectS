@@ -1,0 +1,4172 @@
+{
+  "Sống sót tại Viện Nghiên Cứu Hà Nội": {
+    "en": "Survive at Hanoi R&D Center",
+    "ko": "하노이 R&D 센터에서 생존하기"
+  },
+  "Trò chơi tự động tạm dừng khi cửa sổ mất tiêu điểm.": {
+    "en": "Game auto-pauses when the window loses focus.",
+    "ko": "창 포커스를 잃으면 게임이 자동 일시정지됩니다."
+  },
+  "Vũ Khí Tối Thượng": {
+    "en": "Ultimate Weapon",
+    "ko": "궁극 무기"
+  },
+  "Lên Level!": {
+    "en": "Level UP!",
+    "ko": "레벨 업!"
+  },
+  "Cấp %d/%d": {
+    "en": "Lv.%d/%d",
+    "ko": "Lv.%d/%d"
+  },
+  "Hồi Phục Năng Lượng Toàn Phần": {
+    "en": "Full Energy Recovery",
+    "ko": "전체 에너지 회복"
+  },
+  "Màn %02d — %s": {
+    "en": "Stage %02d — %s",
+    "ko": "스테이지 %02d — %s"
+  },
+  "Màn %02d — %s (%s)": {
+    "en": "Stage %02d — %s (%s)",
+    "ko": "스테이지 %02d — %s (%s)"
+  },
+  "Xà Beng bảo trì": {
+    "en": "Maintenance Crowbar",
+    "ko": "정비 쇠지렛대"
+  },
+  "Gươm S-Beam": {
+    "en": "S-Beam Sword",
+    "ko": "S-Beam 검"
+  },
+  "Sống sót qua các đợt máy lỗi tại Viện Nghiên Cứu Hà Nội": {
+    "en": "Survive waves of rogue bots at Hanoi R&D Center",
+    "ko": "하노이 R&D 센터의 고장 난 로봇 웨이브에서 생존하세요"
+  },
+  "Tìm hiểu tình hình tại Viện Nghiên Cứu Hà Nội": {
+    "en": "Investigate the situation at Hanoi R&D Center",
+    "ko": "하노이 R&D 센터의 상황을 파악하세요"
+  },
+  "Tiếp cận Kiên Cún Con": {
+    "en": "Approach Kien Puppy",
+    "ko": "강아지 키엔에게 다가가기"
+  },
+  "Nhặt màn hình Galaxy S1": {
+    "en": "Pick up the Galaxy S1 display",
+    "ko": "Galaxy S1 디스플레이 줍기"
+  },
+  "Tìm Xà Beng bảo trì để tự vệ!": {
+    "en": "Find the Maintenance Crowbar to defend yourself!",
+    "ko": "호신용 정비 크로우바를 찾으세요!"
+  },
+  "Thuở sơ khai, ánh sáng Super AMOLED bừng lên giữa màn đêm. Mang trong mình sức mạnh 1 GHz cùng đôi mắt 5 MP, kẻ tiên phong đã khai mở kỷ nguyên Galaxy S.": {
+    "en": "In the beginning, Super AMOLED light flared through the night. Armed with 1 GHz power and a 5 MP eye, the pioneer ushered in the Galaxy S era.",
+    "ko": "태초에 어둠을 가르며 Super AMOLED의 빛이 타올랐다. 1 GHz의 힘과 5 MP의 눈을 지닌 선구자가 Galaxy S 시대의 서막을 열었다."
+  },
+  "Đắm chìm trong thế giới đầy màu sắc của Super AMOLED, từ giờ bạn nhìn đâu cũng thấy màu sắc": {
+    "en": "Immerse yourself in the vivid world of Super AMOLED—from now on, color fills everything you see.",
+    "ko": "Super AMOLED의 다채로운 세계에 빠져보세요. 이제부터 보는 모든 곳에 생생한 색채가 펼쳐집니다."
+  },
+  "VŨ KHÍ CHÍNH — R&D CENTER": {
+    "en": "MAIN WEAPON — R&D CENTER",
+    "ko": "주무기 — R&D CENTER"
+  },
+  "Vũ khí cận chiến tự động quét đánh robot bảo vệ xung quanh Sam!": {
+    "en": "Melee weapon that auto-sweeps security bots around Sam!",
+    "ko": "샘 주변의 경비 로봇을 자동으로 쓸어버리는 근접 무기!"
+  },
+  "Đánh bại Boss HTC M7!": {
+    "en": "Defeat Boss HTC M7!",
+    "ko": "보스 HTC M7을 처치하세요!"
+  },
+  "Đi sang phòng tiếp theo": {
+    "en": "Proceed to the next room",
+    "ko": "다음 방으로 이동하세요"
+  },
+  "Phòng tiếp theo": {
+    "en": "Next Room",
+    "ko": "다음 방"
+  },
+  "Xà Beng": {
+    "en": "Crowbar",
+    "ko": "크로우바"
+  },
+  "Đẩy lùi máy lỗi, thu hồi Giáp chân và tiến tới Sảnh Thoát": {
+    "en": "Repel rogue bots, recover Greaves, and reach the Exit Hall",
+    "ko": "고장 난 로봇을 물리치고 각반을 회수해 탈출 홀로 향하세요"
+  },
+  "Thu hồi Giáp chân (Thiết kế mỏng) theo chỉ hướng!": {
+    "en": "Follow the marker to recover Greaves (Slim Design)!",
+    "ko": "표시를 따라 각반 (슬림 디자인)을 회수하세요!"
+  },
+  "Thiết kế mỏng đã kích hoạt! Chuẩn bị tiến tới Sảnh Thoát!": {
+    "en": "Slim Design activated! Prepare to advance to the Exit Hall!",
+    "ko": "슬림 디자인 활성화! 탈출 홀로 진격할 준비를 하세요!"
+  },
+  "Đã đồng bộ Giáp chân! Đẩy lùi đợt cuối trước Sảnh Thoát!": {
+    "en": "Greaves synced! Hold off the final wave before the Exit Hall!",
+    "ko": "각반 동기화 완료! 탈출 홀 앞 마지막 웨이브를 막아내세요!"
+  },
+  "Kế thừa ánh sáng thuở ban đầu, một hình hài thanh mảnh chỉ 8,49 mm xuất hiện. Sở hữu sức mạnh lõi kép, Super AMOLED Plus và đôi mắt 8 MP, nó bước tiếp trên con đường tiến hóa.": {
+    "en": "Inheriting the primal light, a sleek 8.49 mm form emerged. Powered by dual cores, Super AMOLED Plus, and an 8 MP eye, it marched onward in evolution.",
+    "ko": "태초의 빛을 계승하여 단 8.49mm의 날렵한 형체가 나타났다. 듀얼 코어의 힘과 Super AMOLED Plus, 8 MP의 눈으로 진화의 길을 이어간다."
+  },
+  "Với thiết kế siêu thanh mảnh chỉ 8,49mm. Bạn di chuyển nhanh hơn": {
+    "en": "With an ultra-slim 8.49 mm design, you move faster.",
+    "ko": "단 8.49mm의 초슬림 디자인으로 이동 속도가 빨라집니다."
+  },
+  "BOSS: NEO — Trấn giữ Sảnh Thoát": {
+    "en": "BOSS: NEO — Exit Hall Guardian",
+    "ko": "보스: 네오 — 탈출 홀 수호자"
+  },
+  "Đánh bại Neo đang trấn giữ Sảnh Thoát!": {
+    "en": "Defeat Neo guarding the Exit Hall!",
+    "ko": "탈출 홀을 지키는 네오를 처치하세요!"
+  },
+  "NEO — Trấn giữ Sảnh Thoát": {
+    "en": "NEO — Exit Hall Guardian",
+    "ko": "네오 — 탈출 홀 수호자"
+  },
+  "NEO — Đã ngừng chiến": {
+    "en": "NEO — Stood Down",
+    "ko": "네오 — 전투 중단"
+  },
+  "Đi qua Sảnh Thoát để hoàn thành chặng Viện Nghiên Cứu": {
+    "en": "Cross the Exit Hall to clear the R&D Center stage",
+    "ko": "탈출 홀을 통과해 연구소 구간을 완료하세요"
+  },
+  "Sảnh Thoát": {
+    "en": "Exit Hall",
+    "ko": "탈출 홀"
+  },
+  "Đẩy lùi dị vật Bãi biển Mỹ Khê và thu hồi Galaxy S3": {
+    "en": "Repel My Khe Beach anomalies and recover Galaxy S3",
+    "ko": "미케 해변의 이상 개체를 물리치고 Galaxy S3를 회수하세요"
+  },
+  "Thu hồi Galaxy S3 theo chỉ hướng!": {
+    "en": "Follow the marker to recover Galaxy S3!",
+    "ko": "표시를 따라 Galaxy S3를 회수하세요!"
+  },
+  "Gươm S-Beam đã kích hoạt! Sống sót hết đợt tấn công!": {
+    "en": "S-Beam Blade activated! Survive the assault!",
+    "ko": "S-Beam 블레이드 활성화! 공세를 버텨내세요!"
+  },
+  "Gươm S-Beam đã đồng bộ! Sống sót hết đợt tấn công!": {
+    "en": "S-Beam Blade synced! Survive the assault!",
+    "ko": "S-Beam 블레이드 동기화 완료! 공세를 버텨내세요!"
+  },
+  "Sức mạnh S Beam thức tỉnh, kết nối chỉ bằng một cú chạm. Biết lắng nghe qua S Voice, thấu hiểu ánh nhìn với Smart Stay, khai mở kỷ nguyên kết nối mới.": {
+    "en": "The power of S Beam awakened, connecting with a single tap. Listening via S Voice and reading your gaze with Smart Stay, it opened a new era of connection.",
+    "ko": "단 한 번의 터치로 연결되는 S Beam의 힘이 깨어났다. S Voice로 귀 기울이고 Smart Stay로 시선을 읽어내며 새로운 연결의 시대를 열었다."
+  },
+  "S-Beam chia sẻ siêu nhanh. Bạn unlock vũ khí mới": {
+    "en": "S-Beam shares at hyper speed. New weapon unlocked!",
+    "ko": "초고속 공유 S-Beam! 새로운 무기가 해금되었습니다."
+  },
+  "Nhặt Galaxy S3 để hoàn thành màn S3!": {
+    "en": "Pick up Galaxy S3 to clear Stage S3!",
+    "ko": "Galaxy S3를 회수해 S3 스테이지를 완료하세요!"
+  },
+  "Vượt tuyến phòng thủ Bán đảo Sơn Trà và thu hồi Galaxy S4": {
+    "en": "Breach Son Tra Peninsula defenses and recover Galaxy S4",
+    "ko": "선짜 반도 방어선을 돌파하고 Galaxy S4를 회수하세요"
+  },
+  "Thu hồi Galaxy S4 theo chỉ hướng!": {
+    "en": "Follow the marker to recover Galaxy S4!",
+    "ko": "표시를 따라 Galaxy S4를 회수하세요!"
+  },
+  "Mũ bảo hiểm full-face đã kích hoạt! Sống sót hết đợt tấn công!": {
+    "en": "Full-Face Helmet activated! Survive the assault!",
+    "ko": "풀페이스 헬멧 활성화! 공세를 버텨내세요!"
+  },
+  "Mũ bảo hiểm full-face đã đồng bộ! Sống sót hết đợt tấn công!": {
+    "en": "Full-Face Helmet synced! Survive the assault!",
+    "ko": "풀페이스 헬멧 동기화 완료! 공세를 버텨내세요!"
+  },
+  "Kính cường lực Galaxy S4 đã tiến hóa thành Mũ bảo hiểm full-face! Tăng vĩnh viễn giáp (+1) và HP tối đa (+15) cho Sam.": {
+    "en": "Galaxy S4 tempered glass evolved into a Full-Face Helmet! Permanently grants Sam +1 Armor and +15 Max HP.",
+    "ko": "Galaxy S4 강화유리가 풀페이스 헬멧으로 진화했습니다! 샘의 방어력(+1)과 최대 HP(+15)가 영구 증가합니다."
+  },
+  "Bền bỉ cùng kính cường lực Corning Gorilla Glass 3. Bạn được tăng giáp": {
+    "en": "Built tough with Corning Gorilla Glass 3. Armor increased!",
+    "ko": "견고한 Corning Gorilla Glass 3로 방어력이 상승합니다."
+  },
+  "Nhặt Galaxy S4 để hoàn thành màn S4!": {
+    "en": "Pick up Galaxy S4 to clear Stage S4!",
+    "ko": "Galaxy S4를 회수해 S4 스테이지를 완료하세요!"
+  },
+  "Giữ vững nhịp Cầu Rồng Sông Hàn và thu hồi Galaxy S5": {
+    "en": "Hold the Han River Dragon Bridge and recover Galaxy S5",
+    "ko": "한강 용다리의 전선을 사수하고 Galaxy S5를 회수하세요"
+  },
+  "Thu hồi Galaxy S5 theo chỉ hướng!": {
+    "en": "Follow the marker to recover Galaxy S5!",
+    "ko": "표시를 따라 Galaxy S5를 회수하세요!"
+  },
+  "Giáp thân IP67 đã kích hoạt! Chuẩn bị đối đầu Thủ Lĩnh Cầu Rồng!": {
+    "en": "IP67 Body Armor activated! Prepare to face the Dragon Bridge Overlord!",
+    "ko": "IP67 바디 아머 활성화! 용다리 군주와의 결전을 준비하세요!"
+  },
+  "Giáp thân IP67 đã kích hoạt! Đánh bại Thủ Lĩnh Cầu Rồng!": {
+    "en": "IP67 Body Armor activated! Defeat the Dragon Bridge Overlord!",
+    "ko": "IP67 바디 아머 활성화! 용다리 군주를 처치하세요!"
+  },
+  "Giáp thân IP67 đã đồng bộ!": {
+    "en": "IP67 Body Armor synced!",
+    "ko": "IP67 바디 아머 동기화 완료!"
+  },
+  "Chuẩn kháng nước IP67 từ Galaxy S5 đã hợp nhất thành Giáp thân! Tăng vĩnh viễn giáp (+1) và HP tối đa (+20) cho Sam.": {
+    "en": "Galaxy S5's IP67 water resistance fused into Body Armor! Permanently grants Sam +1 Armor and +20 Max HP.",
+    "ko": "Galaxy S5의 IP67 방수 규격이 바디 아머로 융합되었습니다! 샘의 방어력(+1)과 최대 HP(+20)가 영구 증가합니다."
+  },
+  "Chiếc Galaxy S đầu tiên hỗ trợ IP67. Bạn được tăng giáp": {
+    "en": "The first Galaxy S with IP67 protection. Armor increased!",
+    "ko": "최초로 IP67을 지원한 Galaxy S입니다. 방어력이 상승합니다."
+  },
+  "BOSS: THỦ LĨNH CẦU RỒNG": {
+    "en": "BOSS: DRAGON BRIDGE OVERLORD",
+    "ko": "보스: 용다리 군주"
+  },
+  "Đánh bại Thủ Lĩnh Cầu Rồng trên sông Hàn!": {
+    "en": "Defeat the Dragon Bridge Overlord on the Han River!",
+    "ko": "한강 위의 용다리 군주를 처치하세요!"
+  },
+  "THỦ LĨNH CẦU RỒNG — Sông Hàn": {
+    "en": "DRAGON BRIDGE OVERLORD — Han River",
+    "ko": "용다리 군주 — 한강"
+  },
+  "Thu hồi Galaxy S5 để hoàn tất Cầu Rồng!": {
+    "en": "Recover Galaxy S5 to clear Dragon Bridge!",
+    "ko": "Galaxy S5를 회수해 용다리를 완료하세요!"
+  },
+  "Bãi biển / Đà Nẵng": {
+    "en": "Beach / Da Nang",
+    "ko": "해변 / 다낭"
+  },
+  "Dễ (Thử Nghiệm)": {
+    "en": "Easy (Trial)",
+    "ko": "쉬움 (시험)"
+  },
+  "Dễ": {
+    "en": "Easy",
+    "ko": "쉬움"
+  },
+  "Bình Thường (Chuẩn)": {
+    "en": "Normal (Standard)",
+    "ko": "보통 (표준)"
+  },
+  "Bình Thường": {
+    "en": "Normal",
+    "ko": "보통"
+  },
+  "Khó (Quá Tải)": {
+    "en": "Hard (Overload)",
+    "ko": "어려움 (과부하)"
+  },
+  "Khó": {
+    "en": "Hard",
+    "ko": "어려움"
+  },
+  "Ác Mộng (Hủy Diệt)": {
+    "en": "Nightmare (Annihilation)",
+    "ko": "악몽 (파멸)"
+  },
+  "Ác Mộng": {
+    "en": "Nightmare",
+    "ko": "악몽"
+  },
+  "Xà Beng Hồ Quang Phá Giáp": {
+    "en": "Armor-Piercing Arc Crowbar",
+    "ko": "장갑 관통 아크 크로우바"
+  },
+  "Vòng cung 360° điện từ xanh-trắng, tự động phóng sét lan & bóng ảnh xung kích!": {
+    "en": "360° cyan-white EM arc that auto-chains lightning and shockwave afterimages!",
+    "ko": "청백색 360° 전자기 호를 그리며 연쇄 번개와 충격파 잔상을 자동 방출합니다!"
+  },
+  "Thần Kiếm S-Beam Vĩnh Cửu": {
+    "en": "Eternal S-Beam Blade",
+    "ko": "영원의 S-Beam 블레이드"
+  },
+  "Chém liên hoàn chữ X 0.42s, phóng kiếm khí 280px & chớp tinh vân mỗi đòn thứ 5!": {
+    "en": "0.42s X-cross combos, 280px sword waves & a nebula flash every 5th hit!",
+    "ko": "0.42초 X자 연속 베기, 280px 검기 방출 및 5타마다 성운 섬광 발동!"
+  },
+  "Vòng Xoay Lượng Tử Vĩnh Cửu": {
+    "en": "Eternal Quantum Orbit",
+    "ko": "영원의 양자 궤도"
+  },
+  "Thêm vòng trong quay ngược chiều + tia laser nối vi mạch, tốc độ +35%!": {
+    "en": "Adds a counter-rotating inner ring + circuit-link lasers, +35% speed!",
+    "ko": "역회전 내부 링 + 회로 연결 레이저 추가, 속도 +35%!"
+  },
+  "Trường Thực Thể Hấp Thụ": {
+    "en": "Absorbing Entity Field",
+    "ko": "흡수 실체 역장"
+  },
+  "Mở rộng +35%, tick 0.30s & tích lũy +1 DMG vĩnh viễn mỗi 60 HP hồi!": {
+    "en": "Expands +35%, 0.30s tick & stacks +1 permanent DMG per 60 HP healed!",
+    "ko": "범위 +35% 확장, 0.30초 틱 & 60 HP 회복마다 피해 +1 영구 누적!"
+  },
+  "Pháo Tuyến NO-FUTURE": {
+    "en": "NO-FUTURE Railcannon",
+    "ko": "NO-FUTURE 레일포"
+  },
+  "Tia laser cầu vồng phát nổ 54px mỗi khi nảy tường & bắn phản đòn khi bị đánh!": {
+    "en": "Rainbow lasers explode in 54px on every wall bounce & counter-fire when hit!",
+    "ko": "무지개 레이저가 벽에 튕길 때마다 54px 폭발 및 피격 시 반격 사격!"
+  },
+  "Lò Phản Ứng Di Động La Borra": {
+    "en": "La Borra Mobile Reactor",
+    "ko": "라 보라 이동형 원자로"
+  },
+  "Vùng plasma phình to 1.65× theo thời gian và trôi theo vị trí Sam!": {
+    "en": "Plasma zones swell 1.65× over time and drift toward Sam!",
+    "ko": "플라즈마 지대가 시간에 따라 1.65× 커지며 샘의 위치를 따라 이동합니다!"
+  },
+  "Vòng Xoáy Tử Thần": {
+    "en": "Death Vortex",
+    "ko": "죽음의 소용돌이"
+  },
+  "Phóng vòng tròn 9 lưỡi hái plasma tỏa 360° xuyên vô hạn toàn màn hình!": {
+    "en": "Launches a 360° ring of 9 plasma scythes with infinite screen-wide pierce!",
+    "ko": "화면 전체를 무한 관통하는 플라즈마 낫 9개를 360° 원형으로 발사합니다!"
+  },
+  "Hồi Âm Tần Số Mannajja": {
+    "en": "Mannajja Resonance Echo",
+    "ko": "만나자 주파수 공명"
+  },
+  "Sóng giao thoa cực rộng phát nhịp liên hồi & làm chậm vĩnh viễn kẻ địch!": {
+    "en": "Ultra-wide pulsing interference waves that permanently slow enemies!",
+    "ko": "초광역 간섭 파동을 연속 방출해 적을 영구적으로 둔화시킵니다!"
+  },
+  "Vạn Nhẫn Quang Học": {
+    "en": "Myriad Optical Blades",
+    "ko": "만화 광학 칼날"
+  },
+  "Xả dòng dao laser bất tận siêu thanh 820 px/s xuyên 3 mục tiêu!": {
+    "en": "Unleashes an endless stream of 820 px/s supersonic laser knives piercing 3 foes!",
+    "ko": "초음속 820 px/s의 끝없는 레이저 단검 세례로 적 3명을 관통합니다!"
+  },
+  "Vòng Lặp Thiên Lôi": {
+    "en": "Thunderbolt Loop",
+    "ko": "천둥 번개 루프"
+  },
+  "Mỗi điểm sét đánh 2 lần liên tiếp kèm vòng sóng điện thứ cấp sau 0.25s!": {
+    "en": "Each strike hits twice in a row with a secondary shock ring after 0.25s!",
+    "ko": "각 지점에 번개가 2연타로 내리꽂히며 0.25초 후 2차 전기 파동이 발생합니다!"
+  },
+  "[Đề xuất tạm]": {
+    "en": "[Story Preview]",
+    "ko": "[스토리 프리뷰]"
+  },
+  "Hiện toàn bộ [Enter]": {
+    "en": "Show All [Enter]",
+    "ko": "모두 보기 [Enter]"
+  },
+  "Tiếp tục [Enter]": {
+    "en": "Continue [Enter]",
+    "ko": "계속 [Enter]"
+  },
+  "Tiếp theo [Enter]": {
+    "en": "Next [Enter]",
+    "ko": "다음 [Enter]"
+  },
+  "Kiên Cún Con": {
+    "en": "Kien the Puppy",
+    "ko": "강아지 키엔"
+  },
+  "Bỏ qua": {
+    "en": "Skip",
+    "ko": "건너뛰기"
+  },
+  "BOSS ĐANG XUẤT HIỆN!": {
+    "en": "BOSS INCOMING!",
+    "ko": "보스 출현 중!"
+  },
+  "ĐANG MỞ RƯƠNG ELITE...": {
+    "en": "OPENING ELITE CHEST...",
+    "ko": "엘리트 상자 여는 중..."
+  },
+  "SIÊU RƯƠNG ELITE\\nx3 NÂNG CẤP!": {
+    "en": "SUPER ELITE CHEST\\nx3 UPGRADES!",
+    "ko": "슈퍼 엘리트 상자\\n업그레이드 x3!"
+  },
+  "SIÊU RƯƠNG ELITE\nx3 NÂNG CẤP!": {
+    "en": "SUPER ELITE CHEST\nx3 UPGRADES!",
+    "ko": "슈퍼 엘리트 상자\n업그레이드 x3!"
+  },
+  "RƯƠNG ELITE\\nx2 NÂNG CẤP!": {
+    "en": "ELITE CHEST\\nx2 UPGRADES!",
+    "ko": "엘리트 상자\\n업그레이드 x2!"
+  },
+  "RƯƠNG ELITE\nx2 NÂNG CẤP!": {
+    "en": "ELITE CHEST\nx2 UPGRADES!",
+    "ko": "엘리트 상자\n업그레이드 x2!"
+  },
+  "RƯƠNG ELITE\\nx1 NÂNG CẤP!": {
+    "en": "ELITE CHEST\\nx1 UPGRADE!",
+    "ko": "엘리트 상자\\n업그레이드 x1!"
+  },
+  "RƯƠNG ELITE\nx1 NÂNG CẤP!": {
+    "en": "ELITE CHEST\nx1 UPGRADE!",
+    "ko": "엘리트 상자\n업그레이드 x1!"
+  },
+  "Nâng cấp": {
+    "en": "Upgrade",
+    "ko": "업그레이드"
+  },
+  "Nhận thưởng [Enter]": {
+    "en": "Claim [Enter]",
+    "ko": "보상 받기 [Enter]"
+  },
+  "Mục tiêu": {
+    "en": "Objective",
+    "ko": "목표"
+  },
+  "Tạm dừng [Esc]": {
+    "en": "Pause [Esc]",
+    "ko": "일시정지 [Esc]"
+  },
+  "Mục tiêu: Sống sót tại Viện Nghiên Cứu Hà Nội": {
+    "en": "Objective: Survive at Hanoi R&D Center",
+    "ko": "목표: 하노이 R&D 센터에서 생존하기"
+  },
+  "NHẶT ĐƯỢC VẬT PHẨM": {
+    "en": "ITEM ACQUIRED",
+    "ko": "아이템 획득"
+  },
+  "Mô tả vật phẩm.": {
+    "en": "Item description.",
+    "ko": "아이템 설명."
+  },
+  "Chính xác!": {
+    "en": "Correct!",
+    "ko": "정답!"
+  },
+  "Chưa chính xác!": {
+    "en": "Not quite!",
+    "ko": "오답!"
+  },
+  "[Phím %d]": {
+    "en": "[Key %d]",
+    "ko": "[키 %d]"
+  },
+  "Cấp %d / %d": {
+    "en": "Lv. %d / %d",
+    "ko": "Lv. %d / %d"
+  },
+  "THĂNG CẤP": {
+    "en": "LEVEL UP",
+    "ko": "레벨 업"
+  },
+  "Để nâng cấp sức mạnh hãy trả lời câu hỏi sau.": {
+    "en": "Answer this question to power up.",
+    "ko": "힘을 강화하려면 다음 문제에 답하세요."
+  },
+  "Câu hỏi về Samsung": {
+    "en": "Samsung Trivia",
+    "ko": "삼성 퀴즈"
+  },
+  "Giải thích.": {
+    "en": "Explanation.",
+    "ko": "해설."
+  },
+  "Chọn nâng cấp →": {
+    "en": "Pick Upgrade →",
+    "ko": "업그레이드 선택 →"
+  },
+  "CHỌN NÂNG CẤP": {
+    "en": "CHOOSE UPGRADE",
+    "ko": "업그레이드 선택"
+  },
+  "Chọn bằng chuột hoặc [1] [2] [3]": {
+    "en": "Click or press [1] [2] [3]",
+    "ko": "클릭 또는 [1] [2] [3] 키로 선택"
+  },
+  "Mục tiêu (1m)": {
+    "en": "Objective (1m)",
+    "ko": "목표 (1m)"
+  },
+  "Chưa có nâng cấp trong lượt này.": {
+    "en": "No upgrades in this run yet.",
+    "ko": "이번 런에서 획득한 업그레이드가 없습니다."
+  },
+  "• %s (Cấp %d)": {
+    "en": "• %s (Lv.%d)",
+    "ko": "• %s (Lv.%d)"
+  },
+  "Chưa mở khóa nâng cấp vĩnh viễn nào.": {
+    "en": "No permanent upgrades unlocked yet.",
+    "ko": "아직 해금된 영구 업그레이드가 없습니다."
+  },
+  "TẠM DỪNG": {
+    "en": "PAUSED",
+    "ko": "일시정지"
+  },
+  "Nâng cấp lượt hiện tại (Tạm)": {
+    "en": "Run Upgrades (Temp)",
+    "ko": "현재 런 업그레이드 (임시)"
+  },
+  "Nâng cấp vĩnh viễn (Giữ qua màn)": {
+    "en": "Permanent Upgrades (Kept)",
+    "ko": "영구 업그레이드 (스테이지 유지)"
+  },
+  "Cài đặt nhanh (Lưu tự động)": {
+    "en": "Quick Settings (Auto-saved)",
+    "ko": "빠른 설정 (자동 저장)"
+  },
+  "Âm lượng tổng": {
+    "en": "Master Volume",
+    "ko": "마스터 볼륨"
+  },
+  "Nhạc nền (Music)": {
+    "en": "Music",
+    "ko": "배경음 (Music)"
+  },
+  "Hiệu ứng (SFX)": {
+    "en": "SFX",
+    "ko": "효과음 (SFX)"
+  },
+  "Giao diện (UI)": {
+    "en": "UI Volume",
+    "ko": "UI 효과음"
+  },
+  "Hiện số sát thương": {
+    "en": "Damage Numbers",
+    "ko": "피해량 수치 표시"
+  },
+  "Giảm chớp sáng": {
+    "en": "Reduce Flashes",
+    "ko": "화면 번쩍임 감소"
+  },
+  "Giảm rung màn hình": {
+    "en": "Reduce Screen Shake",
+    "ko": "화면 흔들림 감소"
+  },
+  "Tiếp tục": {
+    "en": "Resume",
+    "ko": "계속하기"
+  },
+  "Cài đặt nhanh": {
+    "en": "Quick Settings",
+    "ko": "빠른 설정"
+  },
+  "Chơi lại màn": {
+    "en": "Restart Stage",
+    "ko": "스테이지 재시작"
+  },
+  "Về menu chính": {
+    "en": "Main Menu",
+    "ko": "메인 메뉴"
+  },
+  "Vật phẩm thu hồi: %s": {
+    "en": "Recovered Item: %s",
+    "ko": "회수한 아이템: %s"
+  },
+  "VĨNH VIỄN — GIỮ QUA CÁC MÀN": {
+    "en": "PERMANENT — KEPT ACROSS STAGES",
+    "ko": "영구 — 모든 스테이지 유지"
+  },
+  "Màn 01 — S1": {
+    "en": "Stage 01 — S1",
+    "ko": "스테이지 01 — S1"
+  },
+  "Super AMOLED — Mở màu thế giới": {
+    "en": "Super AMOLED — Unlock World Color",
+    "ko": "Super AMOLED — 세계의 색채 해금"
+  },
+  "Vật phẩm thu hồi: Galaxy S1 (Super AMOLED)": {
+    "en": "Recovered Item: Galaxy S1 (Super AMOLED)",
+    "ko": "회수한 아이템: Galaxy S1 (Super AMOLED)"
+  },
+  "Khôi phục toàn bộ phổ màu sống động của thế giới vĩnh viễn.": {
+    "en": "Permanently restores the world's full, vibrant color spectrum.",
+    "ko": "세상의 생생한 전체 컬러 스펙트럼을 영구적으로 복원합니다."
+  },
+  "Xác nhận & Tiếp tục [Enter]": {
+    "en": "Confirm & Continue [Enter]",
+    "ko": "확인 및 계속 [Enter]"
+  },
+  "HOÀN THÀNH NHIỆM VỤ": {
+    "en": "MISSION COMPLETE",
+    "ko": "임무 완료"
+  },
+  "Sam đã vượt qua thử thách thành công!": {
+    "en": "Sam cleared the challenge!",
+    "ko": "샘이 시련을 성공적으로 돌파했습니다!"
+  },
+  "NHIỆM VỤ THẤT BẠI": {
+    "en": "MISSION FAILED",
+    "ko": "임무 실패"
+  },
+  "Hệ thống giáp quá tải. Hãy thử lại với chiến thuật khác!": {
+    "en": "Armor system overloaded. Try a different strategy!",
+    "ko": "아머 시스템 과부하. 다른 전략으로 다시 도전하세요!"
+  },
+  "Thời gian sống sót: %s   •   Hạ gục: %d   •   Cấp đạt được: %d   •   Đợt: %d": {
+    "en": "Survived: %s   •   Kills: %d   •   Level: %d   •   Wave: %d",
+    "ko": "생존 시간: %s   •   처치: %d   •   도달 레벨: %d   •   웨이브: %d"
+  },
+  "NÂNG CẤP VĨNH VIỄN MỚI: %s": {
+    "en": "NEW PERMANENT UPGRADE: %s",
+    "ko": "신규 영구 업그레이드: %s"
+  },
+  "Mở khóa màn tiếp theo: %s": {
+    "en": "Next Stage Unlocked: %s",
+    "ko": "다음 스테이지 해금: %s"
+  },
+  "Thời gian sống sót: 01:45  •  Hạ gục: 0": {
+    "en": "Survived: 01:45  •  Kills: 0",
+    "ko": "생존 시간: 01:45  •  처치: 0"
+  },
+  "NÂNG CẤP VĨNH VIỄN MỚI: Super AMOLED": {
+    "en": "NEW PERMANENT UPGRADE: Super AMOLED",
+    "ko": "신규 영구 업그레이드: Super AMOLED"
+  },
+  "Mở khóa màn tiếp theo: 02. S2": {
+    "en": "Next Stage Unlocked: 02. S2",
+    "ko": "다음 스테이지 해금: 02. S2"
+  },
+  "Chơi lại": {
+    "en": "Retry",
+    "ko": "다시하기"
+  },
+  "Chọn màn": {
+    "en": "Stage Select",
+    "ko": "스테이지 선택"
+  },
+  "Đã mở": {
+    "en": "Unlocked",
+    "ko": "해금됨"
+  },
+  "Chưa mở (Đơn sắc)": {
+    "en": "Locked (Monochrome)",
+    "ko": "미해금 (흑백)"
+  },
+  "Tiến độ chiến dịch: %d / 17 thế hệ  •  Thế giới màu Super AMOLED: %s": {
+    "en": "Campaign: %d / 17 Gens  •  Super AMOLED Color: %s",
+    "ko": "캠페인 진행도: %d / 17세대  •  Super AMOLED 컬러: %s"
+  },
+  "Chưa có dữ liệu lưu. Nhấn 'Chơi mới' để bắt đầu Màn 01 — S1 (Viện Nghiên Cứu Hà Nội).": {
+    "en": "No save data. Tap 'New Game' to start Stage 01 — S1 (Hanoi R&D Center).",
+    "ko": "저장 데이터가 없습니다. '새 게임'을 눌러 스테이지 01 — S1(하노이 R&D 센터)을 시작하세요."
+  },
+  "Hành trình 17 thế hệ Galaxy S": {
+    "en": "Journey Across 17 Galaxy S Generations",
+    "ko": "17세대 Galaxy S의 여정"
+  },
+  "Chơi mới": {
+    "en": "New Game",
+    "ko": "새 게임"
+  },
+  "Hồ sơ Sam": {
+    "en": "Sam's Profile",
+    "ko": "샘 프로필"
+  },
+  "Cài đặt": {
+    "en": "Settings",
+    "ko": "설정"
+  },
+  "Thoát": {
+    "en": "Quit",
+    "ko": "종료"
+  },
+  "Đang tải tiến độ...": {
+    "en": "Loading progress...",
+    "ko": "진행 상황 불러오는 중..."
+  },
+  "XÁC NHẬN CHƠI MỚI": {
+    "en": "CONFIRM NEW GAME",
+    "ko": "새 게임 확인"
+  },
+  "Tiến trình hiện tại sẽ bị xóa và bắt đầu lại từ Màn 01 — S1. Bạn có chắc muốn tiếp tục?": {
+    "en": "Current progress will be erased and restarted from Stage 01 — S1. Continue?",
+    "ko": "현재 진행 상황이 삭제되고 스테이지 01 — S1부터 다시 시작합니다. 계속하시겠습니까?"
+  },
+  "Hủy": {
+    "en": "Cancel",
+    "ko": "취소"
+  },
+  "Xác nhận chơi mới": {
+    "en": "Confirm New Game",
+    "ko": "새 게임 시작"
+  },
+  "CHỌN MÀN": {
+    "en": "STAGE SELECT",
+    "ko": "스테이지 선택"
+  },
+  "HP Quái x%.2f  •  HP Boss x%.2f  •  Sát thương x%.2f": {
+    "en": "Mob HP x%.2f  •  Boss HP x%.2f  •  DMG x%.2f",
+    "ko": "적 HP x%.2f  •  보스 HP x%.2f  •  피해량 x%.2f"
+  },
+  "Tốc độ x%.2f  •  Mật độ x%.2f  •  Tinh anh %s  •  XP x%.2f": {
+    "en": "Speed x%.2f  •  Density x%.2f  •  Elite %s  •  XP x%.2f",
+    "ko": "속도 x%.2f  •  밀도 x%.2f  •  엘리트 %s  •  XP x%.2f"
+  },
+  "Hoàn thành: %d / %d màn  •  Nâng cấp vĩnh viễn đã nhận: %d / %d": {
+    "en": "Cleared: %d / %d stages  •  Perm. Upgrades: %d / %d",
+    "ko": "완료: %d / %d 스테이지  •  영구 업그레이드 획득: %d / %d"
+  },
+  "[Đã hoàn thành]": {
+    "en": "[Cleared]",
+    "ko": "[완료]"
+  },
+  "[Đã mở khóa]": {
+    "en": "[Unlocked]",
+    "ko": "[해금됨]"
+  },
+  "[Chưa mở khóa]": {
+    "en": "[Locked]",
+    "ko": "[잠김]"
+  },
+  "Trạng thái nâng cấp: Đã nhận": {
+    "en": "Upgrade Status: Acquired",
+    "ko": "업그레이드 상태: 획득 완료"
+  },
+  "Trạng thái nâng cấp: Chưa nhận": {
+    "en": "Upgrade Status: Not Acquired",
+    "ko": "업그레이드 상태: 미획득"
+  },
+  "Chơi màn": {
+    "en": "Play Stage",
+    "ko": "스테이지 시작"
+  },
+  "Chưa triển khai (Giai đoạn sau)": {
+    "en": "Not Yet Implemented (Later Phase)",
+    "ko": "미구현 (추후 업데이트)"
+  },
+  "Đã vượt qua": {
+    "en": "Cleared",
+    "ko": "클리어"
+  },
+  "Chưa vượt qua": {
+    "en": "Not Cleared",
+    "ko": "미클리어"
+  },
+  "← Quay lại": {
+    "en": "← Back",
+    "ko": "← 뒤로"
+  },
+  "◄ Quay lại": {
+    "en": "◄ Back",
+    "vi": "◄ Quay lại",
+    "ko": "◄ 뒤로"
+  },
+  "Hoàn thành: 0 / 17 màn": {
+    "en": "Cleared: 0 / 17 stages",
+    "ko": "완료: 0 / 17 스테이지"
+  },
+  "ĐỘ KHÓ CHIẾN DỊCH": {
+    "en": "CAMPAIGN DIFFICULTY",
+    "ko": "캠페인 난이도"
+  },
+  "HP Quái x1.00  •  HP Boss x1.00  •  Sát thương x1.00\nTốc độ x1.00  •  Mật độ x1.00  •  Tinh anh 1-2  •  XP x1.00": {
+    "en": "Mob HP x1.00  •  Boss HP x1.00  •  DMG x1.00\nSpeed x1.00  •  Density x1.00  •  Elite 1-2  •  XP x1.00",
+    "ko": "적 HP x1.00  •  보스 HP x1.00  •  피해량 x1.00\n속도 x1.00  •  밀도 x1.00  •  엘리트 1-2  •  XP x1.00"
+  },
+  "Tiến độ chiến dịch: %d / %d thế hệ Galaxy S": {
+    "en": "Campaign Progress: %d / %d Galaxy S Gens",
+    "ko": "캠페인 진행도: %d / %d Galaxy S 세대"
+  },
+  "Thế giới màu Super AMOLED: Đã mở (Vĩnh viễn)": {
+    "en": "Super AMOLED World Color: Unlocked (Perm.)",
+    "ko": "Super AMOLED 세계 컬러: 해금됨 (영구)"
+  },
+  "Thế giới màu Super AMOLED: Chưa mở (Đơn sắc)": {
+    "en": "Super AMOLED World Color: Locked (Mono)",
+    "ko": "Super AMOLED 세계 컬러: 미해금 (흑백)"
+  },
+  "HP tối đa": {
+    "en": "Max HP",
+    "ko": "최대 HP"
+  },
+  "Tốc độ di chuyển": {
+    "en": "Move Speed",
+    "ko": "이동 속도"
+  },
+  "Giáp (Giảm sát thương)": {
+    "en": "Armor (DMG Reduction)",
+    "ko": "방어력 (피해 감소)"
+  },
+  "Tốc độ đánh": {
+    "en": "Attack Speed",
+    "ko": "공격 속도"
+  },
+  "Sát thương": {
+    "en": "Damage",
+    "ko": "피해량"
+  },
+  "Hồi máu": {
+    "en": "HP Regen",
+    "ko": "체력 재생"
+  },
+  "%.1f HP/giây": {
+    "en": "%.1f HP/sec",
+    "ko": "%.1f HP/초"
+  },
+  "Vũ khí khởi đầu": {
+    "en": "Starting Weapon",
+    "ko": "시작 무기"
+  },
+  "Chưa có nâng cấp vĩnh viễn nào.\\nThu hồi Galaxy S1 tại Màn 01 (S1) để mở màu thế giới vĩnh viễn!": {
+    "en": "No permanent upgrades yet.\\nRecover Galaxy S1 in Stage 01 (S1) to permanently unlock world color!",
+    "ko": "아직 영구 업그레이드가 없습니다.\\n스테이지 01 (S1)에서 Galaxy S1을 회수해 세계 컬러를 영구 해금하세요!"
+  },
+  "Chưa có nâng cấp vĩnh viễn nào.\nThu hồi Galaxy S1 tại Màn 01 (S1) để mở màu thế giới vĩnh viễn!": {
+    "en": "No permanent upgrades yet.\nRecover Galaxy S1 in Stage 01 (S1) to permanently unlock world color!",
+    "ko": "아직 영구 업그레이드가 없습니다.\n스테이지 01 (S1)에서 Galaxy S1을 회수해 세계 컬러를 영구 해금하세요!"
+  },
+  "%s — Vật phẩm: %s": {
+    "en": "%s — Item: %s",
+    "ko": "%s — 아이템: %s"
+  },
+  "Nâng cấp vĩnh viễn đã mở khóa.": {
+    "en": "Permanent upgrade unlocked.",
+    "ko": "영구 업그레이드가 해금되었습니다."
+  },
+  "HỒ SƠ CHIẾN BINH — SAM": {
+    "en": "WARRIOR PROFILE — SAM",
+    "ko": "전사 프로필 — 샘"
+  },
+  "Chiến binh cyborg — Giáp trắng, xanh dương & tím than.": {
+    "en": "Cyborg warrior — White, blue & indigo armor.",
+    "ko": "사이보그 전사 — 화이트, 블루 & 인디고 아머."
+  },
+  "Tiến độ chiến dịch: 0 / 17 thế hệ Galaxy S": {
+    "en": "Campaign Progress: 0 / 17 Galaxy S Gens",
+    "ko": "캠페인 진행도: 0 / 17 Galaxy S 세대"
+  },
+  "Thế giới màu Super AMOLED: Chưa mở": {
+    "en": "Super AMOLED World Color: Locked",
+    "ko": "Super AMOLED 세계 컬러: 미해금"
+  },
+  "CHỈ SỐ HIỆN TẠI (NỀN + VĨNH VIỄN)": {
+    "en": "CURRENT STATS (BASE + PERM.)",
+    "ko": "현재 능력치 (기본 + 영구)"
+  },
+  "NÂNG CẤP VĨNH VIỄN & TRANG BỊ ĐÃ MỞ KHÓA": {
+    "en": "PERMANENT UPGRADES & UNLOCKED GEAR",
+    "ko": "해금된 영구 업그레이드 및 장비"
+  },
+  "Nhỏ (90%)": {
+    "en": "Small (90%)",
+    "ko": "작게 (90%)"
+  },
+  "Vừa (100%)": {
+    "en": "Medium (100%)",
+    "ko": "보통 (100%)"
+  },
+  "Lớn (115%)": {
+    "en": "Large (115%)",
+    "ko": "크게 (115%)"
+  },
+  "Kiểu hiệu ứng": {
+    "en": "Visual Style",
+    "ko": "이펙트 스타일"
+  },
+  "Kết Hợp (Sprite + Neon)": {
+    "en": "Hybrid (Sprite + Neon)",
+    "ko": "하이브리드 (Sprite + Neon)"
+  },
+  "Sprite Pixel (Gốc)": {
+    "en": "Pixel Sprite (Original)",
+    "ko": "픽셀 Sprite (원본)"
+  },
+  "Đã mở khóa tất cả màn chơi": {
+    "en": "All stages unlocked",
+    "ko": "모든 스테이지 해금 완료"
+  },
+  "Đã mở khóa toàn bộ %d / %d màn (bao gồm S1, S2 có thể chơi ngay).": {
+    "en": "Unlocked all %d / %d stages (including playable S1 & S2).",
+    "ko": "전체 %d / %d 스테이지 해금 완료 (S1, S2 즉시 플레이 가능)."
+  },
+  "Đã cập nhật: %d / %d màn.": {
+    "en": "Updated: %d / %d stages.",
+    "ko": "업데이트됨: %d / %d 스테이지."
+  },
+  "Mở khóa tất cả màn chơi": {
+    "en": "Unlock All Stages",
+    "ko": "모든 스테이지 해금"
+  },
+  "Đang mở khóa: %d / %d màn.": {
+    "en": "Unlocked: %d / %d stages.",
+    "ko": "해금된 스테이지: %d / %d."
+  },
+  "CÀI ĐẶT HỆ THỐNG": {
+    "en": "SYSTEM SETTINGS",
+    "ko": "시스템 설정"
+  },
+  "ÂM THANH": {
+    "en": "AUDIO",
+    "ko": "사운드"
+  },
+  "Âm lượng tổng (Master)": {
+    "en": "Master Volume",
+    "ko": "마스터 볼륨"
+  },
+  "Thử âm thanh SFX": {
+    "en": "Test SFX",
+    "ko": "SFX 테스트"
+  },
+  "HIỂN THỊ & TRỢ NĂNG": {
+    "en": "DISPLAY & ACCESSIBILITY",
+    "ko": "화면 및 접근성"
+  },
+  "Tự động tạm dừng khi mất tiêu điểm": {
+    "en": "Auto-pause on focus loss",
+    "ko": "포커스 해제 시 자동 일시정지"
+  },
+  "Cỡ chữ": {
+    "en": "Font Size",
+    "ko": "글자 크기"
+  },
+  "TIẾN TRÌNH & MÀN CHƠI": {
+    "en": "PROGRESS & STAGES",
+    "ko": "진행도 및 스테이지"
+  },
+  "Đã mở khóa: 1 / 17 màn": {
+    "en": "Unlocked: 1 / 17 stages",
+    "ko": "해금됨: 1 / 17 스테이지"
+  },
+  "Đây là đâu ? Tôi là ai ?": {
+    "en": "Where am I? Who am I?",
+    "ko": "여긴 어디지? 난 누구지?"
+  },
+  "Khung Thử Nghiệm Nặng": {
+    "en": "Heavy Test Frame",
+    "ko": "중형 테스트 프레임"
+  },
+  "Cua Cơ Khí Mỹ Khê": {
+    "en": "My Khe Mecha-Crab",
+    "ko": "미케 메카 크랩"
+  },
+  "Golem Đá Sơn Trà": {
+    "en": "Son Tra Stone Golem",
+    "ko": "선짜 스톤 골렘"
+  },
+  "Đèn Lồng Hỏa Tiễn": {
+    "en": "Rocket Lantern",
+    "ko": "로켓 랜턴"
+  },
+  "Tàu Lướt Sóng Nhiễu": {
+    "en": "Glitch Wave Skimmer",
+    "ko": "글리치 웨이브 스키머"
+  },
+  "Drone Bảo Trì Lỗi": {
+    "en": "Faulty Maintenance Drone",
+    "ko": "오류 정비 드론"
+  },
+  "Mạch Xung Nhanh": {
+    "en": "Rapid Pulse Circuit",
+    "ko": "고속 펄스 회로"
+  },
+  "Đầu Dò Bắn Tia": {
+    "en": "Beam Probe",
+    "ko": "빔 프로브"
+  },
+  "Màn 01 — S1: Khởi Nguồn Sắc Màu": {
+    "en": "Stage 01 — S1: Dawn of Color",
+    "ko": "스테이지 01 — S1: 색채의 기원"
+  },
+  "Thu hồi Galaxy S1 và vượt qua đợt thử nghiệm R&D": {
+    "en": "Recover the Galaxy S1 and survive the R&D test wave",
+    "ko": "Galaxy S1을 회수하고 R&D 테스트 웨이브를 돌파하세요"
+  },
+  "Viện Nghiên Cứu Hà Nội": {
+    "en": "Hanoi R&D Institute",
+    "ko": "하노이 연구소"
+  },
+  "Màn 02 — S2: Sảnh Thoát Viện Nghiên Cứu": {
+    "en": "Stage 02 — S2: Research Institute Escape Hall",
+    "ko": "스테이지 02 — S2: 연구소 탈출 홀"
+  },
+  "Thu hồi Giáp chân (Thiết kế mỏng) và đối đầu Neo tại Sảnh Thoát": {
+    "en": "Recover Leg Armor (Slim Design) and confront Neo in the Escape Hall",
+    "ko": "레그 아머(슬림 디자인)를 회수하고 탈출 홀에서 Neo와 맞서세요"
+  },
+  "Màn 03 — S3: Bãi Biển Mỹ Khê": {
+    "en": "Stage 03 — S3: My Khe Beach",
+    "ko": "스테이지 03 — S3: 미케 해변"
+  },
+  "Thu hồi Galaxy S3 và đẩy lùi dị vật ven biển Đà Nẵng": {
+    "en": "Recover the Galaxy S3 and repel the Da Nang coastal anomalies",
+    "ko": "Galaxy S3을 회수하고 다낭 해안의 이상체를 물리치세요"
+  },
+  "Màn 04 — S4: Bán Đảo Sơn Trà": {
+    "en": "Stage 04 — S4: Son Tra Peninsula",
+    "ko": "스테이지 04 — S4: 선짜 반도"
+  },
+  "Thu hồi Galaxy S4 và vượt qua tuyến phòng thủ Sơn Trà": {
+    "en": "Recover the Galaxy S4 and breach the Son Tra defense line",
+    "ko": "Galaxy S4를 회수하고 선짜 방어선을 돌파하세요"
+  },
+  "Màn 05 — S5: Cầu Rồng Sông Hàn": {
+    "en": "Stage 05 — S5: Han River Dragon Bridge",
+    "ko": "스테이지 05 — S5: 한강 용다리"
+  },
+  "Thu hồi Galaxy S5 và đối đầu Thủ Lĩnh Cầu Rồng": {
+    "en": "Recover the Galaxy S5 and confront the Dragon Bridge Boss",
+    "ko": "Galaxy S5를 회수하고 용다리 보스와 맞서세요"
+  },
+  "Giáp thân 2": {
+    "en": "Body Armor 2",
+    "ko": "바디 아머 2"
+  },
+  "Hồi máu theo thời gian vĩnh viễn.": {
+    "en": "Permanently regenerate HP over time.",
+    "ko": "시간 경과에 따른 HP 회복이 영구 적용됩니다."
+  },
+  "Đề xuất tạm cho S10: hồi máu theo thời gian & Giáp thân 2 đã chốt; tốc độ hồi chưa chốt.": {
+    "en": "Tentative proposal for S10: HP regen over time & Body Armor 2 locked; regen rate TBD.",
+    "ko": "S10 임시 제안: 지속 HP 회복 및 바디 아머 2 확정, 회복 속도는 미정입니다."
+  },
+  "Mở màu thế giới vĩnh viễn — Khôi phục toàn bộ phổ màu rực rỡ của thế giới Chronicles of S.": {
+    "en": "Permanently unlock world color — Restore the full vibrant color spectrum of Chronicles of S.",
+    "ko": "월드 컬러 영구 해금 — Chronicles of S 세계의 다채로운 전체 색 스펙트럼을 복원합니다."
+  },
+  "Đã chốt (R3 Màn 01 S1).": {
+    "en": "Locked (R3 Stage 01 S1).",
+    "ko": "확정됨 (R3 스테이지 01 S1)."
+  },
+  "Chưa chốt": {
+    "en": "Pending",
+    "ko": "미확정"
+  },
+  "Tăng tốc độ tấn công vĩnh viễn.": {
+    "en": "Permanently increase attack speed.",
+    "ko": "공격 속도가 영구적으로 증가합니다."
+  },
+  "Đề xuất tạm cho S20: tăng tốc độ tấn công đã chốt; vật phẩm và thông số chưa chốt.": {
+    "en": "Tentative proposal for S20: attack speed boost locked; item and stats TBD.",
+    "ko": "S20 임시 제안: 공격 속도 증가 확정, 아이템 및 수치는 미정입니다."
+  },
+  "Bút S-Pen": {
+    "en": "S-Pen Stylus",
+    "ko": "S-Pen 스타일러스"
+  },
+  "Mở khóa súng S-Pen.": {
+    "en": "Unlock the S-Pen Gun.",
+    "ko": "S-Pen 건을 해금합니다."
+  },
+  "Liên kết mở khóa Súng S-Pen đã chốt từ S21; thông số vũ khí và cân bằng màn S21 chưa chốt.": {
+    "en": "S-Pen Gun unlock link locked from S21; weapon stats and S21 stage balance TBD.",
+    "ko": "S21부터 S-Pen 건 해금 연동 확정, 무기 수치 및 S21 스테이지 밸런스는 미정입니다."
+  },
+  "Thay giáp, combo bắn": {
+    "en": "Armor Swap, Firing Combo",
+    "ko": "아머 교체, 연사 콤보"
+  },
+  "Giáp 3": {
+    "en": "Armor 3",
+    "ko": "아머 3"
+  },
+  "Đổi thiết kế giáp và mở combo bắn.": {
+    "en": "Switch armor design and unlock shooting combos.",
+    "ko": "아머 디자인을 변경하고 사격 콤보를 해금합니다."
+  },
+  "Đề xuất tạm cho S22: đổi thiết kế & Giáp 3 đã chốt; hiệu quả chiến đấu combo bắn chưa chốt.": {
+    "en": "Tentative proposal for S22: design swap & Armor 3 locked; shooting combo combat efficacy TBD.",
+    "ko": "S22 임시 제안: 디자인 변경 및 아머 3 확정, 사격 콤보 전투 효율은 미정입니다."
+  },
+  "Chiến thần bóng đêm + 200MP": {
+    "en": "Night Master + 200MP",
+    "ko": "나이트 마스터 + 200MP"
+  },
+  "Nhìn rõ trong map tối và phát sáng định vị.": {
+    "en": "See clearly in dark maps and emit a locator glow.",
+    "ko": "어두운 맵에서도 시야를 확보하고 위치 표시 빛을 발산합니다."
+  },
+  "Đề xuất tạm cho S23: nhìn trong map tối & phát sáng đã chốt; vật phẩm và thông số chưa chốt.": {
+    "en": "Tentative proposal for S23: dark-map vision & glow locked; item and stats TBD.",
+    "ko": "S23 임시 제안: 어두운 맵 시야 및 발광 확정, 아이템 및 수치는 미정입니다."
+  },
+  "Kỷ nguyên Galaxy AI": {
+    "en": "Galaxy AI Era",
+    "ko": "Galaxy AI 시대"
+  },
+  "Mở khóa Drone AI bắn hỗ trợ.": {
+    "en": "Unlock the AI Support Drone.",
+    "ko": "AI 지원 사격 드론을 해금합니다."
+  },
+  "Liên kết mở khóa Drone hỗ trợ đã chốt từ S24; thông số chiến đấu chưa chốt.": {
+    "en": "Support Drone unlock link locked from S24; combat stats TBD.",
+    "ko": "S24부터 지원 드론 해금 연동 확정, 전투 수치는 미정입니다."
+  },
+  "Khung viền Titanium": {
+    "en": "Titanium Frame",
+    "ko": "티타늄 프레임"
+  },
+  "Khiên kim loại": {
+    "en": "Metal Shield",
+    "ko": "메탈 실드"
+  },
+  "Trang bị khiên nâng cấp kiên cố.": {
+    "en": "Equip a reinforced upgrade shield.",
+    "ko": "견고한 강화 실드를 장착합니다."
+  },
+  "Đề xuất tạm cho S25: khiên nâng cấp & Khiên kim loại đã chốt; thông số chưa chốt.": {
+    "en": "Tentative proposal for S25: upgrade shield & Metal Shield locked; stats TBD.",
+    "ko": "S25 임시 제안: 강화 실드 및 메탈 실드 확정, 수치는 미정입니다."
+  },
+  "Lớp phủ tàng hình": {
+    "en": "Stealth Cloak",
+    "ko": "은신 코팅"
+  },
+  "Kích hoạt lớp phủ vô hiệu sát thương theo chu kỳ.": {
+    "en": "Periodically activates a damage-nullifying coating.",
+    "ko": "주기적으로 피해를 무효화하는 코팅을 활성화합니다."
+  },
+  "Đề xuất tạm cho S26: điều kiện, thời lượng và hồi chiêu vô hiệu sát thương chưa chốt.": {
+    "en": "Tentative proposal for S26: damage nullification trigger, duration, and cooldown TBD.",
+    "ko": "S26 임시 제안: 피해 무효화 조건, 지속 시간 및 재사용 대기시간은 미정입니다."
+  },
+  "Thiết kế mỏng": {
+    "en": "Slim Design",
+    "ko": "슬림 디자인"
+  },
+  "Giáp chân": {
+    "en": "Leg Armor",
+    "ko": "레그 아머"
+  },
+  "Tăng tốc độ di chuyển cơ bản vĩnh viễn.": {
+    "en": "Permanently increase base movement speed.",
+    "ko": "기본 이동 속도가 영구적으로 증가합니다."
+  },
+  "Liên kết tính năng-nâng cấp & vật phẩm Giáp chân đã chốt; giá trị move_speed_pct=0.12 là thông số tạm cho prototype.": {
+    "en": "Feature-upgrade link & Leg Armor item locked; move_speed_pct=0.12 is a temporary prototype value.",
+    "ko": "기능-업그레이드 연동 및 레그 아머 아이템 확정; move_speed_pct=0.12는 프로토타입 임시 수치입니다."
+  },
+  "Mở khóa vũ khí Gươm S-Beam.": {
+    "en": "Unlock the S-Beam Blade weapon.",
+    "ko": "S-Beam 블레이드 무기를 해금합니다."
+  },
+  "Đã chốt mở khóa vũ khí Gươm S-Beam từ chặng S3.": {
+    "en": "S-Beam Blade weapon unlock locked from stage S3.",
+    "ko": "S3 구간부터 S-Beam 블레이드 무기 해금 확정."
+  },
+  "Kính cường lực": {
+    "en": "Tempered Glass",
+    "ko": "강화유리"
+  },
+  "Mũ bảo hiểm full-face": {
+    "en": "Full-Face Helmet",
+    "ko": "풀페이스 헬멧"
+  },
+  "Tăng khả năng chống chịu vĩnh viễn.": {
+    "en": "Permanently increase damage resistance.",
+    "ko": "피해 저항력이 영구적으로 증가합니다."
+  },
+  "Đề xuất tạm cho S4: liên kết tăng chống chịu & Mũ bảo hiểm full-face đã chốt; thông số cụ thể chưa chốt.": {
+    "en": "Tentative proposal for S4: resistance boost link & Full-Face Helmet locked; exact stats TBD.",
+    "ko": "S4 임시 제안: 저항력 증가 연동 및 풀페이스 헬멧 확정, 세부 수치는 미정입니다."
+  },
+  "Kháng nước IP67": {
+    "en": "IP67 Water Resistance",
+    "ko": "IP67 방수 방진"
+  },
+  "Giáp thân": {
+    "en": "Body Armor",
+    "ko": "바디 아머"
+  },
+  "Đề xuất tạm cho S5: liên kết tăng chống chịu & Giáp thân đã chốt; thông số cụ thể chưa chốt.": {
+    "en": "Tentative proposal for S5: resistance boost link & Body Armor locked; exact stats TBD.",
+    "ko": "S5 임시 제안: 저항력 증가 연동 및 바디 아머 확정, 세부 수치는 미정입니다."
+  },
+  "Màn hình cong": {
+    "en": "Curved Display",
+    "ko": "커브드 디스플레이"
+  },
+  "Đề xuất tạm cho S6: tăng chống chịu đã chốt; vật phẩm và thông số chưa chốt.": {
+    "en": "Tentative proposal for S6: resistance boost locked; item and stats TBD.",
+    "ko": "S6 임시 제안: 저항력 증가 확정, 아이템 및 수치는 미정입니다."
+  },
+  "Tăng tốc độ di chuyển vĩnh viễn.": {
+    "en": "Permanently increase movement speed.",
+    "ko": "이동 속도가 영구적으로 증가합니다."
+  },
+  "Đề xuất tạm cho S7: tăng tốc độ di chuyển & Giáp chân đã chốt; thông số cụ thể chưa chốt.": {
+    "en": "Tentative proposal for S7: movement speed boost & Leg Armor locked; exact stats TBD.",
+    "ko": "S7 임시 제안: 이동 속도 증가 및 레그 아머 확정, 세부 수치는 미정입니다."
+  },
+  "Màn hình vô cực": {
+    "en": "Infinity Display",
+    "ko": "인피니티 디스플레이"
+  },
+  "Nâng cấp mũ": {
+    "en": "Helmet Upgrade",
+    "ko": "헬멧 업그레이드"
+  },
+  "Mở rộng góc nhìn camera chiến trường.": {
+    "en": "Expand the battlefield camera view.",
+    "ko": "전장 카메라 시야를 확장합니다."
+  },
+  "Đề xuất tạm cho S8: mở rộng góc nhìn & Nâng cấp mũ đã chốt; mức zoom chưa chốt.": {
+    "en": "Tentative proposal for S8: expanded view & Helmet Upgrade locked; zoom level TBD.",
+    "ko": "S8 임시 제안: 시야 확장 및 헬멧 업그레이드 확정, 줌 레벨은 미정입니다."
+  },
+  "Khẩu độ kép": {
+    "en": "Dual Aperture",
+    "ko": "듀얼 조리개"
+  },
+  "Đề xuất tạm cho S9: tăng tốc độ tấn công & Camera đã chốt; thông số cụ thể chưa chốt.": {
+    "en": "Tentative proposal for S9: attack speed boost & Camera locked; exact stats TBD.",
+    "ko": "S9 임시 제안: 공격 속도 증가 및 카메라 확정, 세부 수치는 미정입니다."
+  },
+  "Ray Gia Tốc Từ": {
+    "en": "Mag-Accelerator Rail",
+    "ko": "자기 가속 레일"
+  },
+  "+15% tốc độ tia đạn & tốc độ xoay vệ tinh vi mạch mỗi cấp.": {
+    "en": "+15% projectile speed & Circuit Satellite rotation speed per level.",
+    "ko": "레벨당 투사체 속도 및 회로 위성 회전 속도 +15%."
+  },
+  "Cuộn Sét Hồ Quang": {
+    "en": "Arc Lightning Coil",
+    "ko": "아크 번개 코일"
+  },
+  "Giáng tia sét hồ quang ngẫu nhiên trúng các cụm quái trên màn hình.": {
+    "en": "Strikes random enemy clusters on screen with arc lightning.",
+    "ko": "화면 내 무작위 적 무리에 아크 번개를 내리칩니다."
+  },
+  "Tấm Giáp Phụ": {
+    "en": "Auxiliary Armor Plate",
+    "ko": "보조 장갑판"
+  },
+  "+20 HP tối đa, hồi 20 HP ngay lập tức & +2 giảm sát thương.": {
+    "en": "+20 Max HP, instantly heal 20 HP & +2 Damage Reduction.",
+    "ko": "최대 HP +20, 즉시 HP 20 회복 및 피해 감소 +2."
+  },
+  "Sao Lưu Khẩn Cấp": {
+    "en": "Emergency Backup",
+    "ko": "긴급 백업"
+  },
+  "+1 lượt hồi sinh (hồi 50% HP, bất tử 2 giây & đẩy lùi địch khi cạn máu).": {
+    "en": "+1 Revival (restores 50% HP, 2s invulnerability & knocks back enemies when HP is depleted).",
+    "ko": "부활 +1회 (HP 소진 시 HP 50% 회복, 2초 무적 및 적 넉백)."
+  },
+  "Tụ Điện Siêu Bền": {
+    "en": "Endurance Capacitor",
+    "ko": "초내구 커패시터"
+  },
+  "+15% thời gian tồn tại của tia laser, vùng nhiệt & hiệu ứng kỹ năng mỗi cấp.": {
+    "en": "+15% duration for laser beams, thermal zones & skill effects per level.",
+    "ko": "레벨당 레이저 빔, 열기 지대 및 스킬 효과 지속 시간 +15%."
+  },
+  "Đòn Chí Mạng": {
+    "en": "Critical Strike",
+    "ko": "치명타"
+  },
+  "+5% tỉ lệ chí mạng mỗi cấp (tối đa 20%). Đòn chí mạng gây 130% sát thương.": {
+    "en": "+5% Crit Chance per level (max 20%). Critical hits deal 130% damage.",
+    "ko": "레벨당 치명타 확률 +5% (최대 20%). 치명타는 130% 피해를 입힙니다."
+  },
+  "Quét Rộng 360": {
+    "en": "360 Wide Sweep",
+    "ko": "360 광역 휩쓸기"
+  },
+  "+35° cung đánh & +14% tầm đánh Xà Beng mỗi cấp.": {
+    "en": "+35° swing arc & +14% Crowbar range per level.",
+    "ko": "레벨당 쇠지렛대 공격 각도 +35° 및 사거리 +14%."
+  },
+  "Sốc Điện Lan": {
+    "en": "Chain Shock",
+    "ko": "연쇄 감전"
+  },
+  "Đòn đánh trúng ≥3 địch tạo xung điện lan gây thêm sát thương AOE.": {
+    "en": "Hits striking ≥3 enemies trigger a spreading shock pulse dealing bonus AOE damage.",
+    "ko": "≥3기의 적을 적중하면 연쇄 전기 충격을 방출해 추가 AOE 피해를 입힙니다."
+  },
+  "Liên Hoàn Hai Nhịp": {
+    "en": "Twin-Sweep Combo",
+    "ko": "연속 양방향 타격"
+  },
+  "+1 đòn quét bổ sung ngược hướng trong mỗi chu kỳ đánh.": {
+    "en": "+1 extra reverse-direction sweep per attack cycle.",
+    "ko": "공격 주기마다 반대 방향 추가 휩쓸기 +1회."
+  },
+  "Khai Phá Kết Liễu": {
+    "en": "Execution Overdrive",
+    "ko": "처치 가속"
+  },
+  "Kết liễu địch tăng +12% tốc độ đánh trong 2.5 giây mỗi cấp.": {
+    "en": "Killing an enemy grants +12% attack speed for 2.5 seconds per level.",
+    "ko": "적을 처치하면 2.5초간 공격 속도가 레벨당 +12% 증가합니다."
+  },
+  "Đòn Đẩy Mạnh": {
+    "en": "Heavy Knockback",
+    "ko": "강타 밀어내기"
+  },
+  "+28% sát thương & +25% đẩy lùi Xà Beng mỗi cấp.": {
+    "en": "+28% Crowbar damage & +25% knockback per level.",
+    "ko": "레벨당 쇠지렛대 피해 +28% 및 넉백 +25%."
+  },
+  "Xà Beng Cấp Cao": {
+    "en": "Masterwork Crowbar",
+    "ko": "고성능 쇠지렛대"
+  },
+  "Nâng cấp trực tiếp Xà Beng bảo trì: +18% sát thương và +6% tầm đánh mỗi cấp.": {
+    "en": "Directly upgrades the Maintenance Crowbar: +18% damage and +6% range per level.",
+    "ko": "정비 쇠지렛대를 직접 강화합니다: 레벨당 피해 +18% 및 사거리 +6%."
+  },
+  "Nhịp Quét Nhanh": {
+    "en": "Rapid Sweep",
+    "ko": "쾌속 휩쓸기"
+  },
+  "-12% thời gian hồi Xà Beng mỗi cấp.": {
+    "en": "-12% Crowbar cooldown per level.",
+    "ko": "레벨당 쇠지렛대 재사용 대기시간 -12%."
+  },
+  "Mạch Tự Sửa": {
+    "en": "Self-Repair Circuit",
+    "ko": "자가 수복 회로"
+  },
+  "Hồi +1.5 HP/giây trong suốt lượt chơi này.": {
+    "en": "Regenerate +1.5 HP/sec for the rest of this run.",
+    "ko": "이번 런 동안 초당 +1.5 HP를 회복합니다."
+  },
+  "Trường Xung Từ": {
+    "en": "Mag-Pulse Field",
+    "ko": "자기 펄스 필드"
+  },
+  "Tạo vùng hào quang điện từ xung quanh Sam liên tục gây sát thương & đẩy nhẹ quái áp sát (tăng bán kính & sát thương mỗi cấp).": {
+    "en": "Creates an electromagnetic aura around Sam that continuously damages & lightly pushes back nearby enemies (increases radius & damage per level).",
+    "ko": "Sam 주위에 전자기 오라를 생성해 접근하는 적에게 지속 피해를 입히고 살짝 밀어냅니다 (레벨당 반경 및 피해 증가)."
+  },
+  "Chip Đào Vàng": {
+    "en": "Gold-Mining Chip",
+    "ko": "골드 채굴 칩"
+  },
+  "+12% lượng Vàng nhận được từ quái và rương mỗi cấp.": {
+    "en": "+12% Gold gained from enemies and chests per level.",
+    "ko": "레벨당 적과 상자에서 획득하는 골드 +12%."
+  },
+  "Lõi Pin Graphene": {
+    "en": "Graphene Battery Core",
+    "ko": "그래핀 배터리 코어"
+  },
+  "+20% HP tối đa mỗi cấp (đồng thời hồi lượng HP vừa tăng).": {
+    "en": "+20% Max HP per level (also heals by the gained amount).",
+    "ko": "레벨당 최대 HP +20% (증가한 만큼 즉시 회복)."
+  },
+  "Đa Luồng Xử Lý": {
+    "en": "Multithreading",
+    "ko": "멀티스레딩"
+  },
+  "+1 số lượng đạn, vệ tinh & đòn đánh bổ sung cho mọi vũ khí mỗi cấp.": {
+    "en": "+1 projectile, satellite & extra strike for all weapons per level.",
+    "ko": "레벨당 모든 무기의 투사체, 위성 및 추가 타격 수 +1."
+  },
+  "Dao Găm Quang Học": {
+    "en": "Optical Dagger",
+    "ko": "광학 단검"
+  },
+  "Phóng loạt dao laser tốc độ cao theo hướng Sam đang di chuyển.": {
+    "en": "Fires a volley of high-speed laser daggers in the direction Sam is moving.",
+    "ko": "Sam이 이동하는 방향으로 고속 레이저 단검을 연사합니다."
+  },
+  "Cuộn Hút Dữ Liệu": {
+    "en": "Data Siphon Coil",
+    "ko": "데이터 흡입 코일"
+  },
+  "+40% bán kính hút XP & +10% tốc độ di chuyển.": {
+    "en": "+40% XP pickup radius & +10% movement speed.",
+    "ko": "XP 획득 반경 +40% 및 이동 속도 +10%."
+  },
+  "Ép Xung Nơ-ron": {
+    "en": "Neural Overclock",
+    "ko": "뉴럴 오버클럭"
+  },
+  "+10% lượng XP nhận được từ mọi nguồn mỗi cấp.": {
+    "en": "+10% XP gained from all sources per level.",
+    "ko": "레벨당 모든 경로의 XP 획득량 +10%."
+  },
+  "Vệ Tinh Vi Mạch": {
+    "en": "Circuit Satellite",
+    "ko": "회로 위성"
+  },
+  "Triệu hồi các lõi vi mạch xoay quanh Sam đẩy lùi & gây sát thương địch (tăng số lõi, tốc độ & sát thương mỗi cấp).": {
+    "en": "Summons circuit cores orbiting Sam to knock back & damage enemies (increases core count, speed & damage per level).",
+    "ko": "Sam 주위를 공전하는 회로 코어를 소환해 적을 밀어내고 피해를 입힙니다 (레벨당 코어 수, 속도 및 피해 증가)."
+  },
+  "Lõi Quá Áp": {
+    "en": "Overvoltage Core",
+    "ko": "과전압 코어"
+  },
+  "+12% sát thương toàn bộ vũ khí mỗi cấp.": {
+    "en": "+12% all weapon damage per level.",
+    "ko": "레벨당 모든 무기 피해 +12%."
+  },
+  "Bộ Đệm Pha Ngắn": {
+    "en": "Short-Phase Buffer",
+    "ko": "단기 위상 버퍼"
+  },
+  "+0.10 giây bất tử sau khi trúng đòn mỗi cấp, tránh bị sốc sát thương.": {
+    "en": "+0.10s invulnerability after taking a hit per level, preventing burst damage.",
+    "ko": "레벨당 피격 후 무적 시간 +0.10초, 폭딜을 방지합니다."
+  },
+  "Rìu Plasma Trọng Lực": {
+    "en": "Gravity Plasma Axe",
+    "ko": "중력 플라즈마 도끼"
+  },
+  "Phóng rìu plasma xoay vòng bay vút lên cao rồi rơi xuyên qua hàng quái (+số rìu & sát thương mỗi cấp).": {
+    "en": "Hurls spinning plasma axes high into the air that plummet through enemy waves (+axe count & damage per level).",
+    "ko": "회전하는 플라즈마 도끼를 높이 던져 올려 적의 대열을 관통하며 떨어뜨립니다 (레벨당 도끼 수 및 피해 증가)."
+  },
+  "Thuật Toán May Mắn": {
+    "en": "Lucky Algorithm",
+    "ko": "행운 알고리즘"
+  },
+  "+12% May Mắn (rương & vật phẩm hồi máu) và +10% sát thương chí mạng mỗi cấp.": {
+    "en": "+12% Luck (chests & healing drops) and +10% Crit Damage per level.",
+    "ko": "레벨당 행운(상자 및 회복 아이템) +12% 및 치명타 피해 +10%."
+  },
+  "Giáp Phản Xung": {
+    "en": "Pulse-Reflect Armor",
+    "ko": "반사 충격 아머"
+  },
+  "+1 Giáp & phóng xung phản đòn (+25% lực xung/cấp) quanh Sam khi trúng đòn.": {
+    "en": "+1 Armor & emits a counter-pulse (+25% pulse force/level) around Sam when hit.",
+    "ko": "방어력 +1 및 피격 시 Sam 주위에 반격 펄스 방출 (레벨당 펄스 위력 +25%)."
+  },
+  "Tia Laser Phản Xạ": {
+    "en": "Ricochet Laser",
+    "ko": "반사 레이저"
+  },
+  "Phóng tia năng lượng xuyên địch & nảy bật liên tục vào 4 cạnh màn hình (tăng số tia & sát thương mỗi cấp).": {
+    "en": "Fires piercing energy beams that continuously bounce off all 4 screen edges (increases beam count & damage per level).",
+    "ko": "적을 관통하고 화면 4면에서 계속 튕기는 에너지 빔을 발사합니다 (레벨당 빔 수 및 피해 증가)."
+  },
+  "Quét Rộng S-Beam": {
+    "en": "S-Beam Wide Sweep",
+    "ko": "S-Beam 광역 베기"
+  },
+  "+30° cung chém & +15% tầm quét Gươm S-Beam mỗi cấp.": {
+    "en": "+30° slash arc & +15% S-Beam Blade sweep range per level.",
+    "ko": "레벨당 S-Beam 블레이드 베기 각도 +30° 및 휩쓸기 사거리 +15%."
+  },
+  "Gươm S-Beam Cấp Cao": {
+    "en": "Masterwork S-Beam Blade",
+    "ko": "고성능 S-Beam 블레이드"
+  },
+  "Nâng cấp trực tiếp Gươm S-Beam: +18% sát thương và +6% tầm chém mỗi cấp.": {
+    "en": "Directly upgrades the S-Beam Blade: +18% damage and +6% slash range per level.",
+    "ko": "S-Beam 블레이드를 직접 강화합니다: 레벨당 피해 +18% 및 베기 사거리 +6%."
+  },
+  "Xung Điện S-Beam": {
+    "en": "S-Beam Surge",
+    "ko": "S-Beam 전류 펄스"
+  },
+  "+25% sát thương & -10% hồi chiêu Gươm S-Beam mỗi cấp.": {
+    "en": "+25% damage & -10% S-Beam Blade cooldown per level.",
+    "ko": "레벨당 S-Beam 블레이드 피해 +25% 및 재사용 대기시간 -10%."
+  },
+  "Đèn Hiệu Khiêu Chiến": {
+    "en": "Challenger Beacon",
+    "ko": "도전자의 신호기"
+  },
+  "+10% tốc độ, HP, tần suất & số lượng quái mỗi cấp để farm nhiều XP hơn.": {
+    "en": "+10% enemy speed, HP, spawn rate & count per level to farm more XP.",
+    "ko": "레벨당 적 속도, HP, 출현 빈도 및 개체 수 +10% (더 많은 XP 파밍)."
+  },
+  "Cột Sóng Tần Số": {
+    "en": "Frequency Pillar",
+    "ko": "주파수 파동 기둥"
+  },
+  "Phát cột sóng tần số dọc toàn màn hình quét sạch quái phía trên và dưới Sam.": {
+    "en": "Emits a full-height vertical frequency wave that sweeps enemies above and below Sam.",
+    "ko": "Sam 위아래의 적을 쓸어버리는 화면 전체 높이의 수직 주파수 파동을 방출합니다."
+  },
+  "Lõi Nhiệt Quá Tải": {
+    "en": "Overheated Thermal Core",
+    "ko": "과열 열기 코어"
+  },
+  "Thả lõi pin quá nhiệt tạo vùng plasma thiêu đốt mặt đất theo thời gian (tăng số vùng, bán kính & sát thương mỗi cấp).": {
+    "en": "Drops overheated battery cores that create ground-scorching plasma zones over time (increases zone count, radius & damage per level).",
+    "ko": "과열된 배터리 코어를 투하해 지면을 태우는 지속 플라즈마 지대를 생성합니다 (레벨당 지대 수, 반경 및 피해 증가)."
+  },
+  "Bộ Đẩy Phản Lực": {
+    "en": "Jet Thruster",
+    "ko": "제트 추진기"
+  },
+  "+10% tốc độ di chuyển cơ động mỗi cấp.": {
+    "en": "+10% agility movement speed per level.",
+    "ko": "레벨당 기동 이동 속도 +10%."
+  },
+  "Buồng Tản Nhiệt Hơi": {
+    "en": "Vapor Chamber Cooler",
+    "ko": "베이퍼 챔버 쿨러"
+  },
+  "-8% thời gian hồi chiêu cho toàn bộ vũ khí mỗi cấp.": {
+    "en": "-8% cooldown for all weapons per level.",
+    "ko": "레벨당 모든 무기 재사용 대기시간 -8%."
+  },
+  "Bộ Phát Băng Thông Rộng": {
+    "en": "Broadband Emitter",
+    "ko": "광대역 송신기"
+  },
+  "+12% phạm vi & tầm ảnh hưởng của mọi vũ khí mỗi cấp.": {
+    "en": "+12% area & reach for all weapons per level.",
+    "ko": "레벨당 모든 무기의 범위 및 영향 반경 +12%."
+  },
+  "Vũ khí chính đã chốt tại Viện Nghiên Cứu Hà Nội; chỉ số sát thương/hồi chiêu là mặc định prototype.": {
+    "en": "Main weapon locked at Hanoi Research Institute; damage/cooldown values are prototype defaults.",
+    "ko": "하노이 연구소에서 확정된 주 무기; 피해/재사용 대기시간 수치는 프로토타입 기본값입니다."
+  },
+  "Chỉ mở từ mốc S24 (perm_s24_galaxy_ai_drone); thông số tạm.": {
+    "en": "Unlocks only from milestone S24 (perm_s24_galaxy_ai_drone); temporary stats.",
+    "ko": "S24 마일스톤(perm_s24_galaxy_ai_drone)부터 해금; 임시 수치입니다."
+  },
+  "Chỉ mở từ mốc S3 (perm_s3_s_beam); thông số tạm.": {
+    "en": "Unlocks only from milestone S3 (perm_s3_s_beam); temporary stats.",
+    "ko": "S3 마일스톤(perm_s3_s_beam)부터 해금; 임시 수치입니다."
+  },
+  "Súng S-Pen": {
+    "en": "S-Pen Gun",
+    "ko": "S-Pen 건"
+  },
+  "Chỉ mở từ mốc S21 (perm_s21_s_pen); thông số tạm.": {
+    "en": "Unlocks only from milestone S21 (perm_s21_s_pen); temporary stats.",
+    "ko": "S21 마일스톤(perm_s21_s_pen)부터 해금; 임시 수치입니다."
+  },
+  "Người cũng mạnh đấy ! Đúng là thời thế loạn lạc, kẻ mạnh như vậy mà phải đi ăn trộm, ăn cắp để kiếm ăn.": {
+    "en": "You're pretty strong! These truly are chaotic times when someone this powerful has to resort to stealing just to get by.",
+    "ko": "꽤 강하군! 이토록 실력 있는 자가 먹고살기 위해 도둑질까지 해야 하다니, 참으로 어지러운 세상이야."
+  },
+  "Ta nhắc lại lần nữa, ta không phải kẻ trộm, những đồ này là ta nhặt được và Kiên Cún Con đồng ý cho ta.": {
+    "en": "I'll say it one more time: I'm no thief. I scavenged this gear, and Kien the Puppy agreed to let me keep it.",
+    "ko": "다시 한번 말하지만 난 도둑이 아니다. 이 물건들은 내가 주운 것이고, 강아지 키엔도 내게 가지라고 허락했어."
+  },
+  "Ồ...Hoá ra ngươi là người quen của Kiên Cún Con, anh em 1 nhà cả. Ta nóng vội rồi, cậu đi qua đi": {
+    "en": "Oh... So you know Kien the Puppy! That makes us family. My apologies for jumping the gun—go right on ahead.",
+    "ko": "오... 강아지 키엔과 아는 사이였군. 다 같은 식구지. 내가 너무 성급했네. 어서 지나가게."
+  },
+  "Chết rồi, ta quên chưa tắt báo động của toà nhà này, các Robot bảo vệ đang xác nhận ngươi là kẻ xâm nhập, hãy tìm lấy vũ khí và tự bảo vệ mình đi Sam": {
+    "en": "Oh no, I forgot to disable this building's alarm! The Security Robots have flagged you as an intruder—find a weapon and defend yourself, Sam!",
+    "ko": "큰일이야, 이 건물 경보를 끄는 걸 깜빡했어! 경비 로봇들이 너를 침입자로 인식하고 있어. 어서 무기를 찾아 몸을 지켜, 샘!"
+  },
+  "Thành công rồi, cuối cùng cũng thành công rồi, dự án Project S của chúng ta cũng thành công rồi. Ta sẽ gọi ngươi là Sam": {
+    "en": "We did it! At long last, we succeeded—our Project S is finally a success! I shall name you Sam.",
+    "ko": "성공이야, 드디어 해냈어! 우리의 Project S가 마침내 성공했다고! 이제부터 너를 '샘'이라 부르겠다."
+  },
+  "Chỉ còn 1 bước nữa thôi là hoàn chỉnh rồi, hãy nhặt lấy chiếc màn hình Super AMOLED ở phía kia để nhìn thế giới này màu sắc hơn đi": {
+    "en": "Just one final step to completion! Pick up that Super AMOLED display over there and see this world in vivid color.",
+    "ko": "완성까지 딱 한 걸음 남았어! 저쪽에 있는 Super AMOLED 디스플레이를 집어 들고 이 세상을 더욱 다채로운 색으로 바라보렴."
+  },
+  "Sam, ta đã tới bờ biển Mỹ Khê ở Đà Nẵng rồi! Tín hiệu Galaxy S3 đang phát ra từ giữa bãi cát bị máy dị biến phong tỏa.": {
+    "en": "Sam, I've reached My Khe Beach in Da Nang! The Galaxy S3 signal is broadcasting from the middle of the sandbank blockaded by mutant machines.",
+    "ko": "샘, 다낭 미케 해변에 도착했어! 변이 기계들이 봉쇄한 모래사장 한가운데서 Galaxy S3 신호가 잡히고 있어."
+  },
+  "Đã nhận tín hiệu. Tôi sẽ dọn sạch đám cua cơ khí và giữ vững đội hình cho tới khi tìm thấy Galaxy S3.": {
+    "en": "Signal received. I'll clear out those mechanical crabs and hold the line until we recover Galaxy S3.",
+    "ko": "신호 수신 완료. 기계 게 떼를 소탕하고 Galaxy S3를 찾을 때까지 대열을 유지하겠습니다."
+  },
+  "Tuyệt vời! Năng lượng S-Beam của Galaxy S3 đã đồng bộ thành Gươm S-Beam — từ giờ ngươi có thêm lưỡi kiếm điện tử tầm rộng!": {
+    "en": "Awesome! Galaxy S3's S-Beam energy has synchronized into the S-Beam Sword—you now wield a wide-arc cyber blade!",
+    "ko": "대단해! Galaxy S3의 S-Beam 에너지가 S-Beam 검으로 동기화되었어—이제 광역 전자 검을 휘두를 수 있어!"
+  },
+  "Gươm S-Beam đã kích hoạt. Sóng năng lượng phản hồi rất ổn định — tiến về phía bán đảo Sơn Trà thôi.": {
+    "en": "S-Beam Sword activated. Energy resonance is stable—heading toward Son Tra Peninsula.",
+    "ko": "S-Beam 검 활성화. 에너지 파동 반응이 매우 안정적이야—선짜 반도를 향해 전진하자."
+  },
+  "Kính cường lực đã tiến hóa thành Mũ bảo hiểm full-face! Giáp và sinh lực tối đa của ngươi vừa tăng lên ngay lập tức!": {
+    "en": "Tempered Glass has evolved into the Full-Face Helmet! Your Armor and Max HP just increased immediately!",
+    "ko": "강화유리가 풀페이스 헬멧으로 진화했어! 방어력과 최대 체력이 즉시 상승했어!"
+  },
+  "Khả năng chịu đòn đã được tăng cường. Phía trước là Cầu Rồng — chuẩn bị đột phá thôi.": {
+    "en": "Durability reinforced. Dragon Bridge is right ahead—prepare to break through.",
+    "ko": "내구력이 강화되었어. 전방에 드래곤 브리지가 보인다—돌파를 준비하자."
+  },
+  "Tuyến phòng thủ ven biển Sơn Trà dày đặc Golem đá và phao radar nhiễu sóng. Hãy thu hồi Galaxy S4 để gia cố giáp cho khung thân!": {
+    "en": "Son Tra's coastal defense line is packed with Stone Golems and jamming radar buoys. Recover Galaxy S4 to reinforce your chassis armor!",
+    "ko": "선짜 해안 방어선에 돌 골렘과 전파 방해 레이더 부표가 빼곡해. Galaxy S4를 회수해 프레임 장갑을 보강하자!"
+  },
+  "Rõ rồi. Gươm S-Beam sẽ mở đường xuyên qua hàng rào phòng thủ.": {
+    "en": "Copy that. The S-Beam Sword will carve a path straight through their defense line.",
+    "ko": "알겠어. S-Beam 검으로 방어선을 정면 돌파해 길을 열겠다."
+  },
+  "Thủ Lĩnh Cầu Rồng": {
+    "en": "Dragon Bridge Boss",
+    "ko": "드래곤 브리지 보스"
+  },
+  "KHÔNG KẺ NÀO ĐƯỢC BƯỚC QUA NHỊP CẦU VÀNG SÔNG HÀN! HÃY NẾM NGỌN LỬA CỦA RỒNG!": {
+    "en": "NONE SHALL CROSS THE GOLDEN SPAN OF THE HAN RIVER! TASTE THE DRAGON'S FLAME!",
+    "ko": "아무도 한강의 황금 다리를 건널 수 없다! 용의 화염을 맛보아라!"
+  },
+  "Cấu trúc bảo vệ Cầu Rồng đã bị nhiễu loạn. Tôi sẽ dập tắt ngọn lửa đó và vượt qua Đà Nẵng.": {
+    "en": "Dragon Bridge's defensive matrix is disrupted. I'll extinguish those flames and clear Da Nang.",
+    "ko": "드래곤 브리지의 방어 구조가 교란되었어. 저 화염을 잠재우고 다낭을 돌파하겠습니다."
+  },
+  "Chúng ta đang đứng trên mặt Cầu Rồng bắc qua sông Hàn! Bầu trời sắp đổ mưa năng lượng, hãy nhanh chóng tìm lõi Galaxy S5.": {
+    "en": "We're standing right on Dragon Bridge spanning the Han River! An energy storm is about to pour from the sky—find the Galaxy S5 core fast!",
+    "ko": "한강을 가로지르는 드래곤 브리지 위야! 하늘에서 에너지 폭우가 쏟아지려 하고 있어—서둘러 Galaxy S5 코어를 찾아!"
+  },
+  "Cẩn thận vùng lửa và hơi nước dọc nhịp cầu. Tôi sẽ giữ vững vị trí.": {
+    "en": "Watch out for the fire and steam vents along the bridge span. I'll hold position.",
+    "ko": "다리 구간을 따라 뿜어져 나오는 불길과 증기 지대를 조심해. 위치는 내가 사수하겠다."
+  },
+  "Thủ Lĩnh Cầu Rồng đã bị đánh bại và Giáp thân IP67 đã hoàn thiện! Toàn bộ khu vực Đà Nẵng đã thông suốt!": {
+    "en": "The Dragon Bridge Boss has fallen and the IP67 Body Armor is complete! All of Da Nang is now clear!",
+    "ko": "드래곤 브리지 보스를 물리치고 IP67 바디 아머가 완성되었어! 다낭 전역의 통로가 확보되었다!"
+  },
+  "Hệ thống ổn định hoàn toàn. Điểm đến tiếp theo: Miền Tây.": {
+    "en": "Systems fully stabilized. Next destination: Mekong Delta.",
+    "ko": "시스템 완전 안정화. 다음 목적지: 메콩 델타."
+  },
+  "Đã chốt (Màn S1 Giai đoạn 1)": {
+    "en": "Locked in (S1 Stage Phase 1)",
+    "ko": "확정 (S1 스테이지 1단계)"
+  },
+  "Thiết kế mỏng — Tăng tốc độ di chuyển": {
+    "en": "Slim Design — Move Speed Boost",
+    "ko": "슬림 디자인 — 이동 속도 증가"
+  },
+  "Giảm khối lượng khung giáp, tăng tốc độ di chuyển cơ bản của Sam.": {
+    "en": "Reduces armor frame weight, increasing Sam's base movement speed.",
+    "ko": "아머 프레임 무게를 줄여 샘의 기본 이동 속도를 높입니다."
+  },
+  "Đã chốt (Kết chặng R&D + Boss Neo ở Giai đoạn 2)": {
+    "en": "Locked in (End of R&D Arc + Boss Neo in Phase 2)",
+    "ko": "확정 (R&D 구간 종료 + 2단계 네오 보스)"
+  },
+  "S-Beam — Mở khóa gươm": {
+    "en": "S-Beam — Unlock Sword",
+    "ko": "S-Beam — 검 해금"
+  },
+  "Mở khóa vũ khí Gươm S-Beam từ chặng S3 trở đi.": {
+    "en": "Unlocks the S-Beam Sword weapon from the S3 chapter onward.",
+    "ko": "S3 챕터부터 S-Beam 검 무기를 해금합니다."
+  },
+  "Đã chốt (Vũ khí mở từ S3)": {
+    "en": "Locked in (Weapon unlocked from S3)",
+    "ko": "확정 (S3부터 무기 해금)"
+  },
+  "Kính cường lực — Tăng khả năng chống chịu": {
+    "en": "Tempered Glass — Durability Boost",
+    "ko": "강화유리 — 내구력 증가"
+  },
+  "Tăng giáp và HP tối đa cho Sam.": {
+    "en": "Increases Sam's Armor and Max HP.",
+    "ko": "샘의 방어력과 최대 HP를 증가시킵니다."
+  },
+  "Đã chốt liên kết nâng cấp/vật phẩm (Thông số tạm)": {
+    "en": "Upgrade/item link locked in (Provisional stats)",
+    "ko": "업그레이드/아이템 연동 확정 (임시 수치)"
+  },
+  "Kháng nước IP67 — Tăng khả năng chống chịu": {
+    "en": "IP67 Water Resistance — Durability Boost",
+    "ko": "IP67 방수 방진 — 내구력 증가"
+  },
+  "Gia cố lớp bảo vệ chống môi trường khắc nghiệt và sát thương.": {
+    "en": "Reinforces protective plating against harsh environments and incoming damage.",
+    "ko": "가혹한 환경과 피해로부터 보호하는 장갑층을 보강합니다."
+  },
+  "Miền Tây": {
+    "en": "Mekong Delta",
+    "ko": "메콩 델타"
+  },
+  "Màn hình cong — Tăng khả năng chống chịu": {
+    "en": "Curved Display — Durability Boost",
+    "ko": "커브드 디스플레이 — 내구력 증가"
+  },
+  "Phân tán xung lực va chạm, tăng độ bền giáp.": {
+    "en": "Disperses impact shockwaves to boost armor durability.",
+    "ko": "충격파를 분산시켜 아머 내구도를 높입니다."
+  },
+  "Đã chốt nâng cấp chống chịu; vật phẩm & thông số chưa chốt": {
+    "en": "Durability upgrade locked in; item & stats pending",
+    "ko": "내구도 업그레이드 확정; 아이템 및 수치는 미확정"
+  },
+  "Dual Pixel — Tăng tốc độ di chuyển": {
+    "en": "Dual Pixel — Move Speed Boost",
+    "ko": "Dual Pixel — 이동 속도 증가"
+  },
+  "Tăng độ nhạy cảm biến chuyển động và tốc độ di chuyển.": {
+    "en": "Enhances motion sensor responsiveness and movement speed.",
+    "ko": "모션 센서 감도와 이동 속도를 높입니다."
+  },
+  "Màn hình vô cực — Mở rộng góc nhìn": {
+    "en": "Infinity Display — Expand Field of View",
+    "ko": "인피니티 디스플레이 — 시야각 확장"
+  },
+  "Mở rộng tầm nhìn camera chiến trường rõ ràng hơn.": {
+    "en": "Widens the battlefield camera view for clearer tactical awareness.",
+    "ko": "전장 카메라 시야를 넓혀 더욱 선명한 전황 파악을 지원합니다."
+  },
+  "Đã chốt (Zoom camera rõ ràng; thông số tạm)": {
+    "en": "Locked in (Clear camera zoom; provisional stats)",
+    "ko": "확정 (선명한 카메라 줌; 임시 수치)"
+  },
+  "Chợ điện tử": {
+    "en": "Electronics Market",
+    "ko": "전자 상가"
+  },
+  "Khẩu độ kép — Tăng tốc độ tấn công": {
+    "en": "Dual Aperture — Attack Speed Boost",
+    "ko": "듀얼 조리개 — 공격 속도 증가"
+  },
+  "Tăng nhịp ra đòn của toàn bộ vũ khí.": {
+    "en": "Increases the attack cadence of all weapons.",
+    "ko": "모든 무기의 공격 주기를 가속합니다."
+  },
+  "Wireless PowerShare — Hồi máu theo thời gian": {
+    "en": "Wireless PowerShare — HP Regen Over Time",
+    "ko": "Wireless PowerShare — 지속 HP 회복"
+  },
+  "Tự động tái tạo năng lượng và hồi HP theo thời gian.": {
+    "en": "Automatically regenerates energy and restores HP over time.",
+    "ko": "에너지를 자동 재생하고 시간에 따라 HP를 회복합니다."
+  },
+  "120Hz — Tăng tốc độ tấn công": {
+    "en": "120Hz — Attack Speed Boost",
+    "ko": "120Hz — 공격 속도 증가"
+  },
+  "Đồng bộ tần số cao giúp tăng mạnh tốc độ tấn công.": {
+    "en": "High-refresh synchronization dramatically boosts attack speed.",
+    "ko": "고주사율 동기화로 공격 속도를 대폭 끌어올립니다."
+  },
+  "Đã chốt nâng cấp tăng tốc độ tấn công; vật phẩm & thông số chưa chốt": {
+    "en": "Attack speed upgrade locked in; item & stats pending",
+    "ko": "공격 속도 증가 업그레이드 확정; 아이템 및 수치는 미확정"
+  },
+  "Thành phố về đêm": {
+    "en": "Night City",
+    "ko": "밤의 도시"
+  },
+  "S-Pen — Mở khóa súng S-Pen": {
+    "en": "S-Pen — Unlock S-Pen Blaster",
+    "ko": "S-Pen — S-Pen 건 해금"
+  },
+  "Mở khóa vũ khí tầm xa Súng S-Pen từ chặng S21 trở đi.": {
+    "en": "Unlocks the ranged S-Pen Blaster weapon from the S21 chapter onward.",
+    "ko": "S21 챕터부터 원거리 무기 S-Pen 건을 해금합니다."
+  },
+  "Đã chốt (Vũ khí mở từ S21)": {
+    "en": "Locked in (Weapon unlocked from S21)",
+    "ko": "확정 (S21부터 무기 해금)"
+  },
+  "Thay giáp & Combo bắn — Đổi thiết kế": {
+    "en": "Armor Swap & Firing Combo — Design Overhaul",
+    "ko": "아머 교체 & 연사 콤보 — 디자인 변경"
+  },
+  "Nâng cấp ngoại hình giáp mới và kích hoạt chuỗi combo bắn.": {
+    "en": "Upgrades armor appearance and activates chained firing combos.",
+    "ko": "아머 외형을 업그레이드하고 연사 콤보 연계를 활성화합니다."
+  },
+  "Đã chốt hướng đổi thiết kế; hiệu quả chiến đấu combo bắn chưa chốt": {
+    "en": "Design overhaul direction locked in; firing combo combat efficacy pending",
+    "ko": "디자인 변경 방향 확정; 연사 콤보 전투 효율은 미확정"
+  },
+  "Chiến thần bóng đêm 200MP — Nhìn trong map tối": {
+    "en": "Night Master 200MP — Dark Map Vision",
+    "ko": "나이트 마스터 200MP — 어두운 맵 시야 확보"
+  },
+  "Tăng sáng thông minh trong bản đồ đêm và phát sáng định vị.": {
+    "en": "Intelligently brightens night maps and emits a tracking glow.",
+    "ko": "야간 맵을 지능적으로 밝히고 위치 식별용 발광 효과를 냅니다."
+  },
+  "Đã chốt nhìn trong map tối & phát sáng; vật phẩm chưa chốt": {
+    "en": "Dark-map vision & glow locked in; item pending",
+    "ko": "어두운 맵 시야 및 발광 확정; 아이템은 미확정"
+  },
+  "Hang ổ của iPhone": {
+    "en": "iPhone Lair",
+    "ko": "iPhone의 소굴"
+  },
+  "Kỷ nguyên Galaxy AI — Drone bắn hỗ trợ": {
+    "en": "Galaxy AI Era — Support Combat Drone",
+    "ko": "Galaxy AI 시대 — 지원 사격 드론"
+  },
+  "Triệu hồi Drone AI tự động bay quanh Sam và bắn hỗ trợ.": {
+    "en": "Summons an AI Drone that autonomously orbits Sam and fires support shots.",
+    "ko": "샘 주위를 자동으로 선회하며 지원 사격을 가하는 AI 드론을 소환합니다."
+  },
+  "Đã chốt (Drone mở từ S24)": {
+    "en": "Locked in (Drone unlocked from S24)",
+    "ko": "확정 (S24부터 드론 해금)"
+  },
+  "Khung viền Titanium — Khiên nâng cấp": {
+    "en": "Titanium Frame — Shield Upgrade",
+    "ko": "티타늄 프레임 — 실드 업그레이드"
+  },
+  "Trang bị lớp khiên kim loại bảo vệ kiên cố.": {
+    "en": "Equips a sturdy, reinforced metal protective shield.",
+    "ko": "견고한 금속 보호 실드를 장착합니다."
+  },
+  "Đã chốt liên kết khiên nâng cấp/vật phẩm (Thông số tạm)": {
+    "en": "Shield upgrade/item link locked in (Provisional stats)",
+    "ko": "실드 업그레이드/아이템 연동 확정 (임시 수치)"
+  },
+  "Privacy Display — Vô hiệu sát thương": {
+    "en": "Privacy Display — Damage Nullification",
+    "ko": "Privacy Display — 피해 무효화"
+  },
+  "Kích hoạt lớp phủ tàng hình giúp vô hiệu hóa sát thương theo chu kỳ.": {
+    "en": "Activates a stealth cloak that periodically nullifies incoming damage.",
+    "ko": "주기적으로 받는 피해를 무효화하는 은신 코팅을 활성화합니다."
+  },
+  "Điều kiện/thời lượng/hồi chiêu chưa chốt (không bất tử vĩnh viễn)": {
+    "en": "Condition/duration/cooldown pending (not permanent invincibility)",
+    "ko": "발동 조건/지속 시간/재사용 대기시간 미확정 (영구 무적 아님)"
+  },
+  "Công nghệ màn hình nổi bật gắn liền với Galaxy S đời đầu (S1) là gì?": {
+    "en": "What signature display technology debuted with the original Galaxy S (S1)?",
+    "ko": "초대 Galaxy S(S1)를 상징하는 대표적인 디스플레이 기술은 무엇일까요?"
+  },
+  "Galaxy S (2010) nổi tiếng với màn hình Super AMOLED rực rỡ và độ tương phản cao.": {
+    "en": "Galaxy S (2010) became famous for its vibrant, high-contrast Super AMOLED display.",
+    "ko": "Galaxy S(2010)는 선명한 색감과 높은 명암비를 자랑하는 Super AMOLED 디스플레이로 명성을 얻었습니다."
+  },
+  "Tính năng S-Beam lần đầu xuất hiện rộng rãi trên dòng Galaxy S nào?": {
+    "en": "Which Galaxy S model first popularized the S-Beam feature?",
+    "ko": "S-Beam 기능이 처음으로 널리 도입된 Galaxy S 시리즈는 무엇인가요?"
+  },
+  "Galaxy S3 giới thiệu S-Beam kết hợp NFC và Wi-Fi Direct để chạm chia sẻ nhanh.": {
+    "en": "Galaxy S3 introduced S-Beam, combining NFC and Wi-Fi Direct for instant tap-to-share.",
+    "ko": "Galaxy S3는 NFC와 Wi-Fi Direct를 결합해 터치 한 번으로 빠르게 공유하는 S-Beam을 선보였습니다."
+  },
+  "Dòng Galaxy S đầu tiên đạt chuẩn kháng nước, kháng bụi IP67 là mẫu nào?": {
+    "en": "Which was the first Galaxy S model rated IP67 for water and dust resistance?",
+    "ko": "최초로 IP67 방수·방진 등급을 획득한 Galaxy S 모델은 무엇인가요?"
+  },
+  "Galaxy S5 (2014) là mẫu Galaxy S đầu tiên trang bị chuẩn kháng nước bụi IP67.": {
+    "en": "Galaxy S5 (2014) was the first Galaxy S flagship equipped with an IP67 water- and dust-resistance rating.",
+    "ko": "Galaxy S5(2014)는 IP67 방수·방진 등급을 탑재한 최초의 Galaxy S 모델입니다."
+  },
+  "Khái niệm 'Màn hình vô cực' (Infinity Display) ra mắt trên thế hệ Galaxy S nào?": {
+    "en": "Which Galaxy S generation introduced the 'Infinity Display'?",
+    "ko": "'인피니티 디스플레이(Infinity Display)' 개념이 처음 등장한 Galaxy S 세대는?"
+  },
+  "Galaxy S8 giới thiệu Infinity Display viền siêu mỏng, loại bỏ nút Home vật lý.": {
+    "en": "Galaxy S8 debuted the ultra-thin-bezel Infinity Display, removing the physical Home button.",
+    "ko": "Galaxy S8은 물리 홈 버튼을 없애고 베젤을 극도로 줄인 인피니티 디스플레이를 처음 선보였습니다."
+  },
+  "Tính năng Wireless PowerShare (sạc ngược không dây) xuất hiện từ dòng Galaxy S nào?": {
+    "en": "Which Galaxy S series introduced Wireless PowerShare (reverse wireless charging)?",
+    "ko": "무선 배터리 공유(Wireless PowerShare) 기능이 처음 탑재된 Galaxy S 시리즈는?"
+  },
+  "Galaxy S10 ra mắt Wireless PowerShare, cho phép sạc ngược cho tai nghe và điện thoại khác.": {
+    "en": "Galaxy S10 launched Wireless PowerShare, allowing you to wirelessly charge earbuds and other phones.",
+    "ko": "Galaxy S10은 무선 이어폰이나 다른 스마트폰을 역충전할 수 있는 Wireless PowerShare를 최초로 선보였습니다."
+  },
+  "Tần số quét màn hình 120Hz lần đầu có mặt trên thế hệ Galaxy S nào?": {
+    "en": "Which Galaxy S generation first featured a 120Hz refresh rate display?",
+    "ko": "120Hz 주사율 디스플레이가 최초로 적용된 Galaxy S 세대는?"
+  },
+  "Dòng Galaxy S20 (2020) là thế hệ Galaxy S đầu tiên hỗ trợ tần số quét 120Hz siêu mượt.": {
+    "en": "The Galaxy S20 series (2020) was the first Galaxy S lineup to support an ultra-smooth 120Hz refresh rate.",
+    "ko": "Galaxy S20 시리즈(2020)는 부드러운 120Hz 주사율을 최초로 지원한 Galaxy S 세대입니다."
+  },
+  "Dòng Galaxy S đầu tiên hỗ trợ bút S-Pen là thế hệ nào?": {
+    "en": "Which Galaxy S generation was the first to support the S-Pen?",
+    "ko": "최초로 S-Pen을 지원한 Galaxy S 세대는 무엇인가요?"
+  },
+  "Galaxy S21 Ultra là mẫu Galaxy S đầu tiên hỗ trợ bút S-Pen (trước khi S22 Ultra tích hợp sẵn vào thân máy).": {
+    "en": "Galaxy S21 Ultra was the first Galaxy S model to support the S-Pen (before S22 Ultra built it into the body).",
+    "ko": "Galaxy S21 Ultra는 S-Pen을 지원한 최초의 Galaxy S 모델입니다(이후 S22 Ultra에서 본체 내장형으로 발전)."
+  },
+  "Cảm biến camera 200MP và danh hiệu 'Mắt thần bóng đêm' nâng tầm nổi bật ở thế hệ nào?": {
+    "en": "Which generation stood out with a 200MP camera sensor and enhanced 'Nightography'?",
+    "ko": "200MP 카메라 센서와 한층 강화된 '나이토그래피(Nightography)'로 주목받은 세대는?"
+  },
+  "Galaxy S23 Ultra trang bị cảm biến 200MP thế hệ mới cùng khả năng chụp đêm Nightography ấn tượng.": {
+    "en": "Galaxy S23 Ultra packed a next-gen 200MP sensor paired with impressive Nightography low-light performance.",
+    "ko": "Galaxy S23 Ultra는 차세대 200MP 센서와 뛰어난 야간 촬영 성능의 나이토그래피를 탑재했습니다."
+  },
+  "Thế hệ Galaxy S nào mở đầu 'Kỷ nguyên Galaxy AI' với Khoanh tròn để tìm kiếm và Phiên dịch trực tiếp?": {
+    "en": "Which Galaxy S generation ushered in the 'Galaxy AI Era' with Circle to Search and Live Translate?",
+    "ko": "서클 투 서치와 실시간 통역으로 'Galaxy AI 시대'를 연 Galaxy S 세대는?"
+  },
+  "Dòng Galaxy S24 (2024) chính thức mở ra kỷ nguyên Galaxy AI tích hợp sâu vào hệ thống.": {
+    "en": "The Galaxy S24 series (2024) officially kicked off the Galaxy AI era with deep system-wide integration.",
+    "ko": "Galaxy S24 시리즈(2024)는 시스템 전반에 깊이 통합된 Galaxy AI 시대를 공식적으로 열었습니다."
+  },
+  "Lịch sử Samsung": {
+    "en": "Samsung History",
+    "ko": "삼성 역사"
+  },
+  "Tên gọi 'Samsung' trong tiếng Hàn có nghĩa là gì?": {
+    "en": "What does the name 'Samsung' mean in Korean?",
+    "ko": "한국어로 '삼성(Samsung)'이라는 이름의 뜻은 무엇인가요?"
+  },
+  "Ngôi sao xanh": {
+    "en": "Blue Star",
+    "ko": "푸른 별"
+  },
+  "Ba ngôi sao": {
+    "en": "Three Stars",
+    "ko": "세 개의 별"
+  },
+  "Mặt trời mới": {
+    "en": "New Sun",
+    "ko": "새로운 태양"
+  },
+  "Bảy đỉnh núi": {
+    "en": "Seven Peaks",
+    "ko": "일곱 봉우리"
+  },
+  "Samsung (삼성) có nghĩa là 'Ba ngôi sao' — biểu trưng cho sự lớn mạnh, đông đảo và bền vững.": {
+    "en": "Samsung (삼성) means 'Three Stars'—symbolizing greatness, abundance, and permanence.",
+    "ko": "삼성(Samsung)은 '세 개의 별'을 뜻하며, 크고 많으며 영원히 빛난다는 의미를 담고 있습니다."
+  },
+  "Tập đoàn Samsung được thành lập vào năm nào tại Hàn Quốc?": {
+    "en": "In what year was Samsung founded in South Korea?",
+    "ko": "삼성그룹은 대한민국에서 몇 년도에 설립되었나요?"
+  },
+  "Samsung được cố Chủ tịch Lee Byung-chul sáng lập năm 1938 tại Daegu, Hàn Quốc.": {
+    "en": "Samsung was founded in 1938 by late Chairman Lee Byung-chul in Daegu, South Korea.",
+    "ko": "삼성은 1938년 고 이병철 회장이 대한민국 대구에서 설립했습니다."
+  },
+  "Hệ sinh thái": {
+    "en": "Ecosystem",
+    "ko": "생태계"
+  },
+  "Giao diện người dùng hiện nay trên smartphone và tablet Samsung Galaxy có tên là gì?": {
+    "en": "What is the current user interface on Samsung Galaxy smartphones and tablets called?",
+    "ko": "현재 삼성 Galaxy 스마트폰 및 태블릿의 사용자 인터페이스 이름은 무엇인가요?"
+  },
+  "One UI là giao diện hiện đại của Samsung, tối ưu thao tác một tay và đồng bộ hệ sinh thái.": {
+    "en": "One UI is Samsung's modern interface, optimized for one-handed use and seamless ecosystem sync.",
+    "ko": "One UI는 한 손 조작에 최적화되고 생태계 연동을 매끄럽게 구현한 삼성의 최신 인터페이스입니다."
+  },
+  "Bảo mật": {
+    "en": "Security",
+    "ko": "보안"
+  },
+  "Nền tảng bảo mật cấp độ phần cứng dành cho thiết bị Samsung Galaxy tên là gì?": {
+    "en": "What is the hardware-grade security platform built for Samsung Galaxy devices?",
+    "ko": "삼성 Galaxy 기기를 위한 하드웨어 기반 보안 플랫폼의 이름은 무엇인가요?"
+  },
+  "Samsung Knox là nền tảng bảo mật đa lớp từ cấp độ chip đến phần mềm của Samsung.": {
+    "en": "Samsung Knox is Samsung's defense-grade, multi-layered security platform from chip to software.",
+    "ko": "Samsung Knox는 칩셋부터 소프트웨어까지 다층적으로 보호하는 삼성의 통합 보안 플랫폼입니다."
+  },
+  "Tính năng nào giúp biến điện thoại Galaxy thành môi trường làm việc giống máy tính để bàn?": {
+    "en": "Which feature turns a Galaxy phone into a desktop-like workstation?",
+    "ko": "Galaxy 스마트폰을 데스크톱 PC 같은 작업 환경으로 바꿔주는 기능은 무엇인가요?"
+  },
+  "Samsung DeX mang lại trải nghiệm desktop đa cửa sổ khi kết nối màn hình ngoài hoặc PC.": {
+    "en": "Samsung DeX delivers a multi-window desktop experience when connected to an external monitor or PC.",
+    "ko": "Samsung DeX는 외부 모니터나 PC에 연결했을 때 멀티 윈도우 데스크톱 환경을 제공합니다."
+  },
+  "Việt Nam & R&D": {
+    "en": "Vietnam & R&D",
+    "ko": "베트남 & R&D"
+  },
+  "Trung tâm Nghiên cứu và Phát triển Samsung Việt Nam (SRV) tại Hà Nội khánh thành vào năm nào?": {
+    "en": "In what year was the Samsung Vietnam R&D Center (SRV) in Hanoi inaugurated?",
+    "ko": "하노이에 위치한 삼성 베트남 R&D 센터(SRV)는 몇 년도에 준공되었나요?"
+  },
+  "Trung tâm R&D Samsung Việt Nam (SRV) tại Tây Hồ Tây, Hà Nội khánh thành tháng 12/2022.": {
+    "en": "The Samsung Vietnam R&D Center (SRV) in Tay Ho Tay, Hanoi was inaugurated in December 2022.",
+    "ko": "하노이 떠이호떠이에 위치한 삼성 베트남 R&D 센터(SRV)는 2022년 12월에 준공되었습니다."
+  },
+  "Dòng điện thoại màn hình gập dọc nhỏ gọn của Samsung có tên gọi là gì?": {
+    "en": "What is Samsung's compact vertical-folding smartphone lineup called?",
+    "ko": "삼성의 콤팩트한 세로 접이식 폴더블 스마트폰 라인업의 이름은 무엇인가요?"
+  },
+  "Galaxy Z Flip là dòng smartphone gập vỏ sò nhỏ gọn, trong khi Z Fold gập ngang dạng sách.": {
+    "en": "Galaxy Z Flip is the compact clamshell foldable series, whereas Z Fold opens horizontally like a book.",
+    "ko": "Galaxy Z Flip은 콤팩트한 클램쉘(조개껍질)형 폴더블 시리즈이며, Z Fold는 책처럼 가로로 펼쳐지는 형태입니다."
+  },
+  "Ứng dụng điều khiển nhà thông minh và thiết bị IoT của Samsung có tên là gì?": {
+    "en": "What is Samsung's app for controlling smart home and IoT devices?",
+    "ko": "삼성의 스마트 홈 및 IoT 기기 제어 앱의 이름은 무엇인가요?"
+  },
+  "SmartThings kết nối và tự động hóa TV, tủ lạnh, máy lạnh, đèn và thiết bị Galaxy.": {
+    "en": "SmartThings connects and automates TVs, refrigerators, air conditioners, lights, and Galaxy devices.",
+    "ko": "SmartThings는 TV, 냉장고, 에어컨, 조명 및 Galaxy 기기를 연결하고 자동화합니다."
+  },
+  "Công nghệ": {
+    "en": "Technology",
+    "ko": "기술"
+  },
+  "Tính năng 'Circle to Search' (Khoanh tròn để tìm kiếm) trên Galaxy AI giúp người dùng làm gì?": {
+    "en": "What does Galaxy AI's 'Circle to Search' feature let users do?",
+    "ko": "Galaxy AI의 '서클 투 서치(Circle to Search)' 기능은 사용자가 무엇을 할 수 있게 해주나요?"
+  },
+  "Tăng tốc sạc pin": {
+    "en": "Speed up battery charging",
+    "ko": "배터리 충전 속도 향상"
+  },
+  "Khoanh vùng vật thể trên màn hình để tìm kiếm ngay": {
+    "en": "Circle an object on screen to search instantly",
+    "ko": "화면 속 대상을 동그랗게 그려 즉시 검색"
+  },
+  "Chỉnh sửa mã nguồn": {
+    "en": "Edit source code",
+    "ko": "소스 코드 편집"
+  },
+  "Khóa ứng dụng": {
+    "en": "Lock apps",
+    "ko": "앱 잠금"
+  },
+  "Chỉ cần nhấn giữ thanh điều hướng và khoanh tròn bất kỳ nội dung nào để tra cứu tức thì.": {
+    "en": "Simply press and hold the navigation bar and circle anything on screen to look it up instantly.",
+    "ko": "내비게이션 바를 길게 누른 뒤 화면의 원하는 부분을 동그랗게 그리면 즉시 검색할 수 있습니다."
+  },
+  "Tính năng 'Khẩu độ kép' (Dual Aperture) lần đầu xuất hiện trên mẫu Galaxy S nào?": {
+    "en": "Which Galaxy S model first introduced the 'Dual Aperture' camera feature?",
+    "ko": "'듀얼 조리개(Dual Aperture)' 기능이 최초로 탑재된 Galaxy S 모델은 무엇인가요?"
+  },
+  "Galaxy S9 sở hữu camera khẩu độ kép vật lý f/1.5 và f/2.4 tự điều chỉnh theo ánh sáng.": {
+    "en": "Galaxy S9 featured a physical dual-aperture camera (f/1.5 and f/2.4) that automatically adapted to lighting.",
+    "ko": "Galaxy S9은 주변 밝기에 따라 자동으로 조절되는 f/1.5 및 f/2.4 물리 듀얼 조리개 카메라를 탑재했습니다."
+  },
+  "Công cụ nào của Samsung giúp chuyển dữ liệu từ điện thoại cũ sang Samsung Galaxy nhanh chóng?": {
+    "en": "Which Samsung tool helps quickly transfer data from an old phone to a Samsung Galaxy?",
+    "ko": "이전 스마트폰의 데이터를 삼성 Galaxy로 빠르게 옮겨주는 삼성 도구는 무엇인가요?"
+  },
+  "Smart Switch hỗ trợ chuyển danh bạ, ảnh, ứng dụng và cài đặt sang thiết bị Galaxy mới.": {
+    "en": "Smart Switch transfers contacts, photos, apps, and settings to your new Galaxy device.",
+    "ko": "Smart Switch는 연락처, 사진, 앱 및 설정을 새 Galaxy 기기로 손쉽게 이전해 줍니다."
+  },
+  "CHỌN ĐỘ KHÓ": {
+    "en": "SELECT DIFFICULTY",
+    "ko": "난이도 선택"
+  },
+  "Bắt đầu": {
+    "en": "Start",
+    "ko": "시작"
+  },
+  "Phần cứng": {
+    "en": "Hardware",
+    "ko": "하드웨어"
+  },
+  "Galaxy S24 Ultra là mẫu Galaxy S đầu tiên sử dụng khung viền bằng chất liệu cao cấp nào?": {
+    "en": "Which premium frame material debuted on the Galaxy S24 Ultra?",
+    "ko": "갤럭시 S24 울트라에서 갤럭시 S 시리즈 최초로 채택한 프리미엄 프레임 소재는 무엇인가요?"
+  },
+  "Nhôm tái chế": {
+    "en": "Recycled Aluminum",
+    "ko": "재활용 알루미늄"
+  },
+  "Thép không gỉ": {
+    "en": "Stainless Steel",
+    "ko": "스테인리스 스틸"
+  },
+  "Gốm Ceramic": {
+    "en": "Ceramic",
+    "ko": "세라믹"
+  },
+  "Galaxy S24 Ultra (2024) lần đầu trang bị khung viền Titanium siêu bền và nhẹ hơn.": {
+    "en": "Galaxy S24 Ultra (2024) was the first Galaxy S phone to feature a durable, lightweight Titanium frame.",
+    "ko": "갤럭시 S24 울트라(2024)는 가볍고 견고한 티타늄 프레임을 갤럭시 S 최초로 적용했습니다."
+  },
+  "Thiết bị đeo thông minh dạng nhẫn theo dõi sức khỏe của Samsung có tên là gì?": {
+    "en": "What is the name of Samsung's smart ring for health tracking?",
+    "ko": "삼성의 건강 관리용 스마트 반지 웨어러블 기기의 이름은 무엇인가요?"
+  },
+  "Galaxy Ring là nhẫn thông minh tích hợp cảm biến theo dõi giấc ngủ, nhịp tim và Galaxy AI.": {
+    "en": "Galaxy Ring is a smart ring with built-in sensors for sleep tracking, heart rate monitoring, and Galaxy AI.",
+    "ko": "갤럭시 링은 수면, 심박수 측정 센서와 Galaxy AI를 탑재한 스마트 반지입니다."
+  },
+  "Dòng vi xử lý (SoC) di động do chính Samsung thiết kế và phát triển có tên là gì?": {
+    "en": "What is the name of Samsung's in-house mobile processor (SoC) lineup?",
+    "ko": "삼성이 자체 설계 및 개발하는 모바일 프로세서(SoC) 브랜드의 이름은 무엇인가요?"
+  },
+  "Exynos là dòng chip di động do Samsung LSI phát triển cho nhiều thiết bị Galaxy.": {
+    "en": "Exynos is the mobile chipset series developed by Samsung LSI for Galaxy devices.",
+    "ko": "엑시노스(Exynos)는 삼성 시스템LSI가 다양한 갤럭시 기기를 위해 개발한 모바일 칩셋입니다."
+  },
+  "Ứng dụng chính thức của Samsung cho phép tùy biến sâu giao diện One UI là gì?": {
+    "en": "Which official Samsung app allows deep customization of the One UI interface?",
+    "ko": "One UI 인터페이스를 세밀하게 커스터마이징할 수 있는 삼성의 공식 앱은 무엇인가요?"
+  },
+  "Good Lock cung cấp hàng loạt module giúp cá nhân hóa màn hình khóa, đa nhiệm và cử chỉ.": {
+    "en": "Good Lock offers a suite of modules to customize the lock screen, multitasking, and gestures.",
+    "ko": "굿락(Good Lock)은 잠금화면, 멀티태스킹, 제스처 등을 맞춤 설정하는 다양한 모듈을 제공합니다."
+  },
+  "Tính năng chia sẻ tệp tốc độ cao không dây giữa các thiết bị Galaxy và PC Windows tên là gì?": {
+    "en": "What is Samsung's high-speed wireless file sharing feature between Galaxy devices and Windows PCs?",
+    "ko": "갤럭시 기기와 윈도우 PC 간 고속 무선 파일 공유 기능의 이름은 무엇인가요?"
+  },
+  "Quick Share cho phép gửi ảnh, video và tài liệu dung lượng lớn cực nhanh qua Wi-Fi Direct.": {
+    "en": "Quick Share sends photos, videos, and large files rapidly over Wi-Fi Direct.",
+    "ko": "퀵 쉐어(Quick Share)는 Wi-Fi Direct로 사진, 영상, 대용량 파일을 빠르게 전송합니다."
+  },
+  "Dòng Galaxy S đầu tiên có màn hình cong tràn hai cạnh (Dual-Edge) là mẫu nào?": {
+    "en": "Which was the first Galaxy S model to feature a dual-edge curved display?",
+    "ko": "양면 엣지(Dual-Edge) 커브드 디스플레이를 최초로 적용한 갤럭시 S 모델은 무엇인가요?"
+  },
+  "Galaxy S6 edge (2015) gây ấn tượng mạnh với thiết kế màn hình cong tràn hai cạnh tiên phong.": {
+    "en": "Galaxy S6 edge (2015) stood out with its pioneering dual-edge curved display design.",
+    "ko": "갤럭시 S6 엣지(2015)는 혁신적인 양면 엣지 커브드 디스플레이 디자인으로 주목받았습니다."
+  },
+  "Samsung Electronics — công ty điện tử chủ lực của tập đoàn Samsung — được thành lập vào năm nào?": {
+    "en": "In what year was Samsung Electronics — Samsung's flagship electronics subsidiary — founded?",
+    "ko": "삼성그룹의 핵심 전자 계열사인 삼성전자는 몇 년에 설립되었나요?"
+  },
+  "Samsung Electronics được thành lập năm 1969 tại Suwon, Hàn Quốc.": {
+    "en": "Samsung Electronics was founded in 1969 in Suwon, South Korea.",
+    "ko": "삼성전자는 1969년 대한민국 수원에서 설립되었습니다."
+  },
+  "Dòng tai nghe không dây true wireless của Samsung Galaxy mang tên gọi nào?": {
+    "en": "What is the name of Samsung Galaxy's true wireless earbuds lineup?",
+    "ko": "삼성 갤럭시의 완전 무선 이어폰(TWS) 제품군의 이름은 무엇인가요?"
+  },
+  "Galaxy Buds là dòng tai nghe không dây nổi tiếng của Samsung với chống ồn chủ động ANC.": {
+    "en": "Galaxy Buds is Samsung's renowned true wireless earbuds lineup featuring Active Noise Cancellation (ANC).",
+    "ko": "갤럭시 버즈(Galaxy Buds)는 액티브 노이즈 캔슬링(ANC)을 지원하는 삼성의 대표 무선 이어폰입니다."
+  },
+  "Công nghệ lấy nét tự động siêu nhanh dùng toàn bộ điểm ảnh trên camera từ Galaxy S7 gọi là gì?": {
+    "en": "What is the ultra-fast autofocus technology using all camera sensor pixels introduced on Galaxy S7?",
+    "ko": "갤럭시 S7부터 카메라 센서의 모든 픽셀을 활용해 초고속 자동 초점을 구현한 기술은 무엇인가요?"
+  },
+  "Công nghệ Dual Pixel giúp mọi điểm ảnh đều tham gia lấy nét theo pha cực nhanh trong thiếu sáng.": {
+    "en": "Dual Pixel technology uses every pixel for phase-detection autofocus, even in low light.",
+    "ko": "듀얼 픽셀(Dual Pixel) 기술은 모든 픽셀이 위상차 AF에 참여해 저조도에서도 빠르게 초점을 잡습니다."
+  },
+  "Dòng thiết bị gia dụng thông minh tùy biến màu sắc và tích hợp AI của Samsung mang tên gì?": {
+    "en": "What is the name of Samsung's customizable, AI-powered smart home appliance lineup?",
+    "ko": "맞춤형 컬러 디자인과 AI 기능을 결합한 삼성의 스마트 가전 라인업 이름은 무엇인가요?"
+  },
+  "Samsung Bespoke kết hợp thiết kế mô-đun đa sắc màu với công nghệ AI tiết kiệm năng lượng.": {
+    "en": "Samsung Bespoke combines customizable modular color design with AI energy-saving technology.",
+    "ko": "삼성 비스포크(Bespoke)는 맞춤형 컬러 모듈 디자인과 AI 에너지 절약 기술을 결합했습니다."
+  },
+  "PIXEL ARCADE EDITION • 2026": {
+    "en": "PIXEL ARCADE EDITION • 2026",
+    "vi": "PIXEL ARCADE EDITION • 2026",
+    "ko": "픽셀 아케이드 에디션 • 2026"
+  },
+  "PIXEL ARCADE EDITION  •  2026": {
+    "en": "PIXEL ARCADE EDITION  •  2026",
+    "vi": "PIXEL ARCADE EDITION  •  2026",
+    "ko": "픽셀 아케이드 에디션  •  2026"
+  },
+  "17 GALAXY S CHRONICLE": {
+    "en": "17 GALAXY S CHRONICLE",
+    "vi": "BIÊN NIÊN SỬ 17 GALAXY S",
+    "ko": "17세대 GALAXY S 연대기"
+  },
+  "17 thế hệ Galaxy S — Bạn đã sẵn sàng chưa?": {
+    "en": "17 Galaxy S Generations — Are You Ready?",
+    "vi": "17 thế hệ Galaxy S — Bạn đã sẵn sàng chưa?",
+    "ko": "17세대 Galaxy S — 준비되셨나요?"
+  },
+  "Nhấn Chơi mới hoặc Enter": {
+    "en": "Press New Game or Enter",
+    "vi": "Nhấn Chơi mới hoặc Enter",
+    "ko": "새 게임 또는 Enter를 누르세요"
+  },
+  "Nhấn Tiếp tục hoặc Enter": {
+    "en": "Press Resume or Enter",
+    "vi": "Nhấn Tiếp tục hoặc Enter",
+    "ko": "계속하기 또는 Enter를 누르세요"
+  },
+  "SFX: BẬT": {
+    "en": "SFX: ON",
+    "vi": "SFX: BẬT",
+    "ko": "효과음: 켜짐"
+  },
+  "SFX: TẮT": {
+    "en": "SFX: OFF",
+    "vi": "SFX: TẮT",
+    "ko": "효과음: 꺼짐"
+  },
+  "Sẵn sàng": {
+    "en": "Ready",
+    "vi": "Sẵn sàng",
+    "ko": "준비 완료"
+  },
+  "SẮP RA MẮT": {
+    "en": "COMING SOON",
+    "vi": "SẮP RA MẮT",
+    "ko": "출시 예정"
+  },
+  "Sắp ra mắt": {
+    "en": "Coming Soon",
+    "vi": "Sắp ra mắt",
+    "ko": "출시 예정"
+  },
+  "TRÙM CUỐI": {
+    "en": "FINAL BOSS",
+    "vi": "TRÙM CUỐI",
+    "ko": "최종 보스"
+  },
+  "Trùm cuối": {
+    "en": "Final Boss",
+    "vi": "Trùm cuối",
+    "ko": "최종 보스"
+  },
+  "FINAL BOSS": {
+    "en": "FINAL BOSS",
+    "vi": "TRÙM CUỐI",
+    "ko": "최종 보스"
+  },
+  "LOCKED": {
+    "en": "LOCKED",
+    "vi": "ĐÃ KHÓA",
+    "ko": "잠김"
+  },
+  "ĐÃ KHÓA": {
+    "en": "LOCKED",
+    "vi": "ĐÃ KHÓA",
+    "ko": "잠김"
+  },
+  "ĐÃ HOÀN THÀNH": {
+    "en": "CLEARED",
+    "vi": "ĐÃ HOÀN THÀNH",
+    "ko": "클리어"
+  },
+  "ĐÃ MỞ KHÓA": {
+    "en": "UNLOCKED",
+    "vi": "ĐÃ MỞ KHÓA",
+    "ko": "해금됨"
+  },
+  "Quay lại": {
+    "en": "Back",
+    "vi": "Quay lại",
+    "ko": "뒤로"
+  },
+  "► Chơi màn": {
+    "en": "► Play Stage",
+    "vi": "► Chơi màn",
+    "ko": "► 스테이지 시작"
+  },
+  "► Chơi lại màn": {
+    "en": "► Replay Stage",
+    "vi": "► Chơi lại màn",
+    "ko": "► 다시 플레이"
+  },
+  "★ Chưa triển khai (Giai đoạn sau)": {
+    "en": "★ Not Yet Implemented (Later Phase)",
+    "vi": "★ Chưa triển khai (Giai đoạn sau)",
+    "ko": "★ 미구현 (추후 업데이트)"
+  },
+  "► Bắt đầu": {
+    "en": "► Start",
+    "vi": "► Bắt đầu",
+    "ko": "► 시작"
+  },
+  "1P  •  CREDIT 09": {
+    "en": "1P  •  CREDIT 09",
+    "vi": "1P  •  CREDIT 09",
+    "ko": "1P  •  크레딧 09"
+  },
+  "MÀN %02d • %s": {
+    "en": "STAGE %02d • %s",
+    "vi": "MÀN %02d • %s",
+    "ko": "스테이지 %02d • %s"
+  },
+  "Màn %d / %d": {
+    "en": "Stage %d / %d",
+    "vi": "Màn %d / %d",
+    "ko": "스테이지 %d / %d"
+  },
+  "Màn 1 / 17": {
+    "en": "Stage 1 / 17",
+    "vi": "Màn 1 / 17",
+    "ko": "스테이지 1 / 17"
+  },
+  "Neon": {
+    "en": "Neon",
+    "vi": "Neon",
+    "ko": "네온"
+  },
+  "F": {
+    "en": "F",
+    "ko": "F"
+  },
+  "Galaxy AI": {
+    "en": "Galaxy AI",
+    "ko": "Galaxy AI"
+  },
+  "Kiên Côn Đồ": {
+    "en": "Kien the Thug",
+    "ko": "불량배 키엔"
+  },
+  "Kiên Côn Đồ (Cuồng Nộ)": {
+    "en": "Kien the Thug (Enraged)",
+    "ko": "불량배 키엔 (폭주)"
+  },
+  "Neo": {
+    "en": "Neo",
+    "ko": "네오"
+  },
+  "Neo (Mắt Đỏ)": {
+    "en": "Neo (Red-Eyed)",
+    "ko": "네오 (붉은 눈)"
+  },
+  "Sam": {
+    "en": "Sam",
+    "ko": "샘"
+  },
+  "Xiaomi 13 Ultra": {
+    "en": "Xiaomi 13 Ultra",
+    "ko": "Xiaomi 13 Ultra"
+  },
+  "iPhone 15": {
+    "en": "iPhone 15",
+    "ko": "iPhone 15"
+  },
+  "iPhone 8": {
+    "en": "iPhone 8",
+    "ko": "iPhone 8"
+  },
+  "iPhone Duo / iPhone 18 Pro Max": {
+    "en": "iPhone Duo / iPhone 18 Pro Max",
+    "ko": "iPhone Duo / iPhone 18 Pro Max"
+  },
+  "iPhone SE 2020": {
+    "en": "iPhone SE 2020",
+    "ko": "iPhone SE 2020"
+  },
+  "Ông Lão Chèo Thuyền": {
+    "en": "Old Boatman",
+    "ko": "사공 할아버지"
+  },
+  "Xóa & Chơi mới": {
+    "en": "Erase & New Game",
+    "ko": "삭제 후 새 게임"
+  },
+  "Tiếng Việt": {
+    "en": "Tiếng Việt",
+    "ko": "베트남어"
+  },
+  "Giáp LV1": {
+    "en": "Armor LV1",
+    "ko": "아머 LV1"
+  },
+  "Giáp LV2": {
+    "en": "Armor LV2",
+    "ko": "아머 LV2"
+  },
+  "Giáp LV3": {
+    "en": "Armor LV3",
+    "ko": "아머 LV3"
+  },
+  "LV1": {
+    "en": "LV1",
+    "ko": "LV1"
+  },
+  "LV2": {
+    "en": "LV2",
+    "ko": "LV2"
+  },
+  "LV3": {
+    "en": "LV3",
+    "ko": "LV3"
+  },
+  "Máu Thuyền": {
+    "en": "Boat HP",
+    "ko": "선박 HP"
+  },
+  "Khiên Titanium": {
+    "en": "Titanium Shield",
+    "ko": "티타늄 실드"
+  },
+  "Tàng Hình Privacy": {
+    "en": "Privacy Cloak",
+    "ko": "프라이버시 은신"
+  },
+  "Vũ Khí Đang Dùng": {
+    "en": "Active Weapons",
+    "ko": "장착 무기"
+  },
+  "Rương bảo mật cấp cao — Cần sức mạnh Giáp 3 (S22) để mở khóa.": {
+    "en": "High-security chest — Requires Armor LV3 (S22) power to unlock.",
+    "ko": "고보안 상자 — 해금하려면 아머 LV3 (S22)의 힘이 필요합니다."
+  },
+  "18 GALAXY S CHRONICLE": {
+    "en": "18 GALAXY S CHRONICLE",
+    "vi": "BIÊN NIÊN SỬ 18 GALAXY S",
+    "ko": "18세대 GALAXY S 연대기"
+  },
+  "18 thế hệ Galaxy S — Bạn đã sẵn sàng chưa?": {
+    "en": "18 Galaxy S Generations — Are You Ready?",
+    "ko": "18세대 Galaxy S — 준비되셨나요?"
+  },
+  "Hành trình 18 thế hệ Galaxy S": {
+    "en": "Journey Across 18 Galaxy S Generations",
+    "ko": "18세대 Galaxy S의 여정"
+  },
+  "Tiến độ chiến dịch: %d / 18 thế hệ  •  Thế giới màu Super AMOLED: %s": {
+    "en": "Campaign: %d / 18 Gens  •  Super AMOLED Color: %s",
+    "ko": "캠페인 진행도: %d / 18세대  •  Super AMOLED 컬러: %s"
+  },
+  "Tiến độ chiến dịch: 0 / 18 thế hệ Galaxy S": {
+    "en": "Campaign Progress: 0 / 18 Galaxy S Gens",
+    "ko": "캠페인 진행도: 0 / 18 Galaxy S 세대"
+  },
+  "Hoàn thành: 0 / 18 màn": {
+    "en": "Cleared: 0 / 18 stages",
+    "ko": "완료: 0 / 18 스테이지"
+  },
+  "Màn 1 / 18": {
+    "en": "Stage 1 / 18",
+    "ko": "스테이지 1 / 18"
+  },
+  "Đã mở khóa: 1 / 18 màn": {
+    "en": "Unlocked: 1 / 18 stages",
+    "ko": "해금됨: 1 / 18 스테이지"
+  },
+  "Hồi chiêu": {
+    "en": "Cooldown",
+    "ko": "재사용 대기"
+  },
+  "Đang kích hoạt": {
+    "en": "Active",
+    "ko": "활성화 중"
+  },
+  "Cổng S1": {
+    "en": "S1 Portal",
+    "ko": "S1 포탈"
+  },
+  "Cổng Orion": {
+    "en": "Orion Gate",
+    "ko": "오리온 게이트"
+  },
+  "Bến Chợ Nổi": {
+    "en": "Floating Market Pier",
+    "ko": "수상 시장 선착장"
+  },
+  "Super AMOLED": {
+    "en": "Super AMOLED",
+    "ko": "Super AMOLED"
+  },
+  "Galaxy S1": {
+    "en": "Galaxy S1",
+    "ko": "Galaxy S1"
+  },
+  "S-Beam": {
+    "en": "S-Beam",
+    "ko": "S-Beam"
+  },
+  "Màn Hình Cong": {
+    "en": "Curved Display",
+    "ko": "커브드 디스플레이"
+  },
+  "Quét Rộng 360 — Màn hình cong & Gia cố": {
+    "en": "360 Wide Sweep — Curved Display & Reinforcement",
+    "ko": "360 광역 휩쓸기 — 커브드 디스플레이 & 보강"
+  },
+  "Mở rộng góc quét cận chiến thành 360°, tăng +2 giáp, +25 HP tối đa và +12% tầm đánh.": {
+    "en": "Expands melee sweep arc to 360°, grants +2 Armor, +25 Max HP, and +12% attack range.",
+    "ko": "근접 공격 각도를 360°로 확장하고 방어력 +2, 최대 HP +25 및 공격 범위 +12%를 부여합니다."
+  },
+  "Kính VR": {
+    "en": "VR Glasses",
+    "ko": "VR 글래스"
+  },
+  "Dual Pixel": {
+    "en": "Dual Pixel",
+    "ko": "듀얼 픽셀"
+  },
+  "Dual Pixel — Tăng tốc độ tấn công & Chí mạng": {
+    "en": "Dual Pixel — Attack Speed & Crit Boost",
+    "ko": "듀얼 픽셀 — 공격 속도 & 치명타 증가"
+  },
+  "Tăng +12% tốc độ tấn công, +15% tốc độ di chuyển, +4% tỉ lệ chí mạng và +0.15 giây bất tử sau khi trúng đòn.": {
+    "en": "Grants +12% attack speed, +15% move speed, +4% crit chance, and +0.15s post-hit invulnerability.",
+    "ko": "공격 속도 +12%, 이동 속도 +15%, 치명타 확률 +4% 및 피격 후 무적 시간 +0.15초가 증가합니다."
+  },
+  "AI Input Giúp": {
+    "en": "AI Input Assist",
+    "ko": "AI 입력 도우미"
+  },
+  "AI Input giúp": {
+    "en": "AI Input Assist",
+    "ko": "AI 입력 도우미"
+  },
+  "Màn Hình Vô Cực": {
+    "en": "Infinity Display",
+    "ko": "인피니티 디스플레이"
+  },
+  "Màn Hình Vô Cực — Mở rộng góc nhìn": {
+    "en": "Infinity Display — Expand Field of View",
+    "ko": "인피니티 디스플레이 — 시야각 확장"
+  },
+  "Mở rộng góc nhìn camera chiến trường (+0.14 zoom out) giúp phát hiện kẻ địch ẩn nấp.": {
+    "en": "Expands battlefield camera view (+0.14 zoom out) to spot hidden ambushes.",
+    "ko": "전장 카메라 시야를 확장(+0.14 줌아웃)하여 숨어 있는 적을 포착합니다."
+  },
+  "Khẩu Độ Kép": {
+    "en": "Dual Aperture",
+    "ko": "듀얼 조리개"
+  },
+  "Khẩu Độ Kép — Tăng tốc độ tấn công": {
+    "en": "Dual Aperture — Attack Speed Boost",
+    "ko": "듀얼 조리개 — 공격 속도 증가"
+  },
+  "Tăng +12% tốc độ tấn công toàn bộ vũ khí và +1.5 giáp hông từ bộ giáp Eo 2 / 2 kiếm.": {
+    "en": "Grants +12% attack speed to all weapons and +1.5 hip armor from Twin-Blade Waist Plates.",
+    "ko": "모든 무기의 공격 속도 +12% 및 허리 2도류 장갑에서 허리 방어력 +1.5를 획득합니다."
+  },
+  "Eo 2 / 2 kiếm": {
+    "en": "Twin-Blade Waist Armor",
+    "ko": "허리 2 / 2검 장갑"
+  },
+  "Wireless Power Share": {
+    "en": "Wireless PowerShare",
+    "ko": "무선 배터리 공유"
+  },
+  "Wireless Power Share — Tăng tốc độ hồi máu mặc định": {
+    "en": "Wireless PowerShare — Default HP Regen Boost",
+    "ko": "Wireless PowerShare — 기본 HP 재생 증가"
+  },
+  "Kích hoạt hồi máu tự động (+1.2 HP/giây) và +1.5 giáp tay hoàn thiện bộ giáp LV2.": {
+    "en": "Activates automatic HP regen (+1.2 HP/sec) and +1.5 arm armor, completing LV2 Armor.",
+    "ko": "자동 HP 재생(+1.2 HP/초)과 팔 방어력 +1.5를 활성화해 LV2 아머를 완성합니다."
+  },
+  "120Hz": {
+    "en": "120Hz",
+    "ko": "120Hz"
+  },
+  "Đồng bộ tần số quét 120Hz giúp tăng +15% tốc độ tấn công cho mọi vũ khí.": {
+    "en": "120Hz refresh rate sync grants +15% attack speed for all weapons.",
+    "ko": "120Hz 주사율 동기화로 모든 무기의 공격 속도가 +15% 증가합니다."
+  },
+  "Spen": {
+    "en": "S-Pen",
+    "ko": "S-Pen"
+  },
+  "Súng Spen — Di vật của Neo": {
+    "en": "S-Pen Gun — Neo's Relic",
+    "ko": "S-Pen 건 — 네오의 유품"
+  },
+  "Mở khóa vũ khí Súng S-Pen từ di vật của Neo và cộng thêm +1.5 giáp bảo vệ.": {
+    "en": "Unlocks the S-Pen Gun from Neo's relic and grants +1.5 protective Armor.",
+    "ko": "네오의 유품에서 S-Pen 건 무기를 해금하고 보호 방어력 +1.5를 추가합니다."
+  },
+  "Di vật của Neo": {
+    "en": "Neo's Relic",
+    "ko": "네오의 유품"
+  },
+  "Đổi thiết kế — Giáp 3 & Combo bắn": {
+    "en": "Design Overhaul — Armor LV3 & Combo Shot",
+    "ko": "디자인 변경 — 아머 3 & 연사 콤보"
+  },
+  "Trang bị Giáp LV3 hoàn chỉnh (+3.0 giáp, +12% sát thương) và kích hoạt chuỗi Combo bắn cho Súng S-Pen.": {
+    "en": "Equips full LV3 Armor (+3.0 Armor, +12% Damage) and activates Combo Shot for S-Pen Gun.",
+    "ko": "완전한 LV3 아머(방어력 +3.0, 피해 +12%)를 장착하고 S-Pen 건 연사 콤보를 활성화합니다."
+  },
+  "Phát sáng — Chiến thần bóng đêm 200MP": {
+    "en": "Illuminate — Nightography 200MP",
+    "ko": "발광 — 나이트 마스터 200MP"
+  },
+  "Kích hoạt quầng sáng Chiến thần bóng đêm xua tan màn đêm và tăng +5% tỉ lệ chí mạng.": {
+    "en": "Activates the Nightography aura to pierce darkness and grants +5% Crit Chance.",
+    "ko": "어둠을 걷어내는 나이트 마스터 빛 오라를 활성화하고 치명타 확률 +5%를 얻습니다."
+  },
+  "Khả năng phát sáng": {
+    "en": "Luminous Aura",
+    "ko": "발광 능력"
+  },
+  "Kỷ Nguyên Galaxy AI": {
+    "en": "Galaxy AI Era",
+    "ko": "Galaxy AI 시대"
+  },
+  "Drone Hỗ trợ — Kỷ nguyên Galaxy AI": {
+    "en": "Support Drone — Galaxy AI Era",
+    "ko": "지원 드론 — Galaxy AI 시대"
+  },
+  "Mở khóa Drone Galaxy AI bay quanh Sam bắn xung plasma hỗ trợ và đánh dấu mục tiêu (+15% sát thương nhận vào).": {
+    "en": "Unlocks the Galaxy AI Drone orbiting Sam to fire support plasma and mark targets (+15% damage taken).",
+    "ko": "샘 주위를 선회하며 플라즈마 지원 사격을 가하고 적을 표식(받는 피해 +15%)하는 Galaxy AI 드론을 해금합니다."
+  },
+  "Drone hỗ trợ": {
+    "en": "Support Drone",
+    "ko": "지원 드론"
+  },
+  "Khiên nâng cấp — Khung viền Titanium": {
+    "en": "Upgraded Shield — Titanium Frame",
+    "ko": "강화 실드 — 티타늄 프레임"
+  },
+  "Nâng cấp khiên Titanium (+3.0 giáp, +40 HP tối đa) giảm 50% sát thương đòn Boss mỗi 5 giây.": {
+    "en": "Upgrades to Titanium Shield (+3.0 Armor, +40 Max HP), cutting Boss attack damage by 50% every 5s.",
+    "ko": "티타늄 실드로 업그레이드하여(방어력 +3.0, 최대 HP +40) 5초마다 보스 공격 피해를 50% 감소시킵니다."
+  },
+  "Privacy Display": {
+    "en": "Privacy Display",
+    "ko": "Privacy Display"
+  },
+  "Vô hiệu dame — Privacy Display": {
+    "en": "Damage Nullify — Privacy Display",
+    "ko": "피해 무효 — Privacy Display"
+  },
+  "Kích hoạt lớp phủ tàng hình 3.5 giây (hồi 14 giây) khi trúng đòn Boss, vô hiệu hóa sát thương Boss trong thời gian hiệu lực.": {
+    "en": "Triggers a 3.5s privacy cloak (14s CD) on Boss hit, nullifying Boss damage while active.",
+    "ko": "보스 공격 피격 시 3.5초간 은신 코팅(재사용 대기 14초)을 발동하여 지속 시간 동안 보스 피해를 무효화합니다."
+  },
+  "Phòng boss": {
+    "en": "Boss Room",
+    "ko": "보스 룸"
+  },
+  "LIVEEVENT UNPACKED": {
+    "en": "LIVEEVENT UNPACKED",
+    "ko": "LIVEEVENT UNPACKED"
+  },
+  "LIVEEVENT UNPACKED — Mở khóa kỷ nguyên": {
+    "en": "LIVEEVENT UNPACKED — Unlock New Era",
+    "ko": "LIVEEVENT UNPACKED — 새 시대 해금"
+  },
+  "Mở khóa Kỷ Nguyên Galaxy Mới: tăng +20% sát thương toàn diện và +50 HP tối đa vĩnh viễn.": {
+    "en": "Unlocks the New Galaxy Era: permanently grants +20% total damage and +50 Max HP.",
+    "ko": "새로운 Galaxy 시대를 해금하여 모든 피해 +20% 및 최대 HP +50을 영구 획득합니다."
+  },
+  "Kỷ Nguyên Galaxy Mới": {
+    "en": "New Galaxy Era",
+    "ko": "새로운 Galaxy 시대"
+  },
+  "Mở rộng góc quét cận chiến lên 360°, tăng +2 giáp, +25 HP tối đa và +12% tầm đánh.": {
+    "en": "Expands melee sweep arc to 360°, grants +2 Armor, +25 Max HP, and +12% attack range.",
+    "ko": "근접 공격 각도를 360°로 확장하고 방어력 +2, 최대 HP +25 및 공격 범위 +12%를 부여합니다."
+  },
+  "Mở rộng góc nhìn camera chiến trường (+0.14 zoom out) để quan sát phục kích.": {
+    "en": "Expands battlefield camera view (+0.14 zoom out) to watch for ambushes.",
+    "ko": "전장 카메라 시야를 확장(+0.14 줌아웃)하여 매복을 사전에 파악합니다."
+  },
+  "Tăng +12% tốc độ tấn công và cộng +1.5 giáp từ giáp hông Eo 2 / 2 kiếm.": {
+    "en": "Grants +12% attack speed and +1.5 Armor from Twin-Blade Waist Plates.",
+    "ko": "공격 속도 +12% 증가 및 허리 2도류 장갑으로부터 방어력 +1.5를 획득합니다."
+  },
+  "Tăng hồi máu tự động mặc định (+1.2 HP/giây) và +1.5 giáp tay hoàn thiện LV2.": {
+    "en": "Boosts default auto HP regen (+1.2 HP/sec) and +1.5 arm armor, completing LV2.",
+    "ko": "기본 자동 HP 재생(+1.2 HP/초)과 팔 방어력 +1.5가 증가하여 LV2가 완성됩니다."
+  },
+  "Đồng bộ tần số 120Hz giúp tăng +15% tốc độ tấn công vĩnh viễn.": {
+    "en": "120Hz refresh sync permanently increases attack speed by +15%.",
+    "ko": "120Hz 주사율 동기화로 공격 속도가 영구적으로 +15% 증가합니다."
+  },
+  "Súng Spen": {
+    "en": "S-Pen Gun",
+    "ko": "S-Pen 건"
+  },
+  "Mở khóa vũ khí Súng S-Pen của Neo và cộng thêm +1.5 giáp bảo vệ.": {
+    "en": "Unlocks Neo's S-Pen Gun weapon and grants +1.5 protective Armor.",
+    "ko": "네오의 S-Pen 건 무기를 해금하고 보호 방어력 +1.5를 추가합니다."
+  },
+  "Đổi thiết kế": {
+    "en": "Design Overhaul",
+    "ko": "디자인 변경"
+  },
+  "Chuyển sang Giáp LV3 hoàn chỉnh (+3.0 giáp, +12% sát thương) và kích hoạt chuỗi Combo bắn S-Pen.": {
+    "en": "Switches to full LV3 Armor (+3.0 Armor, +12% Damage) and enables S-Pen Combo Shot.",
+    "ko": "완전한 LV3 아머(방어력 +3.0, 피해 +12%)로 교체하고 S-Pen 연사 콤보를 활성화합니다."
+  },
+  "Phát sáng": {
+    "en": "Illuminate",
+    "ko": "발광"
+  },
+  "Kích hoạt quầng sáng Chiến thần bóng đêm 200MP xua tan bóng tối và tăng +5% tỉ lệ chí mạng.": {
+    "en": "Activates the Nightography 200MP glow to dispel darkness and grants +5% Crit Chance.",
+    "ko": "나이트 마스터 200MP 빛 오라로 어둠을 밝히고 치명타 확률 +5%를 얻습니다."
+  },
+  "Drone Hỗ trợ": {
+    "en": "Support Drone",
+    "ko": "지원 드론"
+  },
+  "Mở khóa Drone Galaxy AI bay quanh Sam bắn plasma hỗ trợ và đánh dấu mục tiêu.": {
+    "en": "Unlocks the Galaxy AI Drone orbiting Sam to fire support plasma and mark targets.",
+    "ko": "샘 주위를 선회하며 플라즈마 지원 사격을 가하고 적을 표식하는 Galaxy AI 드론을 해금합니다."
+  },
+  "Khiên nâng cấp": {
+    "en": "Upgraded Shield",
+    "ko": "강화 실드"
+  },
+  "Vô hiệu dame": {
+    "en": "Damage Nullify",
+    "ko": "피해 무효"
+  },
+  "Kích hoạt lớp phủ tàng hình 3.5 giây (hồi chiêu 14 giây) khi trúng đòn Boss, vô hiệu hóa sát thương Boss.": {
+    "en": "Activates a 3.5s privacy cloak (14s CD) on Boss hit, nullifying Boss damage.",
+    "ko": "보스 공격 피격 시 3.5초간 은신 코팅(재사용 대기 14초)을 발동하여 보스 피해를 무효화합니다."
+  },
+  "mở khóa kỷ nguyên": {
+    "en": "Unlock New Era",
+    "ko": "새 시대 해금"
+  },
+  "Màn 06 — S6: Chợ Nổi Miền Tây": {
+    "en": "Stage 06 — S6: Mekong Floating Market",
+    "ko": "스테이지 06 — S6: 메콩 수상 시장"
+  },
+  "Hộ tống thuyền trái cây qua sông và thu hồi Galaxy S6": {
+    "en": "Escort the fruit boat across the river and recover Galaxy S6",
+    "ko": "강을 건너는 과일 배를 호위하고 Galaxy S6를 회수하세요"
+  },
+  "Màn 07 — S7: Rừng Tràm Trà Sư An Giang": {
+    "en": "Stage 07 — S7: Tra Su Melaleuca Forest",
+    "ko": "스테이지 07 — S7: 안장 짜수 멜라루카 숲"
+  },
+  "Phá vây dưới tán cây cổ thụ và thu hồi Galaxy S7": {
+    "en": "Break the siege beneath the ancient tree and recover Galaxy S7",
+    "ko": "고목 아래 포위를 돌파하고 Galaxy S7을 회수하세요"
+  },
+  "Màn 08 — S8: Thạch Động Hà Tiên": {
+    "en": "Stage 08 — S8: Thach Dong Cave (Ha Tien)",
+    "ko": "스테이지 08 — S8: 하띠엔 탁동 동굴"
+  },
+  "Cùng Neo vượt bầy dơi hang đá cổ và đối đầu Boss iPhone 8": {
+    "en": "Fight beside Neo through ancient cave bats and face Boss iPhone 8",
+    "ko": "네오와 함께 고대 동굴 박쥐 떼를 뚫고 보스 iPhone 8에 맞서세요"
+  },
+  "Màn 09 — S9: Bãi Phế Liệu Điện Tử": {
+    "en": "Stage 09 — S9: Electronics Scrapyard",
+    "ko": "스테이지 09 — S9: 전자 폐기물 야적장"
+  },
+  "Dọn sạch quái không đầu và thu hồi giáp Eo 2 / 2 kiếm S9": {
+    "en": "Clear out headless bots and recover the S9 Twin-Blade Waist Armor",
+    "ko": "머리 없는 로봇들을 소탕하고 S9 허리 2도류 장갑을 회수하세요"
+  },
+  "Màn 10 — S10: Chợ Linh Kiện": {
+    "en": "Stage 10 — S10: Component Market",
+    "ko": "스테이지 10 — S10: 부품 시장"
+  },
+  "Giải cứu F khỏi thương nhân hung hãn và hoàn thiện giáp LV2": {
+    "en": "Rescue F from rogue merchants and complete LV2 Armor",
+    "ko": "난폭한 상인들로부터 F를 구출하고 LV2 아머를 완성하세요"
+  },
+  "Màn 11 — S20: Phòng Nghiên Cứu Bỏ Hoang": {
+    "en": "Stage 11 — S20: Abandoned Research Lab",
+    "ko": "스테이지 11 — S20: 버려진 연구소"
+  },
+  "Khôi phục ký ức cùng Neo & F và đánh bại iPhone SE 2020": {
+    "en": "Recover memories with Neo & F and defeat iPhone SE 2020",
+    "ko": "네오 & F와 함께 기억을 되찾고 iPhone SE 2020을 쓰러뜨리세요"
+  },
+  "Màn 12 — S21: Đường Hầm Tối Bitexco": {
+    "en": "Stage 12 — S21: Dark Bitexco Tunnel",
+    "ko": "스테이지 12 — S21: 어두운 비텍스코 터널"
+  },
+  "Sống sót qua trận phục kích, tiếp nhận S-Pen và chip ký ức Neo": {
+    "en": "Survive the ambush and receive the S-Pen and Neo's memory chip",
+    "ko": "기습에서 살아남아 S-Pen과 네오의 기억 칩을 이어받으세요"
+  },
+  "Màn 13 — S22: Nóc Tòa Nhà Bitexco, Marina, Landmark": {
+    "en": "Stage 13 — S22: Bitexco, Marina & Landmark Rooftops",
+    "ko": "스테이지 13 — S22: 비텍스코, 마리나, 랜드마크 옥상"
+  },
+  "Truy tìm KCC qua 3 nóc tòa nhà, hạ Xiaomi 13 Ultra và quay về S1": {
+    "en": "Search 3 rooftops for KCC, defeat Xiaomi 13 Ultra, and return to S1",
+    "ko": "세 빌딩 옥상에서 KCC를 수색하고 Xiaomi 13 Ultra를 처치해 S1으로 귀환하세요"
+  },
+  "Màn 14 — S23: Chợ Bến Thành Về Đêm": {
+    "en": "Stage 14 — S23: Ben Thanh Night Market",
+    "ko": "스테이지 14 — S23: 밤의 벤탄 시장"
+  },
+  "Kích hoạt Chiến thần bóng đêm, hợp lực F nâng cấp hạ iPhone 15": {
+    "en": "Activate Nightography and team with Upgraded F to defeat iPhone 15",
+    "ko": "나이트 마스터를 발동하고 강화된 F와 협력해 iPhone 15를 물리치세요"
+  },
+  "Màn 15 — S24: Thành Phố Dẫn Vào Hang Ổ": {
+    "en": "Stage 15 — S24: City Approach to the Lair",
+    "ko": "스테이지 15 — S24: 소굴로 향하는 도시"
+  },
+  "Hạ 2 Hộ Vệ Thành Phố và thức tỉnh Kỷ Nguyên Galaxy AI": {
+    "en": "Defeat 2 City Wardens and awaken the Galaxy AI Era",
+    "ko": "도시 수호자 2기를 격파하고 Galaxy AI 시대를 각성시키세요"
+  },
+  "Màn 16 — S25: Phòng Nghiên Cứu Cũ": {
+    "en": "Stage 16 — S25: Old Research Lab",
+    "ko": "스테이지 16 — S25: 옛 연구실"
+  },
+  "Rèn Khiên Titanium, thức tỉnh Neo & KCD và hội ngộ cả đội": {
+    "en": "Forge Titanium Shield, awaken Neo & KCD, and reunite the squad",
+    "ko": "티타늄 실드를 제련하고 네오와 KCD를 깨워 팀과 재회하세요"
+  },
+  "Màn 17 — S26: Hang Ổ IP": {
+    "en": "Stage 17 — S26: IP Lair",
+    "ko": "스테이지 17 — S26: IP의 소굴"
+  },
+  "Mở khóa Privacy Display, cùng F & Neo phá cổng chòm sao Orion": {
+    "en": "Unlock Privacy Display and breach the Orion Constellation Gate with F & Neo",
+    "ko": "Privacy Display를 해금하고 F, 네오와 함께 오리온 별자리 게이트를 돌파하세요"
+  },
+  "Màn 18 — S27: LIVEEVENT UNPACKED": {
+    "en": "Stage 18 — S27: LIVEEVENT UNPACKED",
+    "ko": "스테이지 18 — S27: LIVEEVENT UNPACKED"
+  },
+  "Đánh bại iPhone Duo / iPhone 18 Pro Max và mở khóa Kỷ Nguyên Galaxy Mới": {
+    "en": "Defeat iPhone Duo / iPhone 18 Pro Max and unlock the New Galaxy Era",
+    "ko": "iPhone Duo / iPhone 18 Pro Max를 물리치고 새로운 Galaxy 시대를 여세요"
+  },
+  "Cỗ Máy Hàn Hồ Quang": {
+    "en": "Arc Welder Mech",
+    "ko": "아크 용접 메카"
+  },
+  "Dơi Hang Đá Thạch Động": {
+    "en": "Thach Dong Cave Bat",
+    "ko": "탁동 동굴 박쥐"
+  },
+  "Thợ Săn Bóng Tối Hang Đá": {
+    "en": "Cavern Shadow Stalker",
+    "ko": "동굴 그림자 추적자"
+  },
+  "Tháp Cuộn Cảm Phóng Tia": {
+    "en": "Beam Coil Turret",
+    "ko": "빔 코일 포탑"
+  },
+  "Lính Gác Tha Hóa": {
+    "en": "Corrupted Guard",
+    "ko": "타락한 경비병"
+  },
+  "Xác Đông Lạnh Cryo": {
+    "en": "Cryo Husk",
+    "ko": "크라이오 껍질체"
+  },
+  "Ninja Mạng Đêm": {
+    "en": "Night Cyber Ninja",
+    "ko": "나이트 사이버 닌자"
+  },
+  "Chó Săn Tường Lửa": {
+    "en": "Firewall Hound",
+    "ko": "방화벽 사냥개"
+  },
+  "Người Máy Không Đầu Phế Liệu": {
+    "en": "Headless Scrapper Bot",
+    "ko": "머리 없는 고철 로봇"
+  },
+  "Vệ Binh Táo IP": {
+    "en": "IP Apple Sentinel",
+    "ko": "IP 애플 파수꾼"
+  },
+  "Bóng Ma Phòng Thí Nghiệm": {
+    "en": "Lab Phantom",
+    "ko": "실험실 유령"
+  },
+  "Drone Chợ Nổi Bắn Tia": {
+    "en": "Floating Market Beam Drone",
+    "ko": "수상 시장 빔 드론"
+  },
+  "Vệ Sĩ Chợ Linh Kiện": {
+    "en": "Component Market Enforcer",
+    "ko": "부품 시장 집행자"
+  },
+  "Thuyền Lướt Nhiễu Chợ Nổi": {
+    "en": "Floating Market Jammer Skimmer",
+    "ko": "수상 시장 교란 스키머"
+  },
+  "Bóng Đêm Neon": {
+    "en": "Neon Phantom",
+    "ko": "네온 팬텀"
+  },
+  "Kẻ Săn Đêm Chợ Bến Thành": {
+    "en": "Ben Thanh Night Stalker",
+    "ko": "벤탄 야시장 추적자"
+  },
+  "Pháo Đài Quỹ Đạo IP": {
+    "en": "IP Orbital Turret",
+    "ko": "IP 궤도 포탑"
+  },
+  "Tháp Lăng Kính Táo": {
+    "en": "Apple Prism Turret",
+    "ko": "애플 프리즘 포탑"
+  },
+  "Tháp Xung Từ Phòng Cũ": {
+    "en": "Old Lab Pulse Turret",
+    "ko": "구 연구실 펄스 포탑"
+  },
+  "Robot Chống Bạo Động": {
+    "en": "Riot Mech",
+    "ko": "진압 메카"
+  },
+  "Cá Sấu Cơ Khí Sông Tiền": {
+    "en": "Mekong Mecha-Croc",
+    "ko": "메콩 기계 악어"
+  },
+  "Thương Nhân Chợ Đen Hung Hãn": {
+    "en": "Rogue Black-Market Merchant",
+    "ko": "난폭한 암시장 상인"
+  },
+  "Lính Lượn Nóc Tòa Nhà": {
+    "en": "Rooftop Glider Trooper",
+    "ko": "옥상 글라이더 병사"
+  },
+  "Chó Sắt Bãi Phế Liệu": {
+    "en": "Scrapyard Iron Hound",
+    "ko": "폐기장 강철 사냥개"
+  },
+  "Drone Bóng Tối Đường Hầm": {
+    "en": "Tunnel Shadow Drone",
+    "ko": "터널 그림자 드론"
+  },
+  "Tháp Tín Hiệu Đêm": {
+    "en": "Night Signal Turret",
+    "ko": "야간 신호 포탑"
+  },
+  "Drone Bắn Tỉa Tầng Cao": {
+    "en": "High-Altitude Sniper Drone",
+    "ko": "고고도 저격 드론"
+  },
+  "Tháp Nhũ Đá Bắn Tia": {
+    "en": "Stalagmite Beam Turret",
+    "ko": "석순 빔 포탑"
+  },
+  "Lính Gác Tesla Bỏ Hoang": {
+    "en": "Abandoned Tesla Sentry",
+    "ko": "버려진 테슬라 보초"
+  },
+  "Drone Titan Áp Chế": {
+    "en": "Titan Suppression Drone",
+    "ko": "타이탄 진압 드론"
+  },
+  "Golem Titanium Hang Ổ": {
+    "en": "Lair Titanium Golem",
+    "ko": "소굴 티타늄 골렘"
+  },
+  "Ong Bắn Kim Độc": {
+    "en": "Venom-Needle Bee",
+    "ko": "독침 벌"
+  },
+  "Muỗi Xung Kích Rừng Tràm": {
+    "en": "Melaleuca Assault Mosquito",
+    "ko": "멜라루카 돌격 모기"
+  },
+  "Rắn Lục Cơ Giới Trà Sư": {
+    "en": "Tra Su Mecha-Viper",
+    "ko": "짜수 기계 독사"
+  },
+  "Kẻ Phục Kích Đường Hầm": {
+    "en": "Tunnel Ambusher",
+    "ko": "터널 매복자"
+  },
+  "Drone Galaxy AI": {
+    "en": "Galaxy AI Drone",
+    "ko": "Galaxy AI 드론"
+  },
+  "Cậu trai trẻ ơi, lũ quái máy dưới sông đang lao tới bủa vây ghe trái cây của tôi! Xin cậu hãy giữ vững boong thuyền để kịp qua bến chợ nổi!": {
+    "en": "Young traveler, river mecha-beasts are swarming my fruit boat! Please hold the deck so we can make it to the floating market pier!",
+    "ko": "젊은이, 강 속 기계 괴물들이 내 과일 배를 에워싸고 있네! 수상 시장 선착장까지 무사히 건널 수 있게 갑판을 지켜주게!"
+  },
+  "Sam! Tín hiệu Galaxy S6 nằm ngay phía bờ bên kia. Hãy bảo vệ con thuyền của ông lão, đừng để ghe bị đánh chìm!": {
+    "en": "Sam! The Galaxy S6 signal is right across on the far bank. Protect the old man's boat—don't let it sink!",
+    "ko": "샘! Galaxy S6 신호가 건너편 강둑에 있어. 할아버지의 배가 가라앉지 않도록 끝까지 지켜내!"
+  },
+  "Rõ rồi. Tôi sẽ đứng vững trên boong thuyền và quét sạch lũ quái sông nước.": {
+    "en": "Got it. I'll hold the boat deck and sweep away every river monster.",
+    "ko": "알겠어. 갑판 위를 지키며 강물 속 괴물들을 모조리 쓸어버리겠다."
+  },
+  "Đa tạ cậu nhiều lắm! Trên bờ bến có chiếc Kính VR cùng mảnh Galaxy S6 này, tôi xin tặng lại cho người anh hùng đã cứu ghe hàng.": {
+    "en": "Thank you kindly! Here at the pier are these VR Glasses and this Galaxy S6 piece—my gift to the hero who saved my boat.",
+    "ko": "정말 고맙네! 선착장에 있던 이 VR 글래스와 Galaxy S6 조각을 배를 구해준 영웅에게 드리겠네."
+  },
+  "Tuyệt vời! Màn Hình Cong của S6 đã mở khóa Quét Rộng 360°, +2 giáp, +25 HP tối đa và +12% tầm đánh cho cậu — giáp vai LV2 cũng đã bắt đầu lắp đặt!": {
+    "en": "Awesome! S6's Curved Display unlocked 360° Wide Sweep, +2 Armor, +25 Max HP, and +12% range for you—LV2 shoulder armor is installing now too!",
+    "ko": "멋져! S6의 커브드 디스플레이로 360° 광역 휩쓸기, 방어력 +2, 최대 HP +25 및 공격 범위 +12%가 해금됐어—LV2 어깨 장갑 장착도 시작됐어!"
+  },
+  "Góc quét rộng 360° phản hồi rất mượt. Hướng tiếp theo là rừng tràm Trà Sư An Giang.": {
+    "en": "The 360° wide sweep feels super responsive. Next stop: Tra Su Melaleuca Forest in An Giang.",
+    "ko": "360° 광역 휩쓸기 반응이 아주 매끄럽군. 다음 목적지는 안장 짜수 멜라루카 숲이다."
+  },
+  "Chúng ta đã vào sâu trong rừng tràm Trà Sư An Giang. Cảm biến ghi nhận bầy rắn cơ giới và côn trùng bay quanh gốc cây cổ thụ khổng lồ phía trước!": {
+    "en": "We're deep inside Tra Su Forest. Sensors detect swarms of mecha-vipers and bugs circling that giant ancient tree ahead!",
+    "ko": "짜수 멜라루카 숲 깊숙이 들어왔어. 센서에 전방 거대한 고목 주변을 맴도는 기계 독사와 벌레 떼가 포착됐어!"
+  },
+  "Dưới tán cây lớn đó có luồng năng lượng rất mạnh. Tôi sẽ dọn sạch đám hộ vệ quanh cây cổ thụ để mở rương.": {
+    "en": "There's a strong energy surge beneath that huge canopy. I'll clear the guardians around the ancient tree and open the chest.",
+    "ko": "저 큰 나무 그늘 아래에서 강력한 에너지가 느껴져. 고목 주변의 수호자들을 정리하고 상자를 열겠다."
+  },
+  "Rương dưới gốc cây đã mở! Mảnh ký ức Galaxy S7, giáp chân mới cùng bộ AI Input Giúp đã đồng bộ xong — phản xạ, tốc độ và chí mạng đều tăng vọt!": {
+    "en": "The tree chest is open! Galaxy S7's memory piece, new greaves, and AI Input Assist synced—my reflexes, speed, and crit rate surged!",
+    "ko": "나무 아래 상자를 열었어! Galaxy S7 기억 조각과 새 각반, AI 입력 도우미가 동기화됐어—반사 신경과 속도, 치명타율이 크게 올랐어!"
+  },
+  "Khoan đã Sam... Ta vừa bắt được sóng nhiễu cực lớn từ phía hang đá Thạch Động Hà Tiên. Có thứ gì đó đang rình rập phía trước — tuyệt đối đừng mất cảnh giác!": {
+    "en": "Hold on, Sam... I just picked up massive interference from Thach Dong Cave in Ha Tien. Something is stalking ahead—stay sharp!",
+    "ko": "잠깐, 샘... 하띠엔 탁동 동굴 쪽에서 거대한 전파 교란이 감지됐어. 앞쪽에 무언가 도사리고 있으니 절대 방심하지 마!"
+  },
+  "Tôi ghi nhớ cảnh báo đó. Tiến về Thạch Động Hà Tiên ngay.": {
+    "en": "Warning noted. Moving toward Thach Dong Cave right now.",
+    "ko": "경고 명심하겠다. 지금 즉시 탁동 동굴로 이동한다."
+  },
+  "Sam... tôi đi cùng cậu đoạn hang đá này. Lời tiên tri của HTC về cột mốc S21 cứ làm tôi thấy bất an mãi...": {
+    "en": "Sam... I'll walk this cave stretch with you. HTC's prophecy about milestone S21 keeps weighing on me...",
+    "ko": "샘... 이번 동굴 구간은 내가 함께 갈게. HTC가 남긴 S21 마일스톤 예언이 자꾸 마음에 걸려서..."
+  },
+  "Bình tĩnh đi Neo. Dù chuyện gì xảy ra ở S21, chúng ta vẫn sẽ đối mặt cùng nhau. Trước mắt hãy vượt qua Thạch Động Hà Tiên đã.": {
+    "en": "Stay calm, Neo. Whatever happens at S21, we'll face it together. First, let's clear Thach Dong Cave.",
+    "ko": "진정해, 네오. S21에서 무슨 일이 일어나든 우리가 함께 맞서면 돼. 우선 탁동 동굴부터 돌파하자."
+  },
+  "Cẩn thận góc khuất hang đá! Kẻ địch đang ẩn nấp trong bóng tối phục kích — để ta kích hoạt Màn Hình Vô Cực mở rộng góc nhìn cho cậu, Sam!": {
+    "en": "Watch the cave blind spots! Enemies are lurking in the dark—let me activate Infinity Display to widen your FOV, Sam!",
+    "ko": "동굴 사각지대를 조심해! 적들이 어둠 속에 숨어 매복 중이야—인피니티 디스플레이를 가동해 시야각을 넓혀줄게, 샘!"
+  },
+  "Tầm nhìn đã mở rộng rõ rệt! Không còn góc chết nào cho lũ quái hang đá nữa.": {
+    "en": "Vision expanded clearly! No more blind spots for those cave monsters.",
+    "ko": "시야가 확연히 넓어졌어! 이제 동굴 괴물들이 숨을 사각지대는 없다."
+  },
+  "Kẻ xâm nhập Project S... Mạng lưới hang cổ này thuộc quyền kiểm soát của gia tộc Táo. Dừng bước tại đây!": {
+    "en": "Project S intruder... This ancient cavern network belongs to the Apple Clan. Halt right here!",
+    "ko": "Project S 침입자... 이 고대 동굴망은 애플 가문의 통제 구역이다. 여기서 멈춰라!"
+  },
+  "Khoan đã... bóng dáng và luồng sóng của tên này... sao ta cảm giác mình từng đối đầu với hắn từ rất lâu rồi?": {
+    "en": "Wait... that silhouette and signal... why do I feel like I fought him long ago?",
+    "ko": "잠깐... 저 모습과 파동... 왜 오래전에 그와 싸웠던 것 같은 기분이 들지?"
+  },
+  "Đừng do dự Sam! Tôi sẽ yểm trợ bên cạnh cậu — cùng hạ gục iPhone 8 nào!": {
+    "en": "Don't hesitate, Sam! I've got your back—let's take down iPhone 8 together!",
+    "ko": "망설이지 마, 샘! 내가 옆에서 엄호할게—함께 iPhone 8을 쓰러뜨리자!"
+  },
+  "Làm tốt lắm Sam! Mảnh Galaxy S8 đã về tay và tầm nhìn Màn Hình Vô Cực đã cố định vĩnh viễn.": {
+    "en": "Great job, Sam! The Galaxy S8 piece is ours and Infinity Display's expanded view is locked in permanently.",
+    "ko": "잘했어, 샘! Galaxy S8 조각을 손에 넣었고 인피니티 디스플레이 시야 확장도 영구 고정됐어."
+  },
+  "Ký ức vẫn còn mơ hồ, nhưng tôi chắc chắn câu trả lời nằm tại Chợ Điện Tử phía trước.": {
+    "en": "My memories are still hazy, but I'm certain the answers lie ahead in the Electronics Market.",
+    "ko": "기억은 아직 흐릿하지만, 해답은 앞쪽 전자 상가에 있을 거라 확신해."
+  },
+  "Chào mừng tới Bãi Phế Liệu của Chợ Điện Tử! Đống linh kiện phế thải ở đây đã tự lắp ráp thành lũ người máy không đầu cực kỳ hung hãn!": {
+    "en": "Welcome to the Electronics Market Scrapyard! Discarded parts here have self-assembled into vicious headless bots!",
+    "ko": "전자 상가 폐기물 야적장에 온 걸 환영해! 버려진 부품들이 스스로 조립되어 흉포한 머리 없는 로봇이 되었어!"
+  },
+  "Không có đầu nhưng chúng vẫn lao thẳng theo tín hiệu nhiệt. Tôi sẽ càn quét bãi phế liệu và tìm mảnh Galaxy S9.": {
+    "en": "Headless, yet they still lock straight onto heat signatures. I'll sweep the scrapyard and find the Galaxy S9 piece.",
+    "ko": "머리는 없지만 열 신호를 쫓아 돌진하는군. 야적장을 소탕하고 Galaxy S9 조각을 찾아내겠다."
+  },
+  "Cỗ máy Hàn Hồ Quang đã bị phá hủy! Giáp hông Eo 2 / 2 kiếm cùng tính năng Khẩu Độ Kép của S9 đã tăng tốc độ tấn công lên rõ rệt!": {
+    "en": "The Arc Welder Mech is destroyed! Twin-Blade Waist Armor and S9's Dual Aperture noticeably boosted your attack speed!",
+    "ko": "아크 용접 메카를 파괴했어! 허리 2도류 장갑과 S9의 듀얼 조리개 덕분에 공격 속도가 눈에 띄게 빨라졌어!"
+  },
+  "Tốc độ ra đòn đã nhanh hơn hẳn. Tiến vào khu Chợ Linh Kiện ngay thôi.": {
+    "en": "My strike speed is way faster now. Let's push into the Component Market right away.",
+    "ko": "공격 속도가 확실히 빨라졌어. 지금 바로 부품 시장 구역으로 진격하자."
+  },
+  "Chợ Linh Kiện đang hỗn loạn! Lũ thương nhân chợ đen hung hãn đang bao vây một chiến binh cánh bướm công nghệ ở cuối dãy sạp!": {
+    "en": "The Component Market is in chaos! Rogue black-market merchants have cornered a cyber butterfly-wing warrior at the end of the stalls!",
+    "ko": "부품 시장이 아수라장이야! 난폭한 암시장 상인들이 노점 끝에서 사이버 나비 날개를 단 전사를 포위하고 있어!"
+  },
+  "Đừng lo, tôi sẽ mở đường vào giải cứu cô ấy ngay lập tức.": {
+    "en": "Don't worry—I'll carve a path through and rescue her right now.",
+    "ko": "걱정 마, 내가 길을 열어 즉시 그녀를 구출하겠다."
+  },
+  "May quá! Cảm ơn cậu rất nhiều, mình là F! Đám thương nhân đó định cướp lõi linh kiện trên cánh bay của mình.": {
+    "en": "Thank goodness! Thanks so much—I'm F! Those merchants tried to steal the component core from my flight wings.",
+    "ko": "다행이다! 정말 고마워, 난 F야! 저 상인들이 내 비행 날개에 달린 부품 코어를 빼앗으려 했어."
+  },
+  "Tôi là Sam. Ở đây rất nguy hiểm — hãy đi cùng tôi, đôi cánh hỏa lực của cô sẽ giúp ích rất lớn.": {
+    "en": "I'm Sam. It's dangerous here—come with me, your wing firepower will be a huge help.",
+    "ko": "난 샘이야. 여긴 매우 위험하니 나와 함께 가자—네 날개 화력이 큰 도움이 될 거야."
+  },
+  "Nhất trí! Đã đến lúc cho lũ vệ sĩ chợ đen biết tay!": {
+    "en": "Deal! Time to teach those black-market enforcers a lesson!",
+    "ko": "좋아! 암시장 경호원들에게 본때를 보여줄 시간이야!"
+  },
+  "Chiếc rương linh kiện trong tiệm đã mở rồi kìa Sam! Trong đó có bộ giáp tay hoàn chỉnh và mảnh Galaxy S10!": {
+    "en": "The shop's component chest is open, Sam! Inside are the finished arm gauntlets and the Galaxy S10 piece!",
+    "ko": "가게 안 부품 상자가 열렸어, 샘! 안에 완성된 팔 장갑과 Galaxy S10 조각이 들어 있어!"
+  },
+  "Chúc mừng Sam! Wireless Power Share đã kích hoạt hồi máu tự động mặc định và bộ giáp LV2 của cậu đã hoàn thiện toàn bộ!": {
+    "en": "Congrats, Sam! Wireless PowerShare activated passive HP regen, and your LV2 Armor is now 100% complete!",
+    "ko": "축하해, 샘! Wireless PowerShare로 기본 자동 HP 회복이 활성화됐고 LV2 아머도 완전히 완성됐어!"
+  },
+  "Phòng nghiên cứu bỏ hoang này... những buồng kính vỡ và bảng mạch cũ... ký ức của tôi đang bắt đầu ùa về từng mảnh!": {
+    "en": "This abandoned lab... shattered glass pods and old circuit boards... my memories are flooding back piece by piece!",
+    "ko": "이 버려진 연구실... 깨진 유리 캡슐과 낡은 회로 기판들... 내 기억이 조각조각 되살아나고 있어!"
+  },
+  "Sam, tôi và F đã nâng cấp trang bị sẵn sàng rồi. Nhưng hãy cẩn thận, cảm biến báo có tín hiệu Boss mạnh hơn trước rất nhiều!": {
+    "en": "Sam, F and I have upgraded our gear and we're ready. Watch out though—sensors detect a Boss signal way stronger than before!",
+    "ko": "샘, 나와 F도 장비를 업그레이드해 준비를 마쳤어. 하지만 조심해—센서에 이전보다 훨씬 강력한 보스 신호가 잡히고 있어!"
+  },
+  "Mình sẽ khóa chặt vòng ngoài cùng Neo! Hãy giữ vững đội hình!": {
+    "en": "I'll lock down the outer perimeter with Neo! Hold formation!",
+    "ko": "내가 네오와 함께 외곽을 단단히 막을게! 대열을 유지하자!"
+  },
+  "Phiên bản nâng cấp đã hoàn tất! Lũ tàn dư Galaxy các ngươi sẽ bị chôn vùi trong phòng thí nghiệm bỏ hoang này!": {
+    "en": "Upgrade protocol complete! You Galaxy remnants will be buried in this abandoned lab!",
+    "ko": "업그레이드 완료! 너희 Galaxy 잔당들은 이 버려진 실험실에 묻히게 될 것이다!"
+  },
+  "Hắn đã cường hóa tốc độ xử lý! Sam, F — hợp lực dứt điểm iPhone SE 2020!": {
+    "en": "He overclocked his processing speed! Sam, F—let's combine forces and finish iPhone SE 2020!",
+    "ko": "녀석이 처리 속도를 강화했어! 샘, F—힘을 합쳐 iPhone SE 2020을 끝장내자!"
+  },
+  "Một chiếc rương ẩn được niêm phong bằng khóa bảo mật cấp cao... Cần sức mạnh của Giáp 3 từ cột mốc S22 mới mở được.": {
+    "en": "A hidden chest sealed with a high-security lock... Only Armor LV3 from milestone S22 has the power to open it.",
+    "ko": "고보안 자물쇠로 봉인된 숨겨진 상자... S22 마일스톤의 아머 LV3 힘이 있어야 열 수 있을 것 같다."
+  },
+  "Tuyệt lắm! Mảnh ký ức Galaxy S20 cùng chip lập trình 120Hz đã giúp tốc độ tấn công của Sam tăng vọt!": {
+    "en": "Brilliant! The Galaxy S20 memory piece and 120Hz firmware chip made Sam's attack speed skyrocket!",
+    "ko": "훌륭해! Galaxy S20 기억 조각과 120Hz 칩 덕분에 샘의 공격 속도가 폭발적으로 올랐어!"
+  },
+  "Tôi nhớ ra rồi... con đường phía trước dẫn thẳng tới đường hầm về phía tòa tháp Bitexco. Chuẩn bị tiến vào S21.": {
+    "en": "I remember now... the road ahead leads straight into the tunnel toward Bitexco Tower. Ready to enter S21.",
+    "ko": "기억났어... 앞길은 비텍스코 타워로 향하는 터널로 이어져 있어. S21로 진입할 준비를 하자."
+  },
+  "Đường hầm này tối mịt... nhưng ở cuối đường hầm đã thấy ánh đèn của tòa tháp Bitexco rồi.": {
+    "en": "This tunnel is pitch dark... but at the far end I can already see the lights of Bitexco Tower.",
+    "ko": "이 터널은 칠흑같이 어둡지만... 터널 끝에서 비텍스코 타워의 불빛이 보이기 시작했어."
+  },
+  "Cẩn thận nhé Sam... Đây chính là cột mốc S21 trong lời tiên tri của HTC. Cảm giác có trận phục kích lớn ngay ngoài cửa hầm!": {
+    "en": "Be careful, Sam... This is the S21 milestone from HTC's prophecy. I sense a huge ambush right outside the tunnel mouth!",
+    "ko": "조심해, 샘... 여기가 바로 HTC 예언 속 S21 마일스톤이야. 터널 출구 바로 밖에 거대한 매복이 도사리고 있는 기분이 들어!"
+  },
+  "Dù có gì ngoài kia, tụi mình sẽ cùng nhau xông qua!": {
+    "en": "Whatever is out there, we'll blast through it together!",
+    "ko": "밖에 무엇이 있든 우리가 함께 돌파해 내자!"
+  },
+  "KHÔNG KỊP RỒI! SAM, CẨN THẬN PHÍA SAU — TRÁNH RA!": {
+    "en": "NO TIME! SAM, WATCH BEHIND YOU — MOVE!",
+    "ko": "늦었어! 샘, 뒤를 조심해 — 피해!"
+  },
+  "NEO!! Anh bị trúng đòn chí mạng rồi! Kiên Cún Con, Kiên Côn Đồ — hai người đâu rồi?! Sao tín hiệu liên lạc biến mất hoàn toàn?!": {
+    "en": "NEO!! You took a fatal hit! Kien the Puppy, Kien the Thug—where are you?! Why did all comms go dead?!",
+    "ko": "네오!! 치명상을 입었어! 강아지 키엔, 불량배 키엔—다들 어디 있는 거야?! 왜 통신 신호가 완전히 끊긴 거지?!"
+  },
+  "Lời tiên tri của HTC... là thật... KCC và KCD đã biến mất... Hãy cầm lấy Súng S-Pen và chip ký ức của tôi... Sống tiếp và tìm sự thật nhé, Sam...": {
+    "en": "HTC's prophecy... was true... KCC and KCD vanished... Take my S-Pen Gun and memory chip... Live on and find the truth, Sam...",
+    "ko": "HTC의 예언은... 사실이었어... KCC와 KCD가 사라졌어... 내 S-Pen 건과 기억 칩을 받아... 살아서 진실을 찾아내, 샘..."
+  },
+  "Sam! Đừng gục ngã! Lũ phục kích đang tràn tới — hãy dùng Súng S-Pen của Neo quét sạch chúng!": {
+    "en": "Sam! Don't break down! The ambushers are flooding in—use Neo's S-Pen Gun and wipe them out!",
+    "ko": "샘! 무너지지 마! 매복 부대가 밀려오고 있어—네오의 S-Pen 건으로 녀석들을 쓸어버려!"
+  },
+  "Súng S-Pen của Neo... sức mạnh xuyên phá thực sự quá khủng khiếp. Tôi giữ chặt chip ký ức của anh đây rồi, Neo.": {
+    "en": "Neo's S-Pen Gun... its piercing power is unreal. I'm keeping your memory chip safe, Neo.",
+    "ko": "네오의 S-Pen 건... 관통력이 정말 어마어마하군. 네 기억 칩은 내가 꼭 지켜낼게, 네오."
+  },
+  "Chúng ta mất dấu KCC rồi... nhưng manh mối cho thấy họ có thể đang ở trên nóc các tòa nhà Bitexco, Marina hoặc Landmark. Đi tìm ngay thôi Sam!": {
+    "en": "We lost KCC's trail... but clues point to the rooftops of Bitexco, Marina, or Landmark. Let's search right now, Sam!",
+    "ko": "KCC의 흔적은 놓쳤지만... 비텍스코, 마리나, 랜드마크 옥상 쪽에 있을 거라는 단서가 잡혔어. 당장 찾으러 가자, 샘!"
+  },
+  "Từ nóc Bitexco qua Marina tới Landmark, gió đêm mạnh quá... Vẫn chưa thấy bóng dáng KCC đâu cả, Sam!": {
+    "en": "From Bitexco to Marina and Landmark, the night wind is fierce... Still no sign of KCC anywhere, Sam!",
+    "ko": "비텍스코에서 마리나, 랜드마크 옥상까지 밤바람이 거세네... 아직도 KCC의 흔적이 안 보여, 샘!"
+  },
+  "Tập trung quan sát. Phía trước trên sân thượng Marina có nguồn năng lượng lạ đang chặn đường chúng ta.": {
+    "en": "Stay focused. Ahead on the Marina rooftop, a strange energy signature is blocking our path.",
+    "ko": "집중해. 전방 마리나 옥상 위에서 기이한 에너지원이 우리 앞길을 막고 있어."
+  },
+  "Cụm ống kính tối thượng đã khóa mục tiêu! Kẻ đào tẩu Project S không được phép bước qua sân thượng Marina!": {
+    "en": "Ultimate camera array locked on! Project S fugitives are forbidden from crossing the Marina rooftop!",
+    "ko": "궁극의 카메라 렌즈 군집이 표적을 포착했다! Project S 도망자는 마리나 옥상을 지나갈 수 없다!"
+  },
+  "Lại một tay sai chặn đường nữa. F, yểm trợ tôi hạ gục Xiaomi 13 Ultra!": {
+    "en": "Another enforcer in our way. F, cover me while I bring down Xiaomi 13 Ultra!",
+    "ko": "또 길을 막는 앞잡이로군. F, 내가 Xiaomi 13 Ultra를 쓰러뜨릴 수 있게 엄호해 줘!"
+  },
+  "Chiếc rương trên nóc Marina chứa mảnh Galaxy S22 và bản thiết kế Giáp 3! Khoan đã — một cổng dịch chuyển quay về Viện Nghiên Cứu S1 vừa mở ra!": {
+    "en": "The Marina rooftop chest holds the Galaxy S22 piece and Armor LV3 blueprints! Wait—a warp portal back to S1 R&D Center just opened!",
+    "ko": "마리나 옥상 상자에 Galaxy S22 조각과 아머 LV3 설계도가 들어 있었어! 잠깐—S1 연구소로 돌아가는 차원 포탈이 열렸어!"
+  },
+  "Trở về S1 là nơi duy nhất có buồng lắp ráp để kích hoạt toàn bộ Giáp 3. Bước qua cổng thôi, F!": {
+    "en": "Returning to S1 is the only way to use the assembly bay and activate full Armor LV3. Through the portal, F!",
+    "ko": "아머 LV3를 완전 가동할 조립 챔버가 있는 곳은 S1뿐이야. 포탈을 통과하자, F!"
+  },
+  "Viện Nghiên Cứu Hà Nội đây rồi... Hệ thống phục hồi đã chữa lành toàn bộ thương tích và đồng bộ xong Giáp 3 xanh-vàng cùng chuỗi Combo Bắn!": {
+    "en": "Hanoi R&D Center... The recovery bay healed every wound and synced my royal-blue & gold Armor LV3 plus Combo Shot!",
+    "ko": "하노이 R&D 센터에 돌아왔구나... 회복 시스템이 모든 부상을 치료하고 푸른빛과 황금빛의 아머 LV3와 연사 콤보까지 동기화했어!"
+  },
+  "Bộ giáp mới tuyệt đẹp luôn Sam! Năng lượng S22 cũng mở được chiếc rương ẩn ở S20 nữa đấy — giờ thì tiến thẳng tới Chợ Bến Thành S23 thôi!": {
+    "en": "That new armor looks stunning, Sam! S22 energy can unlock the hidden S20 chest too—now let's charge straight to Ben Thanh Market S23!",
+    "ko": "새 아머 정말 멋지다, 샘! S22 에너지로 S20의 숨겨진 상자도 열 수 있을 거야—이제 S23 벤탄 시장으로 바로 돌격하자!"
+  },
+  "Chợ Bến Thành đêm nay tối đen bất thường... Nhưng đôi cánh nâng cấp của mình và Giáp 3 của cậu đã sẵn sàng rồi, Sam!": {
+    "en": "Ben Thanh Market is unnaturally pitch-dark tonight... But my upgraded wings and your Armor LV3 are ready, Sam!",
+    "ko": "오늘 밤 벤탄 시장은 유난히 칠흑같이 어둡네... 하지만 업그레이드된 내 날개와 네 아머 LV3는 준비 완료야, 샘!"
+  },
+  "Cảm nhận được lõi Galaxy S23 gần đây. Một khi kích hoạt Chiến Thần Bóng Đêm 200MP, bóng tối này sẽ tan biến.": {
+    "en": "I sense the Galaxy S23 core nearby. Once Nightography 200MP activates, this darkness will shatter.",
+    "ko": "근처에서 Galaxy S23 코어가 느껴져. 나이트 마스터 200MP가 발동하면 이 어둠도 순식간에 걷힐 거야."
+  },
+  "Chiến Thần Bóng Đêm + 200MP đã kích hoạt! Toàn bộ Chợ Bến Thành đã sáng rực và tỉ lệ chí mạng vừa tăng lên!": {
+    "en": "Nightography + 200MP activated! All of Ben Thanh Market is blazing with light and Crit Chance just increased!",
+    "ko": "나이트 마스터 + 200MP 활성화! 벤탄 시장 전체가 환하게 밝아졌고 치명타 확률도 상승했어!"
+  },
+  "Ánh sáng đó quét sạch màn đêm luôn rồi! Cẩn thận phía cổng chợ — nguồn áp lực cực mạnh đang tiến tới!": {
+    "en": "That light wiped out the night completely! Watch the market gate—an overwhelming pressure is closing in!",
+    "ko": "그 빛이 밤의 어둠을 완전히 몰아냈어! 시장 정문 쪽을 조심해—어마어마한 압박감이 다가오고 있어!"
+  },
+  "Khung Titanium và cổng mới đã sẵn sàng nghiền nát kẻ mạo danh. Đừng mơ tiến tới hang ổ của chúng ta!": {
+    "en": "Titanium frame and new port ready to crush the impostors. Don't even dream of reaching our lair!",
+    "ko": "티타늄 프레임과 새 포트가 모조품들을 부술 준비를 마쳤다. 우리 소굴에 다가올 꿈도 꾸지 마라!"
+  },
+  "Với Giáp 3 và F nâng cấp bên cạnh, chúng tôi sẽ xuyên phá ngay tại đây!": {
+    "en": "With Armor LV3 and Upgraded F beside me, we'll break right through here!",
+    "ko": "아머 LV3와 강화된 F가 함께라면 여기서 정면 돌파해 보이겠다!"
+  },
+  "iPhone 15 gục rồi! Nhìn kìa Sam — ngọn tháp tín hiệu phát sáng ở phía xa kia đang phát tọa độ dẫn thẳng vào hang ổ của iPhone!": {
+    "en": "iPhone 15 is down! Look, Sam—that glowing signal tower in the distance is broadcasting coordinates straight to the iPhone Lair!",
+    "ko": "iPhone 15가 쓰러졌어! 저기 봐, 샘—멀리 빛나는 신호탑이 iPhone의 소굴로 직통하는 좌표를 송신하고 있어!"
+  },
+  "Mảnh Galaxy S23 đã thu hồi. Hướng thẳng tới ngọn tháp tín hiệu — chuẩn bị đột nhập hang ổ của chúng.": {
+    "en": "Galaxy S23 piece recovered. Head straight for the signal tower—prepare to infiltrate their lair.",
+    "ko": "Galaxy S23 조각 회수 완료. 신호탑을 향해 곧장 전진하자—녀석들의 소굴에 침투할 준비를 해."
+  },
+  "KCC vẫn chưa có tin tức gì... Từ đây trở đi chúng ta phải tự mình dò đường xuyên qua tuyến phố dẫn vào hang ổ iPhone.": {
+    "en": "Still no word from KCC... From here on, we have to scout our own route through the streets leading to the iPhone Lair.",
+    "ko": "KCC 쪽 소식은 아직도 없어... 이제부터는 iPhone의 소굴로 이어지는 거리를 우리 스스로 개척해야 해."
+  },
+  "Phía trước có tới hai Hộ Vệ Thành Phố khổng lồ đang chặn cổng! Đánh gục cả hai để lấy mảnh Galaxy S24!": {
+    "en": "Two giant City Wardens are blocking the gate ahead! Take down both to claim the Galaxy S24 piece!",
+    "ko": "앞쪽 성문을 거대한 도시 수호자 두 기가 막고 있어! 둘 다 쓰러뜨리고 Galaxy S24 조각을 손에 넣자!"
+  },
+  "Khởi động Kỷ Nguyên Galaxy AI thành công! Từ nay tôi sẽ đồng hành cùng Drone Hỗ Trợ dẫn đường và phân tích điểm yếu kẻ địch cho cậu, Sam — không cần phụ thuộc vào liên lạc của KCC nữa.": {
+    "en": "Galaxy AI Era online! From now on I'll fly beside you with the Support Drone to guide your path and analyze enemy weak points, Sam—no need to rely on KCC's comms anymore.",
+    "ko": "Galaxy AI 시대 가동 성공! 이제부터는 지원 드론과 함께 길 안내와 적 약점 분석을 도울게, 샘—더 이상 KCC의 통신에 의존하지 않아도 돼."
+  },
+  "Tuyệt vời, Galaxy AI. Nhưng trước khi xông thẳng vào lõi hang ổ, tôi phát hiện tín hiệu bất thường từ Phòng Nghiên Cứu Cũ ở Chợ Công Nghệ... có thể liên quan đến Neo và KCD!": {
+    "en": "Awesome, Galaxy AI. Wait—before charging straight into the lair core, I detected an anomalous signal from the Old Lab in the Tech Market... it might be Neo and KCD!",
+    "ko": "훌륭해, Galaxy AI. 하지만 소굴 핵심부로 돌격하기 전에, 기술 시장의 옛 연구실에서 이상 신호가 포착됐어... 네오와 KCD와 관련이 있을지도 몰라!"
+  },
+  "Sam, vết thương từ đợt phục kích ngoài cổng vẫn chưa lành hẳn đâu! Hãy cẩn thận khi quay lại Phòng Nghiên Cứu Cũ này!": {
+    "en": "Sam, your wounds from the gate ambush still haven't healed! Be careful returning to this Old Research Lab!",
+    "ko": "샘, 성문 앞 매복 때 입은 부상이 아직 다 낫지 않았어! 이 옛 연구실에 돌아올 때는 조심해야 해!"
+  },
+  "Đã đồng bộ Khung Viền Titanium nâng cấp chiếc khiên S6 thành Khiên Kim Loại! Giờ cậu có thể giảm 50% sát thương đòn Boss.": {
+    "en": "Titanium Frame synced, upgrading your S6 shield into the Metal Shield! Now you can cut Boss attack damage by 50%.",
+    "ko": "티타늄 프레임이 동기화되어 S6 실드가 메탈 실드로 업그레이드됐어! 이제 보스 공격 피해를 50% 줄일 수 있어."
+  },
+  "Dù còn đau nhưng tôi vẫn trụ được. Có người đang đứng ở trung tâm phòng nghiên cứu...": {
+    "en": "It still hurts, but I can stand my ground. Someone is standing at the center of the lab...",
+    "ko": "아직 아프지만 버틸 수 있어. 연구실 한가운데에 누군가 서 있어..."
+  },
+  "...TIÊU DIỆT PROJECT S... KHÔNG CHO PHÉP BƯỚC QUA...": {
+    "en": "...TERMINATE PROJECT S... TRESPASSING FORBIDDEN...",
+    "ko": "...PROJECT S 말살... 통과를 불허한다..."
+  },
+  "GÀOOO! MỌI KÝ ỨC ĐÃ BỊ XÓA SẠCH — ĐỪNG HÒNG THOÁT KHỎI ĐÂY!": {
+    "en": "RAAAGH! ALL MEMORIES ERASED — NONE SHALL ESCAPE!",
+    "ko": "크아아악! 모든 기억은 소거되었다 — 여기서 빠져나갈 생각 마라!"
+  },
+  "Không thể nào... Neo đã bị tẩy não mắt đỏ và KCD cũng mất kiểm soát! Galaxy AI, F — tuyệt đối không được hạ sát họ, chỉ cần làm họ suy yếu để tôi đưa chip ký ức của Neo vào lại!": {
+    "en": "No way... Neo's been brainwashed with red eyes and KCD lost control too! Galaxy AI, F—do NOT kill them, just weaken them so I can slot Neo's memory chip back in!",
+    "ko": "말도 안 돼... 네오가 붉은 눈으로 세뇌당했고 KCD도 폭주했어! Galaxy AI, F—절대 죽이지 마, 약화시키기만 하면 내가 네오의 기억 칩을 다시 꽂아 넣을게!"
+  },
+  "Chính là lúc này — tiếp nhận chip ký ức đi, Neo!": {
+    "en": "Now's the moment—take your memory chip back, Neo!",
+    "ko": "바로 지금이야—기억 칩을 받아들여, 네오!"
+  },
+  "Ư... ánh sáng xanh... Sam? F? Tôi nhớ ra tất cả rồi! Cảm ơn cậu đã giữ lời hứa, Sam!": {
+    "en": "Ngh... that cyan light... Sam? F? I remember everything! Thank you for keeping your promise, Sam!",
+    "ko": "으... 푸른 빛... 샘? F? 모든 게 기억났어! 약속을 지켜줘서 고마워, 샘!"
+  },
+  "Hự... đầu ta nhẹ hẳn rồi! May mà có chip của Neo kích hoạt lại đồng bộ ký ức cho cả ta lẫn cậu, Sam!": {
+    "en": "Ugh... my head finally cleared! Good thing Neo's chip re-synced memories for both me and you, Sam!",
+    "ko": "으윽... 머리가 한결 가벼워졌어! 네오의 칩이 나와 너의 기억 동기화까지 되살려준 덕분이야, 샘!"
+  },
+  "Ký ức của tôi cũng đã hồi phục hoàn toàn! Cả đội chúng ta cuối cùng đã hội ngộ — mảnh Galaxy S25 đã kích hoạt, tiến thẳng vào Hang Ổ IP!": {
+    "en": "My memories are fully restored too! Our whole squad is finally reunited—Galaxy S25 is active, forward into the IP Lair!",
+    "ko": "내 기억도 완전히 돌아왔어! 우리 팀이 마침내 모두 재회했어—Galaxy S25 조각이 가동됐다, IP의 소굴로 진격하자!"
+  },
+  "Đây chính là Hang Ổ IP! Lực lượng tinh nhuệ của chúng đang đổ ra từ mọi hướng!": {
+    "en": "This is the IP Lair! Their elite forces are pouring out from every direction!",
+    "ko": "여기가 바로 IP의 소굴이야! 녀석들의 정예 부대가 사방에서 쏟아져 나오고 있어!"
+  },
+  "Có cả Sam, Neo và Galaxy AI cùng chiến đấu — đội hình mạnh nhất của chúng ta cuối cùng đã tập hợp đầy đủ!": {
+    "en": "With Sam, Neo, and Galaxy AI fighting together—our strongest squad is finally assembled in full!",
+    "ko": "샘, 네오, 그리고 Galaxy AI까지 함께 싸우다니—우리 최강의 진용이 마침내 완전히 모였어!"
+  },
+  "Phát hiện công nghệ Privacy Display của S26 ngay trong lõi hang ổ — lớp phủ tàng hình sẽ giúp cậu vô hiệu hóa sát thương đòn Boss theo chu kỳ!": {
+    "en": "Detected S26's Privacy Display tech inside the lair core—its stealth cloak will periodically nullify Boss attack damage!",
+    "ko": "소굴 핵심부에서 S26의 Privacy Display 기술을 감지했어—은신 코팅이 주기적으로 보스 공격 피해를 무효화해 줄 거야!"
+  },
+  "Lớp phủ Privacy Display đã hoàn thiện! Nhìn lên bầu trời trần hang kìa — các ngôi sao chòm Orion đang phát sáng rực rỡ!": {
+    "en": "Privacy Display cloak complete! Look up at the cavern ceiling—the stars of Orion are shining brilliantly!",
+    "ko": "Privacy Display 코팅 완성! 동굴 천장 하늘을 봐—오리온 자리의 별들이 눈부시게 빛나고 있어!"
+  },
+  "Cổng tinh tú Orion đã mở! Phía sau cánh cổng là sân khấu LIVEEVENT UNPACKED — nơi định đoạt trận chiến cuối cùng!": {
+    "en": "The Orion Star Gate is open! Beyond it lies the LIVEEVENT UNPACKED stage—where the final battle will be decided!",
+    "ko": "오리온 별자리 게이트가 열렸어! 저 문 너머가 바로 최후의 결전이 펼쳐질 LIVEEVENT UNPACKED 무대야!"
+  },
+  "Sân khấu LIVEEVENT UNPACKED... toàn bộ hành trình từ S1 tới S26 đều dẫn tới khoảnh khắc này.": {
+    "en": "The LIVEEVENT UNPACKED stage... the entire journey from S1 to S26 led to this moment.",
+    "ko": "LIVEEVENT UNPACKED 무대... S1부터 S26까지의 모든 여정이 바로 이 순간을 향해 있었군."
+  },
+  "Súng S-Pen và thanh kiếm của tôi luôn sát cánh cùng cậu, Sam!": {
+    "en": "My S-Pen Gun and blade are always right beside you, Sam!",
+    "ko": "내 S-Pen 건과 검은 언제나 네 곁에서 함께할 거야, 샘!"
+  },
+  "Cùng mở khóa Kỷ Nguyên Galaxy Mới nào!": {
+    "en": "Let's unlock the New Galaxy Era together!",
+    "ko": "함께 새로운 Galaxy 시대를 열자!"
+  },
+  "HỆ THỐNG KÉP TỐI THƯỢNG KHỞI CHẠY! KỶ NGUYÊN GALAXY SẼ CHẤM DỨT NGAY TRÊN SÂN KHẤU UNPACKED NÀY!": {
+    "en": "ULTIMATE DUAL SYSTEM INITIALIZED! THE GALAXY ERA ENDS RIGHT HERE ON THIS UNPACKED STAGE!",
+    "ko": "궁극의 듀얼 시스템 가동! Galaxy 시대는 바로 이 UNPACKED 무대에서 끝장난다!"
+  },
+  "Cảnh báo! Hắn có tia quét Dynamic Island và phân thân Duo! Hãy kết hợp Khiên Titanium và Privacy Display để chống đỡ!": {
+    "en": "Warning! It has a Dynamic Island sweep laser and Duo clones! Combine Titanium Shield and Privacy Display to withstand the assault!",
+    "ko": "경고! 녀석은 다이나믹 아일랜드 스윕 레이저와 듀오 분신을 사용합니다! 티타늄 실드와 Privacy Display를 조합해 버텨내세요!"
+  },
+  "iPhone Duo / iPhone 18 Pro Max đã sụp đổ! Ánh sáng LIVEEVENT UNPACKED đang lan tỏa khắp thế giới...": {
+    "en": "iPhone Duo / iPhone 18 Pro Max has fallen! The light of LIVEEVENT UNPACKED is spreading across the world...",
+    "ko": "iPhone Duo / iPhone 18 Pro Max가 무너졌어! LIVEEVENT UNPACKED의 빛이 온 세상에 퍼져 나가고 있어..."
+  },
+  "Chúng ta làm được rồi! Kỷ Nguyên Galaxy Mới chính thức bắt đầu!": {
+    "en": "We did it! The New Galaxy Era officially begins!",
+    "ko": "해냈어! 새로운 Galaxy 시대가 공식적으로 시작됐어!"
+  },
+  "Từ Viện Nghiên Cứu Hà Nội tới sân khấu Unpacked — vinh dự chiến đấu cùng cậu, Sam!": {
+    "en": "From Hanoi R&D Center to the Unpacked stage—it's been an honor fighting beside you, Sam!",
+    "ko": "하노이 R&D 센터에서 Unpacked 무대까지—네와 함께 싸울 수 있어 영광이었어, 샘!"
+  },
+  "Chúc mừng toàn đội Chronicles of S! Kỷ Nguyên Galaxy Mới đã mở khóa hoàn toàn!": {
+    "en": "Congratulations to the Chronicles of S squad! The New Galaxy Era is completely unlocked!",
+    "ko": "Chronicles of S 팀 전원 축하합니다! 새로운 Galaxy 시대가 완전히 해금되었습니다!"
+  },
+  "Đã chốt S6: Màn Hình Cong, Quét Rộng 360, Kính VR và màn thuyền chợ nổi Miền Tây.": {
+    "en": "Locked S6: Curved Display, 360 Wide Sweep, VR Glasses, and Mekong floating market boat stage.",
+    "ko": "S6 확정: 커브드 디스플레이, 360 광역 휩쓸기, VR 글래스 및 메콩 수상 시장 선박 스테이지."
+  },
+  "Đã chốt S7: Rừng tràm Trà Sư An Giang, rương dưới cây cổ thụ, Dual Pixel và lời cảnh báo của KCC.": {
+    "en": "Locked S7: Tra Su Forest, chest beneath the ancient tree, Dual Pixel, and KCC's warning.",
+    "ko": "S7 확정: 짜수 멜라루카 숲, 고목 아래 상자, 듀얼 픽셀 및 KCC의 경고."
+  },
+  "Đã chốt S8: Thạch động Hà Tiên, đồng hành Neo, mở rộng FOV và Boss iPhone 8.": {
+    "en": "Locked S8: Thach Dong Cave, Neo companion, expanded FOV, and Boss iPhone 8.",
+    "ko": "S8 확정: 탁동 동굴, 네오 동행, 시야각 확장 및 보스 iPhone 8."
+  },
+  "Đã chốt S9: Bãi phế liệu Chợ điện tử, quái không đầu và nâng cấp giáp Eo 2 / 2 kiếm.": {
+    "en": "Locked S9: Electronics Market scrapyard, headless bots, and Twin-Blade Waist Armor upgrade.",
+    "ko": "S9 확정: 전자 상가 폐기장, 머리 없는 로봇 및 허리 2도류 장갑 업그레이드."
+  },
+  "Đã chốt S10: Chợ linh kiện, giải cứu F và hoàn thiện giáp tay LV2.": {
+    "en": "Locked S10: Component Market, rescuing F, and completing LV2 arm armor.",
+    "ko": "S10 확정: 부품 시장, F 구출 및 LV2 팔 장갑 완성."
+  },
+  "Đã chốt S20: Phòng nghiên cứu bỏ hoang, hồi phục ký ức, Boss iPhone SE 2020 và rương khóa S22.": {
+    "en": "Locked S20: Abandoned Lab, memory recovery, Boss iPhone SE 2020, and S22-locked chest.",
+    "ko": "S20 확정: 버려진 연구실, 기억 복구, 보스 iPhone SE 2020 및 S22 잠금 상자."
+  },
+  "Đã chốt S21: Đường hầm tối nhìn thấy Bitexco, phục kích, hy sinh của Neo và KCC/KCD biến mất.": {
+    "en": "Locked S21: Dark Bitexco tunnel, ambush, Neo's sacrifice, and KCC/KCD vanishing.",
+    "ko": "S21 확정: 어두운 비텍스코 터널, 매복, 네오의 희생 및 KCC/KCD 실종."
+  },
+  "Đã chốt S22: Nóc Bitexco, Marina, Landmark, mini-boss Xiaomi 13 Ultra và nghi thức Quay về S1.": {
+    "en": "Locked S22: Bitexco, Marina, Landmark rooftops, mini-boss Xiaomi 13 Ultra, and Return to S1 ceremony.",
+    "ko": "S22 확정: 비텍스코, 마리나, 랜드마크 옥상, 미니보스 Xiaomi 13 Ultra 및 S1 귀환 의식."
+  },
+  "Đã chốt S23: Chợ Bến Thành về đêm, F nâng cấp, Boss iPhone 15 và tháp tín hiệu.": {
+    "en": "Locked S23: Ben Thanh Night Market, Upgraded F, Boss iPhone 15, and signal tower.",
+    "ko": "S23 확정: 밤의 벤탄 시장, 강화된 F, 보스 iPhone 15 및 신호탑."
+  },
+  "Đã chốt S24: Thành phố dẫn vào hang ổ, 2 mini-boss và Galaxy AI dẫn đường độc lập.": {
+    "en": "Locked S24: City approach to lair, 2 mini-bosses, and independent Galaxy AI guidance.",
+    "ko": "S24 확정: 소굴 진입 도시, 미니보스 2기 및 Galaxy AI 독립 길 안내."
+  },
+  "Đã chốt S25: Phòng nghiên cứu cũ, Sam bị thương, Neo mắt đỏ, KCD cuồng nộ và hội ngộ cả đội.": {
+    "en": "Locked S25: Old Lab, injured Sam, Red-Eyed Neo, Enraged KCD, and squad reunion.",
+    "ko": "S25 확정: 옛 연구실, 부상당한 샘, 붉은 눈 네오, 폭주 KCD 및 팀 재회."
+  },
+  "Đã chốt S26: Hang ổ IP, Privacy Display vô hiệu dame Boss theo chu kỳ và cổng chòm sao Orion.": {
+    "en": "Locked S26: IP Lair, Privacy Display periodic Boss damage nullification, and Orion Constellation Gate.",
+    "ko": "S26 확정: IP의 소굴, Privacy Display 주기적 보스 피해 무효화 및 오리온 게이트."
+  },
+  "Đã chốt S27: Phòng boss LIVEEVENT UNPACKED, trùm cuối iPhone Duo / iPhone 18 Pro Max và cái kết kỷ nguyên mới.": {
+    "en": "Locked S27: LIVEEVENT UNPACKED boss room, final boss iPhone Duo / iPhone 18 Pro Max, and New Era finale.",
+    "ko": "S27 확정: LIVEEVENT UNPACKED 보스 룸, 최종 보스 iPhone Duo / iPhone 18 Pro Max 및 새 시대 피날레."
+  },
+  "Đã chốt S10: Wireless Power Share, +1.2 HP/s hồi máu mặc định và +1.5 giáp.": {
+    "en": "Locked S10: Wireless PowerShare, +1.2 HP/s default regen, and +1.5 Armor.",
+    "ko": "S10 확정: Wireless PowerShare, 기본 초당 +1.2 HP 재생 및 방어력 +1.5."
+  },
+  "Đã chốt S20: 120Hz, AI Input Giúp và +15% tốc độ tấn công.": {
+    "en": "Locked S20: 120Hz, AI Input Assist, and +15% attack speed.",
+    "ko": "S20 확정: 120Hz, AI 입력 도우미 및 공격 속도 +15%."
+  },
+  "Đã chốt S21: mở khóa Súng S-Pen từ di vật của Neo và +1.5 giáp.": {
+    "en": "Locked S21: unlocks S-Pen Gun from Neo's relic and +1.5 Armor.",
+    "ko": "S21 확정: 네오의 유품에서 S-Pen 건 해금 및 방어력 +1.5."
+  },
+  "Đã chốt S22: Giáp 3, sam_armor_tier=3, combo bắn và +12% sát thương / +3.0 giáp.": {
+    "en": "Locked S22: Armor LV3, sam_armor_tier=3, combo shot, and +12% damage / +3.0 Armor.",
+    "ko": "S22 확정: 아머 3, sam_armor_tier=3, 연사 콤보 및 피해 +12% / 방어력 +3.0."
+  },
+  "Đã chốt S23: Chiến thần bóng đêm + 200MP, nhìn trong map tối và +5% tỉ lệ chí mạng.": {
+    "en": "Locked S23: Nightography + 200MP, dark map vision, and +5% crit chance.",
+    "ko": "S23 확정: 나이트 마스터 + 200MP, 어두운 맵 시야 및 치명타 확률 +5%."
+  },
+  "Đã chốt S24: mở khóa Drone Galaxy AI hỗ trợ chiến đấu và dẫn đường độc lập.": {
+    "en": "Locked S24: unlocks Galaxy AI Drone for combat support and independent guidance.",
+    "ko": "S24 확정: 전투 지원 및 독립 길 안내용 Galaxy AI 드론 해금."
+  },
+  "Đã chốt S25: Khung viền Titanium, +3.0 giáp, +40 HP và giảm 50% sát thương Boss.": {
+    "en": "Locked S25: Titanium Frame, +3.0 Armor, +40 HP, and 50% Boss damage reduction.",
+    "ko": "S25 확정: 티타늄 프레임, 방어력 +3.0, HP +40 및 보스 피해 50% 감소."
+  },
+  "Đã chốt S26: Privacy Display vô hiệu sát thương Boss trong 3.5s, hồi chiêu 14s.": {
+    "en": "Locked S26: Privacy Display nullifies Boss damage for 3.5s, 14s cooldown.",
+    "ko": "S26 확정: Privacy Display 3.5초간 보스 피해 무효화, 재사용 대기 14초."
+  },
+  "Đã chốt S27: LIVEEVENT UNPACKED, mở khóa kỷ nguyên Galaxy Mới (+20% sát thương, +50 HP).": {
+    "en": "Locked S27: LIVEEVENT UNPACKED, unlocks New Galaxy Era (+20% damage, +50 HP).",
+    "ko": "S27 확정: LIVEEVENT UNPACKED, 새로운 Galaxy 시대 해금 (피해 +20%, HP +50)."
+  },
+  "Đã chốt S6: Màn Hình Cong — Quét Rộng 360, Kính VR, +2 giáp, +25 HP tối đa và +12% tầm đánh.": {
+    "en": "Locked S6: Curved Display — 360 Wide Sweep, VR Glasses, +2 Armor, +25 Max HP, and +12% range.",
+    "ko": "S6 확정: 커브드 디스플레이 — 360 광역 휩쓸기, VR 글래스, 방어력 +2, 최대 HP +25 및 공격 범위 +12%."
+  },
+  "Đã chốt S7: Dual Pixel, +12% tốc độ tấn công, +15% di chuyển, +4% chí mạng và +0.15s bất tử.": {
+    "en": "Locked S7: Dual Pixel, +12% attack speed, +15% move speed, +4% crit chance, and +0.15s invulnerability.",
+    "ko": "S7 확정: 듀얼 픽셀, 공격 속도 +12%, 이동 속도 +15%, 치명타 확률 +4% 및 무적 +0.15초."
+  },
+  "Đã chốt S8: Màn Hình Vô Cực, mở rộng góc nhìn camera +0.14.": {
+    "en": "Locked S8: Infinity Display, camera view expansion +0.14.",
+    "ko": "S8 확정: 인피니티 디스플레이, 카메라 시야각 +0.14 확장."
+  },
+  "Đã chốt S9: Khẩu Độ Kép, Eo 2 / 2 kiếm, +12% tốc độ tấn công và +1.5 giáp.": {
+    "en": "Locked S9: Dual Aperture, Twin-Blade Waist Armor, +12% attack speed, and +1.5 Armor.",
+    "ko": "S9 확정: 듀얼 조리개, 허리 2도류 장갑, 공격 속도 +12% 및 방어력 +1.5."
+  },
+  "Mở khóa từ mốc S24 (perm_s24_galaxy_ai_drone); Drone Galaxy AI bay quanh Sam tự động bắn xung plasma và đánh dấu mục tiêu (+15% sát thương nhận vào).": {
+    "en": "Unlocks from milestone S24 (perm_s24_galaxy_ai_drone); Galaxy AI Drone orbits Sam, auto-fires plasma pulses, and marks targets (+15% damage taken).",
+    "ko": "S24 마일스톤(perm_s24_galaxy_ai_drone)에서 해금; Galaxy AI 드론이 샘 주위를 돌며 플라즈마를 자동 발사하고 표식(+15% 받는 피해)을 남깁니다."
+  },
+  "Mở khóa từ mốc S21 (perm_s21_s_pen); bắn tia bút năng lượng S-Pen xuyên mục tiêu và chém kết liễu mỗi phát thứ 4.": {
+    "en": "Unlocks from milestone S21 (perm_s21_s_pen); fires piercing S-Pen energy bolts with a finisher slash every 4th shot.",
+    "ko": "S21 마일스톤(perm_s21_s_pen)에서 해금; 관통형 S-Pen 에너지 탄을 발사하고 4발마다 마무리 베기를 시전합니다."
+  },
+  "Chiến binh cyborg — Giáp LV2 nâng cấp từng phần qua S6–S10.": {
+    "en": "Cyborg warrior — LV2 Armor upgraded piece by piece through S6–S10.",
+    "ko": "사이보그 전사 — S6~S10에 걸쳐 부위별로 강화된 LV2 아머."
+  },
+  "Chiến binh cyborg — Giáp 3 xanh hoàng gia & vàng kim, đai lụa đỏ & vỏ kiếm S-Beam.": {
+    "en": "Cyborg warrior — Royal-blue & gold Armor LV3, crimson sash & S-Beam scabbard.",
+    "ko": "사이보그 전사 — 로열 블루 & 골드 아머 3, 붉은 비단 허리띠 & S-Beam 검집."
+  },
+  "Vũ khí kích hoạt": {
+    "en": "Active Weapons",
+    "ko": "활성 무기"
+  },
+  "Độ bền Thuyền Trái Cây": {
+    "en": "Fruit Boat Durability",
+    "ko": "과일 배 내구도"
+  },
+  "Độ bền Thuyền Trái Cây: 250 / 250": {
+    "en": "Fruit Boat Durability: 250 / 250",
+    "ko": "과일 배 내구도: 250 / 250"
+  },
+  "Titan": {
+    "en": "Titan",
+    "ko": "티타늄"
+  },
+  "Ẩn": {
+    "en": "Cloak",
+    "ko": "은신"
+  },
+  "LÃO": {
+    "en": "OLD",
+    "ko": "노인"
+  },
+  "HOÀN THÀNH CHIẾN DỊCH": {
+    "en": "CAMPAIGN COMPLETE",
+    "ko": "캠페인 완료"
+  },
+  "Kỷ Nguyên Galaxy Mới đã mở khóa hoàn toàn!": {
+    "en": "The New Galaxy Era is completely unlocked!",
+    "ko": "새로운 Galaxy 시대가 완전히 해금되었습니다!"
+  },
+  "» Tiếp tục «": {
+    "en": "» Continue «",
+    "ko": "» 계속하기 «"
+  },
+  "» Chơi mới «": {
+    "en": "» New Game «",
+    "ko": "» 새 게임 «"
+  },
+  "Nghi thức đồng bộ Giáp 3 tại Viện Nghiên Cứu Hà Nội": {
+    "en": "Armor LV3 sync ceremony at Hanoi R&D Center",
+    "ko": "하노이 R&D 센터에서 아머 3 동기화 의식"
+  },
+  "Bảo vệ thuyền trái cây vượt Chợ Nổi Miền Tây và thu hồi Galaxy S6": {
+    "en": "Defend the fruit boat across the Mekong Floating Market and recover Galaxy S6",
+    "ko": "메콩 수상 시장을 건너는 과일 배를 지키고 Galaxy S6를 회수하세요"
+  },
+  "Đẩy lùi Bọn Cướp Sông Tiền và giữ vững thuyền!": {
+    "en": "Repel the River Marauders and hold the boat steady!",
+    "ko": "강 약탈자들을 물리치고 배를 사수하세요!"
+  },
+  "Thuyền đã cập bến! Nhặt Galaxy S6 & Kính VR!": {
+    "en": "The boat docked! Pick up Galaxy S6 & VR Glasses!",
+    "ko": "배가 정박했습니다! Galaxy S6와 VR 글래스를 챙기세요!"
+  },
+  "GALAXY S6 — MÀN HÌNH CONG": {
+    "en": "GALAXY S6 — CURVED DISPLAY",
+    "ko": "GALAXY S6 — 커브드 디스플레이"
+  },
+  "Galaxy S6 & Kính VR": {
+    "en": "Galaxy S6 & VR Glasses",
+    "ko": "Galaxy S6 & VR 글래스"
+  },
+  "Mở khóa Quét Rộng 360° (+245° góc quét), +2 giáp, +25 HP tối đa và +12% tầm đánh!": {
+    "en": "Unlocks 360° Wide Sweep (+245° sweep arc), +2 Armor, +25 Max HP, and +12% attack range!",
+    "ko": "360° 광역 휩쓸기(공격 각도 +245°), 방어력 +2, 최대 HP +25 및 공격 범위 +12%가 해금됩니다!"
+  },
+  "Giáp vai LV2 đã bắt đầu lắp đặt!": {
+    "en": "LV2 shoulder armor installation started!",
+    "ko": "LV2 어깨 장갑 장착이 시작되었습니다!"
+  },
+  "Tiến sâu vào Rừng Tràm Trà Sư và dọn sạch hộ vệ quanh cây cổ thụ": {
+    "en": "Push deep into Tra Su Forest and clear the guardians around the ancient tree",
+    "ko": "짜수 멜라루카 숲 깊숙이 들어가 고목 주변 수호자들을 소탕하세요"
+  },
+  "Tiêu diệt Bầy Hộ Vệ Cây Cổ Thụ để mở rương S7!": {
+    "en": "Defeat the Tree Guardian Swarm to unlock the S7 chest!",
+    "ko": "고목 수호자 무리를 처치해 S7 상자를 여세요!"
+  },
+  "Rương dưới gốc cây đã mở! Thu hồi Galaxy S7!": {
+    "en": "The tree chest is open! Recover Galaxy S7!",
+    "ko": "고목 아래 상자가 열렸습니다! Galaxy S7을 회수하세요!"
+  },
+  "Galaxy S7 & AI Input Giúp": {
+    "en": "Galaxy S7 & AI Input Assist",
+    "ko": "Galaxy S7 & AI 입력 도우미"
+  },
+  "Tăng +12% tốc đánh, +15% tốc độ chạy, +4% chí mạng, +0.15s bất tử và trang bị Giáp chân LV2!": {
+    "en": "Grants +12% attack speed, +15% move speed, +4% crit chance, +0.15s invulnerability, and equips LV2 greaves!",
+    "ko": "공격 속도 +12%, 이동 속도 +15%, 치명타 확률 +4%, 무적 +0.15초 증가 및 LV2 각반을 장착합니다!"
+  },
+  "Giáp chân Dual Pixel LV2 đã kích hoạt!": {
+    "en": "Dual Pixel LV2 greaves activated!",
+    "ko": "듀얼 픽셀 LV2 각반 활성화 완료!"
+  },
+  "Cùng Neo tiến vào Hang Đá Cổ Thạch Động Hà Tiên": {
+    "en": "Enter Ancient Thach Dong Cave (Ha Tien) alongside Neo",
+    "ko": "네오와 함께 하띠엔 탁동 고대 동굴로 진입하세요"
+  },
+  "KCD đã mở rộng tầm nhìn! Đẩy lùi phục kích trong hang!": {
+    "en": "KCD expanded your field of view! Repel the cave ambush!",
+    "ko": "KCD가 시야를 확장했습니다! 동굴 매복을 물리치세요!"
+  },
+  "Cùng Neo đánh bại Boss iPhone 8!": {
+    "en": "Defeat Boss iPhone 8 alongside Neo!",
+    "ko": "네오와 함께 보스 iPhone 8을 물리치세요!"
+  },
+  "Thu hồi mảnh Galaxy S8 (Màn Hình Vô Cực)!": {
+    "en": "Recover the Galaxy S8 piece (Infinity Display)!",
+    "ko": "Galaxy S8 조각(인피니티 디스플레이)을 회수하세요!"
+  },
+  "GALAXY S8 — MÀN HÌNH VÔ CỰC": {
+    "en": "GALAXY S8 — INFINITY DISPLAY",
+    "ko": "GALAXY S8 — 인피니티 디스플레이"
+  },
+  "Galaxy S8 & AI Input Giúp": {
+    "en": "Galaxy S8 & AI Input Assist",
+    "ko": "Galaxy S8 & AI 입력 도우미"
+  },
+  "Mở rộng vĩnh viễn góc nhìn camera chiến trường (+0.14 zoom out)!": {
+    "en": "Permanently expands the battlefield camera view (+0.14 zoom out)!",
+    "ko": "전장 카메라 시야를 영구적으로 확장합니다(+0.14 줌아웃)!"
+  },
+  "Tầm nhìn Vô Cực đã cố định!": {
+    "en": "Infinity Display view locked in!",
+    "ko": "인피니티 시야가 고정되었습니다!"
+  },
+  "Càn quét lũ người máy không đầu tại Bãi Phế Liệu": {
+    "en": "Sweep away the headless bots at the Scrapyard",
+    "ko": "폐기장의 머리 없는 로봇들을 소탕하세요"
+  },
+  "TINH ANH: Cỗ Máy Hàn Nghiền Phế Liệu": {
+    "en": "ELITE: Scrapyard Welder Crusher",
+    "ko": "정예: 폐기장 용접 분쇄기"
+  },
+  "Phá hủy Cỗ Máy Hàn Nghiền Phế Liệu để thu hồi Galaxy S9!": {
+    "en": "Destroy the Scrapyard Welder Crusher to recover Galaxy S9!",
+    "ko": "폐기장 용접 분쇄기를 파괴하고 Galaxy S9를 회수하세요!"
+  },
+  "Thu hồi Galaxy S9 & Giáp Eo 2 / 2 kiếm!": {
+    "en": "Recover Galaxy S9 & Twin-Blade Waist Armor!",
+    "ko": "Galaxy S9와 허리 2도류 장갑을 회수하세요!"
+  },
+  "GALAXY S9 — KHẨU ĐỘ KÉP": {
+    "en": "GALAXY S9 — DUAL APERTURE",
+    "ko": "GALAXY S9 — 듀얼 조리개"
+  },
+  "Galaxy S9 & Eo 2 / 2 kiếm": {
+    "en": "Galaxy S9 & Twin-Blade Waist Armor",
+    "ko": "Galaxy S9 & 허리 2도류 장갑"
+  },
+  "Tăng +12% tốc độ tấn công toàn bộ vũ khí và +1.5 giáp hông!": {
+    "en": "Grants +12% attack speed to all weapons and +1.5 hip Armor!",
+    "ko": "모든 무기의 공격 속도 +12% 및 허리 방어력 +1.5가 증가합니다!"
+  },
+  "Đã trang bị giáp hông LV2!": {
+    "en": "LV2 hip armor equipped!",
+    "ko": "LV2 허리 장갑 장착 완료!"
+  },
+  "Mở đường vào cuối dãy sạp giải cứu F khỏi bọn thương nhân!": {
+    "en": "Carve a path to the end of the stalls and rescue F from the merchants!",
+    "ko": "노점 끝까지 길을 열어 상인들로부터 F를 구출하세요!"
+  },
+  "Đã giải cứu F! Cùng nhau đẩy lùi đội vệ sĩ chợ đen!": {
+    "en": "F rescued! Push back the black-market enforcer squad together!",
+    "ko": "F 구출 완료! 함께 암시장 경호원 부대를 물리치세요!"
+  },
+  "Mở rương tiệm linh kiện — Thu hồi Galaxy S10!": {
+    "en": "Open the component shop chest — Recover Galaxy S10!",
+    "ko": "부품 가게 상자를 열어 Galaxy S10을 회수하세요!"
+  },
+  "Galaxy S10 & Giáp Tay LV2": {
+    "en": "Galaxy S10 & LV2 Arm Gauntlets",
+    "ko": "Galaxy S10 & LV2 팔 장갑"
+  },
+  "Hồi máu tự động (+1.2 HP/s), +1.5 giáp và hoàn thiện toàn bộ giáp LV2!": {
+    "en": "Auto HP regen (+1.2 HP/s), +1.5 Armor, and completes full LV2 Armor!",
+    "ko": "자동 HP 재생(+1.2 HP/초), 방어력 +1.5 및 전체 LV2 아머를 완성합니다!"
+  },
+  "Hoàn thiện bộ giáp LV2!": {
+    "en": "Full LV2 Armor completed!",
+    "ko": "LV2 아머 세트 완성!"
+  },
+  "Giải cứu F": {
+    "en": "Rescue F",
+    "ko": "F 구출"
+  },
+  "Khôi phục ký ức tại Phòng Nghiên Cứu Bỏ Hoang cùng Neo & F": {
+    "en": "Recover memories at the Abandoned Research Lab with Neo & F",
+    "ko": "네오 & F와 함께 버려진 연구소에서 기억을 복구하세요"
+  },
+  "+150 Vàng Thí Nghiệm": {
+    "en": "+150 Lab Gold",
+    "ko": "+150 실험실 골드"
+  },
+  "Hồi Phục Toàn Bộ HP": {
+    "en": "Full HP Restored",
+    "ko": "HP 전체 회복"
+  },
+  "Tăng Sát Thương Trận (+10%)": {
+    "en": "Run Damage Boost (+10%)",
+    "ko": "전투 피해량 증가 (+10%)"
+  },
+  "Cùng Neo & F đánh bại iPhone SE 2020!": {
+    "en": "Defeat iPhone SE 2020 alongside Neo & F!",
+    "ko": "네오 & F와 함께 iPhone SE 2020을 물리치세요!"
+  },
+  "Thu hồi mảnh Galaxy S20 & Chip 120Hz!": {
+    "en": "Recover the Galaxy S20 piece & 120Hz Chip!",
+    "ko": "Galaxy S20 조각과 120Hz 칩을 회수하세요!"
+  },
+  "Đồng bộ tần số quét 120Hz: tăng +15% tốc độ tấn công cho mọi vũ khí!": {
+    "en": "120Hz refresh sync: +15% attack speed for all weapons!",
+    "ko": "120Hz 주사율 동기화: 모든 무기의 공격 속도 +15% 증가!"
+  },
+  "Đã mở khóa 120Hz!": {
+    "en": "120Hz unlocked!",
+    "ko": "120Hz 해금 완료!"
+  },
+  "Xuyên qua Đường Hầm Tối hướng về ánh đèn tháp Bitexco": {
+    "en": "Break through the Dark Tunnel toward the lights of Bitexco Tower",
+    "ko": "비텍스코 타워의 불빛을 향해 어두운 터널을 돌파하세요"
+  },
+  "Tiếp nhận Súng S-Pen của Neo — Quét sạch quân phục kích!": {
+    "en": "Take Neo's S-Pen Gun — Sweep away the ambushers!",
+    "ko": "네오의 S-Pen 건을 이어받아 매복 부대를 쓸어버리세요!"
+  },
+  "Thu hồi Di vật của Neo & mảnh Galaxy S21!": {
+    "en": "Recover Neo's Relic & the Galaxy S21 piece!",
+    "ko": "네오의 유품과 Galaxy S21 조각을 회수하세요!"
+  },
+  "GALAXY S21 — DI VẬT CỦA NEO": {
+    "en": "GALAXY S21 — NEO'S RELIC",
+    "ko": "GALAXY S21 — 네오의 유품"
+  },
+  "Súng S-Pen & Mảnh S21": {
+    "en": "S-Pen Gun & S21 Piece",
+    "ko": "S-Pen 건 & S21 조각"
+  },
+  "Súng S-Pen xuyên phá (+1.5 giáp) và Chip Ký Ức của Neo đã đồng bộ với Sam!": {
+    "en": "Piercing S-Pen Gun (+1.5 Armor) and Neo's Memory Chip synced with Sam!",
+    "ko": "관통형 S-Pen 건(방어력 +1.5)과 네오의 기억 칩이 샘과 동기화되었습니다!"
+  },
+  "Hãy sống tiếp và tìm sự thật, Sam...": {
+    "en": "Live on and find the truth, Sam...",
+    "ko": "살아서 진실을 찾아내, 샘..."
+  },
+  "Di vật Neo / S21": {
+    "en": "Neo's Relic / S21",
+    "ko": "네오의 유품 / S21"
+  },
+  "Truy tìm KCC qua 3 nóc tòa nhà Bitexco, Marina, Landmark": {
+    "en": "Search 3 rooftops (Bitexco, Marina, Landmark) for KCC",
+    "ko": "비텍스코, 마리나, 랜드마크 세 옥상에서 KCC를 수색하세요"
+  },
+  "Đánh bại Xiaomi 13 Ultra trên sân thượng Marina!": {
+    "en": "Defeat Xiaomi 13 Ultra on the Marina rooftop!",
+    "ko": "마리나 옥상에서 Xiaomi 13 Ultra를 쓰러뜨리세요!"
+  },
+  "Mở rương sân thượng Marina — Thu hồi Galaxy S22 & Giáp 3!": {
+    "en": "Open the Marina rooftop chest — Recover Galaxy S22 & Armor LV3!",
+    "ko": "마리나 옥상 상자를 열어 Galaxy S22와 아머 3를 회수하세요!"
+  },
+  "GALAXY S22 — GIÁP 3 & COMBO BẮN": {
+    "en": "GALAXY S22 — ARMOR LV3 & COMBO SHOT",
+    "ko": "GALAXY S22 — 아머 3 & 연사 콤보"
+  },
+  "Bản Thiết Kế Giáp 3": {
+    "en": "Armor LV3 Blueprints",
+    "ko": "아머 3 설계도"
+  },
+  "+3.0 giáp, +12% sát thương và chuỗi Combo Bắn S-Pen! Bước qua cổng về S1 để kích hoạt Giáp 3!": {
+    "en": "+3.0 Armor, +12% Damage, and S-Pen Combo Shot! Step through the S1 portal to activate Armor LV3!",
+    "ko": "방어력 +3.0, 피해 +12% 및 S-Pen 연사 콤보! S1 포탈을 통과해 아머 3를 가동하세요!"
+  },
+  "Cổng dịch chuyển về S1 đã mở!": {
+    "en": "Warp portal back to S1 is open!",
+    "ko": "S1 귀환 차원 포탈이 열렸습니다!"
+  },
+  "Bước qua cổng dịch chuyển quay về Viện Nghiên Cứu S1!": {
+    "en": "Step through the warp portal back to S1 R&D Center!",
+    "ko": "차원 포탈을 통과해 S1 연구소로 귀환하세요!"
+  },
+  "Cổng về S1": {
+    "en": "Portal to S1",
+    "ko": "S1 귀환 포탈"
+  },
+  "Tìm lõi Galaxy S23 (200MP) giữa màn đêm Chợ Bến Thành": {
+    "en": "Find the Galaxy S23 (200MP) core in the darkness of Ben Thanh Market",
+    "ko": "어두운 밤 벤탄 시장에서 Galaxy S23 (200MP) 코어를 찾으세요"
+  },
+  "Chiến Thần Bóng Đêm đã kích hoạt! Cảnh giác cổng chợ phía trước!": {
+    "en": "Nightography activated! Watch the market gate ahead!",
+    "ko": "나이트 마스터 활성화! 앞쪽 시장 정문을 경계하세요!"
+  },
+  "Cùng F nâng cấp đánh bại Boss iPhone 15!": {
+    "en": "Team up with Upgraded F to defeat Boss iPhone 15!",
+    "ko": "강화된 F와 함께 보스 iPhone 15를 물리치세요!"
+  },
+  "Thu hồi mảnh Galaxy S23 & định vị tháp tín hiệu!": {
+    "en": "Recover the Galaxy S23 piece & locate the signal tower!",
+    "ko": "Galaxy S23 조각을 회수하고 신호탑 위치를 파악하세요!"
+  },
+  "GALAXY S23 — CHIẾN THẦN BÓNG ĐÊM": {
+    "en": "GALAXY S23 — NIGHTOGRAPHY",
+    "ko": "GALAXY S23 — 나이트 마스터"
+  },
+  "Quầng sáng Chiến Thần Bóng Đêm xua tan màn đêm và tăng +5% tỉ lệ chí mạng!": {
+    "en": "The Nightography aura shatters the darkness and grants +5% Crit Chance!",
+    "ko": "나이트 마스터 빛 오라가 어둠을 몰아내고 치명타 확률 +5%를 부여합니다!"
+  },
+  "Phát hiện ngọn tháp tín hiệu dẫn vào Hang Ổ iPhone!": {
+    "en": "Signal tower leading to the iPhone Lair detected!",
+    "ko": "iPhone의 소굴로 향하는 신호탑을 포착했습니다!"
+  },
+  "Đột phá tuyến phố dẫn vào Hang Ổ iPhone cùng F": {
+    "en": "Break through the city street approach to the iPhone Lair with F",
+    "ko": "F와 함께 iPhone의 소굴로 이어지는 거리를 돌파하세요"
+  },
+  "BOSS: Hộ Vệ Thành Phố A & B": {
+    "en": "BOSS: City Wardens A & B",
+    "ko": "보스: 도시 수호자 A & B"
+  },
+  "Đánh bại cả 2 Hộ Vệ Thành Phố để mở khóa Galaxy AI!": {
+    "en": "Defeat both City Wardens to unlock Galaxy AI!",
+    "ko": "도시 수호자 2기를 모두 격파해 Galaxy AI를 해금하세요!"
+  },
+  "Thu hồi mảnh Galaxy S24 — Thức tỉnh Kỷ Nguyên Galaxy AI!": {
+    "en": "Recover the Galaxy S24 piece — Awaken the Galaxy AI Era!",
+    "ko": "Galaxy S24 조각을 회수해 Galaxy AI 시대를 각성시키세요!"
+  },
+  "GALAXY S24 — KỶ NGUYÊN GALAXY AI": {
+    "en": "GALAXY S24 — GALAXY AI ERA",
+    "ko": "GALAXY S24 — GALAXY AI 시대"
+  },
+  "Drone Hỗ Trợ Galaxy AI": {
+    "en": "Galaxy AI Support Drone",
+    "ko": "Galaxy AI 지원 드론"
+  },
+  "Mở khóa vũ khí Drone Galaxy AI tự động bắn plasma & đánh dấu điểm yếu (+15% sát thương nhận vào)!": {
+    "en": "Unlocks the Galaxy AI Drone weapon to auto-fire plasma & mark weak points (+15% damage taken)!",
+    "ko": "자동 플라즈마 사격과 약점 표식(받는 피해 +15%)을 가하는 Galaxy AI 드론 무기를 해금합니다!"
+  },
+  "Liên lạc Galaxy AI đã kích hoạt!": {
+    "en": "Galaxy AI comms activated!",
+    "ko": "Galaxy AI 통신이 활성화되었습니다!"
+  },
+  "Điều tra tín hiệu bất thường tại Phòng Nghiên Cứu Cũ": {
+    "en": "Investigate the anomalous signal at the Old Research Lab",
+    "ko": "옛 연구실의 이상 신호를 조사하세요"
+  },
+  "NEO (Mắt Đỏ) & KCD (Cuồng Nộ)": {
+    "en": "NEO (Red-Eyed) & KCD (Enraged)",
+    "ko": "네오 (붉은 눈) & KCD (폭주)"
+  },
+  "Làm suy yếu Neo & KCD (<=60% HP) — Tuyệt đối không hạ sát!": {
+    "en": "Weaken Neo & KCD (<=60% HP) — Do NOT kill them!",
+    "ko": "네오와 KCD의 HP를 60% 이하로 약화시키세요 — 절대 죽이지 마세요!"
+  },
+  "Nhặt Chip Ký Ức của Neo để khôi phục cả đội!": {
+    "en": "Pick up Neo's Memory Chip to restore the entire squad!",
+    "ko": "네오의 기억 칩을 주워 팀 전원을 복구하세요!"
+  },
+  "Cả đội Chronicles of S đã hội ngộ!": {
+    "en": "The Chronicles of S squad has reunited!",
+    "ko": "Chronicles of S 팀이 모두 재회했습니다!"
+  },
+  "GALAXY S25 — KHUNG VIỀN TITANIUM": {
+    "en": "GALAXY S25 — TITANIUM FRAME",
+    "ko": "GALAXY S25 — 티타늄 프레임"
+  },
+  "Khiên Kim Loại Titanium": {
+    "en": "Titanium Metal Shield",
+    "ko": "티타늄 메탈 실드"
+  },
+  "+3.0 giáp, +40 HP tối đa và giảm 50% sát thương đòn Boss mỗi 5 giây!": {
+    "en": "+3.0 Armor, +40 Max HP, and cuts Boss attack damage by 50% every 5s!",
+    "ko": "방어력 +3.0, 최대 HP +40 및 5초마다 보스 공격 피해 50% 감소!"
+  },
+  "Toàn đội đã khôi phục ký ức!": {
+    "en": "All squad memories restored!",
+    "ko": "팀 전원의 기억이 복구되었습니다!"
+  },
+  "Chip Ký Ức Neo": {
+    "en": "Neo's Memory Chip",
+    "ko": "네오의 기억 칩"
+  },
+  "Xuyên thủng Hang Ổ IP cùng F, Neo và Galaxy AI": {
+    "en": "Breach the IP Lair alongside F, Neo, and Galaxy AI",
+    "ko": "F, 네오, Galaxy AI와 함께 IP의 소굴을 돌파하세요"
+  },
+  "BOSS: Song Vệ Hang Ổ IP": {
+    "en": "BOSS: IP Lair Twin Enforcers",
+    "ko": "보스: IP 소굴 쌍둥이 수호자"
+  },
+  "Tiêu diệt Song Vệ Hang Ổ để mở Cổng Tinh Tú Orion!": {
+    "en": "Defeat the Twin Lair Enforcers to open the Orion Star Gate!",
+    "ko": "소굴 쌍둥이 수호자를 처치해 오리온 별자리 게이트를 여세요!"
+  },
+  "Thu hồi Galaxy S26 (Privacy Display)!": {
+    "en": "Recover Galaxy S26 (Privacy Display)!",
+    "ko": "Galaxy S26 (Privacy Display)을 회수하세요!"
+  },
+  "Lớp Phủ Tàng Hình Privacy Display": {
+    "en": "Privacy Display Stealth Cloak",
+    "ko": "Privacy Display 은신 코팅"
+  },
+  "Vô hiệu hóa sát thương đòn Boss trong 3.5 giây (hồi 14s) khi trúng đòn Boss!": {
+    "en": "Nullifies Boss attack damage for 3.5s (14s CD) when struck by a Boss!",
+    "ko": "보스 공격 피격 시 3.5초간(재사용 대기 14초) 보스 피해를 무효화합니다!"
+  },
+  "Bước qua Cổng Chòm Sao Orion tiến vào LIVEEVENT UNPACKED!": {
+    "en": "Step through the Orion Constellation Gate into LIVEEVENT UNPACKED!",
+    "ko": "오리온 별자리 게이트를 넘어 LIVEEVENT UNPACKED로 진격하세요!"
+  },
+  "Cổng Chòm Sao Orion đã mở!": {
+    "en": "The Orion Constellation Gate is open!",
+    "ko": "오리온 별자리 게이트가 열렸습니다!"
+  },
+  "Sân khấu LIVEEVENT UNPACKED — Chuẩn bị cho trận chiến cuối cùng!": {
+    "en": "LIVEEVENT UNPACKED stage — Prepare for the final battle!",
+    "ko": "LIVEEVENT UNPACKED 무대 — 최후의 결전을 준비하세요!"
+  },
+  "TRÙM CUỐI: iPhone Duo / iPhone 18 Pro Max": {
+    "en": "FINAL BOSS: iPhone Duo / iPhone 18 Pro Max",
+    "ko": "최종 보스: iPhone Duo / iPhone 18 Pro Max"
+  },
+  "Đánh bại iPhone Duo / iPhone 18 Pro Max!": {
+    "en": "Defeat iPhone Duo / iPhone 18 Pro Max!",
+    "ko": "iPhone Duo / iPhone 18 Pro Max를 물리치세요!"
+  },
+  "TRÙM CUỐI GIAI ĐOẠN %d — Kết hợp Khiên Titanium & Màn Hình Riêng Tư!": {
+    "en": "FINAL BOSS PHASE %d — Combine Titanium Shield & Privacy Display!",
+    "ko": "최종 보스 페이즈 %d — 티타늄 실드와 프라이버시 디스플레이를 조합하세요!"
+  },
+  "Chạm vào Kỷ Nguyên Galaxy Mới (S27)!": {
+    "en": "Touch the New Galaxy Era Core (S27)!",
+    "ko": "새로운 Galaxy 시대 코어(S27)에 닿으세요!"
+  },
+  "Mở khóa Kỷ Nguyên Galaxy Mới: +20% sát thương toàn diện & +50 HP tối đa vĩnh viễn!": {
+    "en": "Unlocks the New Galaxy Era: permanently grants +20% total damage & +50 Max HP!",
+    "ko": "새로운 Galaxy 시대 해금: 모든 피해 +20% & 최대 HP +50 영구 증가!"
+  },
+  "Kỷ Nguyên Galaxy Mới đã khai mở!": {
+    "en": "The New Galaxy Era has dawned!",
+    "ko": "새로운 Galaxy 시대가 개막했습니다!"
+  },
+  "Chiến binh cyborg — Giáp LV2 nâng cấp qua S6–S10.": {
+    "en": "Cyborg warrior — LV2 Armor upgraded via S6–S10.",
+    "ko": "사이보그 전사 — S6~S10으로 강화된 LV2 아머."
+  },
+  "Chiến binh cyborg — Giáp 3 xanh-vàng, đai đỏ & vỏ kiếm S-Beam.": {
+    "en": "Cyborg warrior — Blue-gold Armor 3, red sash & S-Beam scabbard.",
+    "ko": "사이보그 전사 — 청금색 아머 3, 붉은 띠 & S-Beam 검집."
+  },
+  "BOSS: HTC M7": {
+    "en": "BOSS: HTC M7",
+    "ko": "보스: HTC M7"
+  },
+  "BOSS: iPhone 8": {
+    "en": "BOSS: iPhone 8",
+    "ko": "보스: iPhone 8"
+  },
+  "BOSS: iPhone SE 2020": {
+    "en": "BOSS: iPhone SE 2020",
+    "ko": "보스: iPhone SE 2020"
+  },
+  "BOSS: Xiaomi 13 Ultra": {
+    "en": "BOSS: Xiaomi 13 Ultra",
+    "ko": "보스: Xiaomi 13 Ultra"
+  },
+  "BOSS: iPhone 15": {
+    "en": "BOSS: iPhone 15",
+    "ko": "보스: iPhone 15"
+  },
+  "GALAXY S7 — DUAL PIXEL": {
+    "en": "GALAXY S7 — DUAL PIXEL",
+    "ko": "GALAXY S7 — 듀얼 픽셀"
+  },
+  "GALAXY S10 — WIRELESS POWER SHARE": {
+    "en": "GALAXY S10 — WIRELESS POWER SHARE",
+    "ko": "GALAXY S10 — 무선 배터리 공유"
+  },
+  "GALAXY S20 — 120Hz": {
+    "en": "GALAXY S20 — 120Hz",
+    "ko": "GALAXY S20 — 120Hz"
+  },
+  "Galaxy S20 & Chip 120Hz": {
+    "en": "Galaxy S20 & 120Hz Chip",
+    "ko": "Galaxy S20 & 120Hz 칩"
+  },
+  "Galaxy S23 & 200MP": {
+    "en": "Galaxy S23 & 200MP",
+    "ko": "Galaxy S23 & 200MP"
+  },
+  "GALAXY S26 — PRIVACY DISPLAY": {
+    "en": "GALAXY S26 — PRIVACY DISPLAY",
+    "ko": "GALAXY S26 — Privacy Display"
+  },
+  "S27 — LIVEEVENT UNPACKED": {
+    "en": "S27 — LIVEEVENT UNPACKED",
+    "ko": "S27 — LIVEEVENT UNPACKED"
+  },
+  "Galaxy S2": {
+    "en": "Galaxy S2",
+    "ko": "Galaxy S2"
+  },
+  "Galaxy S3": {
+    "en": "Galaxy S3",
+    "ko": "Galaxy S3"
+  },
+  "Galaxy S4": {
+    "en": "Galaxy S4",
+    "ko": "Galaxy S4"
+  },
+  "Galaxy S5": {
+    "en": "Galaxy S5",
+    "ko": "Galaxy S5"
+  },
+  "Galaxy S6": {
+    "en": "Galaxy S6",
+    "ko": "Galaxy S6"
+  },
+  "Galaxy S7": {
+    "en": "Galaxy S7",
+    "ko": "Galaxy S7"
+  },
+  "Galaxy S8": {
+    "en": "Galaxy S8",
+    "ko": "Galaxy S8"
+  },
+  "Galaxy S9": {
+    "en": "Galaxy S9",
+    "ko": "Galaxy S9"
+  },
+  "Galaxy S10": {
+    "en": "Galaxy S10",
+    "ko": "Galaxy S10"
+  },
+  "Galaxy S20": {
+    "en": "Galaxy S20",
+    "ko": "Galaxy S20"
+  },
+  "Galaxy S22": {
+    "en": "Galaxy S22",
+    "ko": "Galaxy S22"
+  },
+  "Galaxy S23": {
+    "en": "Galaxy S23",
+    "ko": "Galaxy S23"
+  },
+  "Galaxy S24": {
+    "en": "Galaxy S24",
+    "ko": "Galaxy S24"
+  },
+  "Galaxy S26": {
+    "en": "Galaxy S26",
+    "ko": "Galaxy S26"
+  },
+  "Galaxy S27": {
+    "en": "Galaxy S27",
+    "ko": "Galaxy S27"
+  },
+  "+10% DMG": {
+    "en": "+10% DMG",
+    "ko": "피해량 +10%"
+  },
+  "+150": {
+    "en": "+150",
+    "ko": "+150"
+  },
+  "100% HP": {
+    "en": "100% HP",
+    "ko": "HP 100%"
+  },
+  "+%d HP": {
+    "en": "+%d HP",
+    "ko": "+%d HP"
+  },
+  "Bộ Đệm Pha Ngắn (Privacy Display)": {
+    "en": "Phase Buffer (Privacy Display)",
+    "ko": "위상 버퍼 (Privacy Display)"
+  },
+  "Privacy Display — Bộ Đệm Pha Ngắn": {
+    "en": "Privacy Display — Phase Buffer",
+    "ko": "Privacy Display — 위상 버퍼"
+  },
+  "Tích hợp nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn: +0.45 giây bất tử sau khi trúng đòn, tránh bị sốc sát thương liên tiếp.": {
+    "en": "Permanently integrates Phase Buffer: +0.45s post-hit invulnerability to prevent burst damage.",
+    "ko": "위상 버퍼를 영구 통합합니다: 피격 후 무적 시간 +0.45초 증가로 연속 폭딜을 방지합니다."
+  },
+  "Tích hợp vĩnh viễn Bộ Đệm Pha Ngắn: +0.45 giây bất tử sau khi trúng đòn, tránh bị sốc sát thương.": {
+    "en": "Permanently integrates Phase Buffer: +0.45s post-hit invulnerability to prevent burst damage.",
+    "ko": "위상 버퍼 영구 통합: 피격 후 무적 시간 +0.45초로 연속 피해를 방지합니다."
+  },
+  "Bộ Đệm Pha Ngắn Vĩnh Cửu": {
+    "en": "Permanent Phase Buffer",
+    "ko": "영구 위상 버퍼"
+  },
+  "+0.45 giây bất tử sau khi trúng đòn, tránh bị sốc sát thương liên tiếp!": {
+    "en": "+0.45s post-hit invulnerability to prevent consecutive burst damage!",
+    "ko": "피격 후 무적 시간 +0.45초로 연속 폭딜을 방지합니다!"
+  },
+  "TRÙM CUỐI GIAI ĐOẠN %d — Kết hợp Khiên Titanium & Bộ Đệm Pha Ngắn!": {
+    "en": "FINAL BOSS PHASE %d — Combine Titanium Shield & Phase Buffer!",
+    "ko": "최종 보스 페이즈 %d — 티타늄 실드와 위상 버퍼를 활용하세요!"
+  },
+  "Phát hiện công nghệ Privacy Display của S26 ngay trong lõi hang ổ — nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn sẽ tăng thời gian bất tử sau khi trúng đòn giúp cậu tránh sốc sát thương!": {
+    "en": "Detected S26 Privacy Display tech in the lair core—its permanent Phase Buffer upgrade extends your post-hit invulnerability to prevent burst damage!",
+    "ko": "소굴 핵심부에서 S26 Privacy Display 기술을 감지했어—영구 위상 버퍼 업그레이드가 피격 후 무적 시간을 늘려 연속 폭딜을 막아 줄 거야!"
+  },
+  "Bộ Đệm Pha Ngắn từ S26 đã tích hợp hoàn thiện! Nhìn lên bầu trời trần hang kìa — các ngôi sao chòm Orion đang phát sáng rực rỡ!": {
+    "en": "S26 Phase Buffer integration complete! Look up at the cavern ceiling—the stars of Orion are shining brilliantly!",
+    "ko": "S26 위상 버퍼 통합 완료! 동굴 천장 하늘을 봐—오리온 자리의 별들이 눈부시게 빛나고 있어!"
+  },
+  "Cảnh báo! Hắn có tia quét Dynamic Island và phân thân Duo! Hãy tận dụng Khiên Titanium và Bộ Đệm Pha Ngắn để chống đỡ!": {
+    "en": "Warning! It has a Dynamic Island sweep laser and Duo clones! Use Titanium Shield and Phase Buffer to withstand the assault!",
+    "ko": "경고! 녀석은 다이나믹 아일랜드 스윕 레이저와 듀오 분신을 사용합니다! 티타늄 실드와 위상 버퍼로 버텨내세요!"
+  },
+  "S26: Thay thế cơ chế Ẩn bằng nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn (+0.45s i-frames sau khi trúng đòn).": {
+    "en": "S26: Replaced stealth cloak with permanent Phase Buffer (+0.45s post-hit i-frames).",
+    "ko": "S26: 은신 코팅을 영구 위상 버퍼(피격 후 무적 +0.45초)로 교체."
+  },
+  "S26: Hang ổ IP, nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn (+0.45s i-frames) và cổng chòm sao Orion.": {
+    "en": "S26: IP Lair, permanent Phase Buffer (+0.45s i-frames), and Orion Constellation Gate.",
+    "ko": "S26: IP의 소굴, 영구 위상 버퍼(무적 +0.45초) 및 오리온 게이트."
+  },
+  "Chuột Đồng Sông Tiền": {
+    "en": "Tien River Field Rat",
+    "ko": "띠엔강 들쥐"
+  },
+  "Rắn Nước Miền Tây": {
+    "en": "Mekong Water Snake",
+    "ko": "메콩 물뱀"
+  },
+  "Cá Sấu Sông Cửu Long": {
+    "en": "Mekong River Crocodile",
+    "ko": "메콩강 악어"
+  },
+  "Cá Rô Máy": {
+    "en": "Mecha Perch",
+    "ko": "메카 농어"
+  },
+  "Muỗi Drone": {
+    "en": "Mosquito Drone",
+    "ko": "모기 드론"
+  },
+  "Cóc Pháo": {
+    "en": "Cannon Toad",
+    "ko": "대포 두꺼비"
+  },
+  "Cá Sấu Máy": {
+    "en": "Mecha Crocodile",
+    "ko": "메카 악어"
+  },
+  "Cá Tra Khổng Lồ 2 Râu": {
+    "en": "Giant Twin-Whisker Catfish",
+    "ko": "거대 쌍수염 메기"
+  },
+  "Chim Săn Mồi Sông Nước": {
+    "en": "River Raptor Bird",
+    "ko": "강가 맹금류"
+  },
+  "Cuối cùng cũng có một nơi để nghỉ ngơi... Bờ sông nước Miền Tây với ghe trái cây và cò trắng thật yên bình.": {
+    "en": "Finally, a place to catch our breath... The Mekong riverbank with fruit boats and white egrets feels so peaceful.",
+    "ko": "드디어 숨 돌릴 곳이 나왔네... 과일 배와 백로가 어우러진 메콩 강변이 참 평화롭다."
+  },
+  "Cẩn thận đấy Sam! Phía trước có lũ chuột đồng và rắn nước đang lao tới. Hãy vừa đánh vừa lần theo các cầu gỗ, ván nổi và thuyền thúng để tìm chiếc thuyền chài qua sông nhé!": {
+    "en": "Watch out, Sam! Field rats and water snakes are charging ahead. Fight your way across the wooden bridges, floating rafts, and basket boats to find the fishing boat across the river!",
+    "ko": "조심해, 샘! 앞쪽에서 들쥐와 물뱀 떼가 몰려오고 있어. 싸우면서 나무 다리와 뗏목, 바구니 배를 따라가 강을 건널 고깃배를 찾아봐!"
+  },
+  "2 người có thể giúp ghe của tui qua bên kia không? Lũ Cá Rô Máy, Muỗi Drone, Cóc Pháo và cả con Cá Tra Khổng Lồ đang chặn ngang khúc sông rồi!": {
+    "en": "Could you two help get my boat to the other bank? Mecha Perches, Mosquito Drones, Cannon Toads, and even a Giant Catfish are blocking the river!",
+    "ko": "두 분, 내 배가 강 건너편으로 갈 수 있게 도와줄 수 있겠소? 메카 농어, 모기 드론, 대포 두꺼비에 거대 메기까지 강을 가로막고 있소!"
+  },
+  "Cứ yên tâm bác ơi! Bác lên cầm lái đi, tôi sẽ bước lên boong bảo vệ ghe vượt sông an toàn!": {
+    "en": "Don't worry, sir! Take the helm — I'll step onto the deck and guard the boat safely across the river!",
+    "ko": "걱정 마세요, 어르신! 키를 잡으시면 제가 갑판에 올라 배를 안전하게 지키며 강을 건너겠습니다!"
+  },
+  "Sam! Hãy bước lên boong thuyền chài — cứ dọn sạch từng đợt quái là bác lái đò sẽ chèo thuyền tiến thêm một đoạn sang bờ bên kia!": {
+    "en": "Sam! Board the fishing boat deck — clear each wave of monsters and the boatman will row us further toward the opposite bank!",
+    "ko": "샘! 고깃배 갑판에 올라타 — 적 웨이브를 하나씩 쓸어버릴 때마다 뱃사공 어르신이 건너편 강둑으로 배를 더 저어 갈 거야!"
+  },
+  "Tuyệt vời quá! Cảm ơn Sam nhiều lắm! Nhờ cậu mà chiếc ghe hàng đã qua tới bờ bên kia bình an vô sự!": {
+    "en": "Wonderful! Thank you so much, Sam! Thanks to you, my cargo boat reached the other bank safe and sound!",
+    "ko": "정말 대단하오! 고맙네, 샘! 자네 덕분에 내 화물선이 무사히 강 건너편에 도착했소!"
+  },
+  "Tôi có món quà nhỏ này tặng riêng cho cậu: mảnh ghép Galaxy S6 cùng chiếc Khiên Giáp Miền Tây để cậu vững vàng trước những kẻ thù mạnh phía trước!": {
+    "en": "I have a small gift just for you: this Galaxy S6 shard and the Mekong Armor Shield to keep you standing strong against tougher foes ahead!",
+    "ko": "자네에게 주는 작은 선물이오. 갤럭시 S6 조각과 메콩 장갑 방패니, 앞으로 마주할 강적들 앞에서도 든든하게 버티게나!"
+  },
+  "Mảnh ghép Galaxy S6 & Khiên Giáp đã đồng bộ! Màn Hình Cong mở khóa Quét Rộng 360°, +2 giáp, +25 HP tối đa và +12% tầm đánh — Cổng Thoát sang S7 Rừng Tràm Trà Sư đã mở!": {
+    "en": "Galaxy S6 shard & Armor Shield synced! Curved Display unlocks 360° Wide Sweep, +2 Armor, +25 Max HP, and +12% Range — the Exit Gate to S7 Tra Su Cajuput Forest is open!",
+    "ko": "갤럭시 S6 조각과 장갑 방패 동기화 완료! 커브드 디스플레이가 360° 광역 베기, 방어력 +2, 최대 HP +25, 사거리 +12%를 해금했어 — S7 짜수 멜랄루카 숲으로 가는 출구가 열렸어!"
+  },
+  "Cảm ơn bác rất nhiều! Có mảnh S6 và chiếc Khiên mới này rồi, tiến sang Rừng Tràm Trà Sư thôi!": {
+    "en": "Thank you so much, sir! With the S6 shard and this new Shield, let's head into Tra Su Forest!",
+    "ko": "정말 감사합니다, 어르신! S6 조각과 새 방패도 얻었으니, 이제 짜수 숲으로 나아가자!"
+  },
+  "Mảnh ký ức Galaxy S7 và Giày mới đã đồng bộ Dual Pixel cùng Giáp Chân LV2 rồi — mang con boss lớn nhất tới đây!": {
+    "en": "The Galaxy S7 memory shard and new Boots synced Dual Pixel and Leg Armor LV2 — bring on the biggest boss!",
+    "ko": "갤럭시 S7 기억 조각과 새 부츠가 듀얼 픽셀과 다리 장갑 LV2를 동기화했어 — 제일 큰 보스라도 덤벼라!"
+  },
+  "Tôi vừa đồng bộ xong hệ thống Dual Pixel và Giáp Chân LV2 cho cô. Thử thách thực sự đang tới, cô hãy cẩn thận!": {
+    "en": "I just finished syncing the Dual Pixel system and Leg Armor LV2 for you. The real challenge is coming — stay sharp!",
+    "ko": "듀얼 픽셀 시스템과 다리 장갑 LV2 동기화를 막 마쳤어. 진짜 시련이 다가오고 있으니 조심해!"
+  },
+  "Tôi đã sẵn sàng rồi. Lỗ cây cổ thụ vừa phát sáng — chui qua đó để tiến tới S8: Thạch Động Hà Tiên ngay!": {
+    "en": "I'm ready. The hollow of the ancient tree just lit up — let's slip through to S8: Thach Dong Cave right now!",
+    "ko": "준비됐어. 고목의 구멍에서 빛이 나고 있어 — 저길 통과해 S8: 하띠엔 석동으로 바로 가자!"
+  },
+  "(Thầm nghĩ: Lời tiên tri của HTC không phải S7... mà là cột mốc S21. Mình không thể để Sam biết chuyện này được...)": {
+    "en": "(Thinking: HTC's prophecy wasn't about S7... it's the S21 milestone. I can't let Sam find out about this...)",
+    "ko": "(속마음: HTC의 예언은 S7이 아니라... S21 분기점이었어. 샘에게는 절대 이 사실을 알릴 수 없어...)"
+  },
+  "Hừm, hang đá tối om đầy dơi thế này... Dơi bị mù, chả sợ!": {
+    "en": "Hmph, a pitch-black cave full of bats... Bats are blind anyway, nothing to fear!",
+    "ko": "흥, 박쥐가 가득한 캄캄한 동굴이네... 박쥐는 앞을 못 보니까 무서울 게 없지!"
+  },
+  "Dơi Đầu Đàn": {
+    "en": "Alpha Cave Bat",
+    "ko": "우두머리 동굴 박쥐"
+  },
+  "Mù nhưng không phế! Xông lên anh em!": {
+    "en": "Blind, not helpless! Charge, boys!",
+    "ko": "눈이 안 보여도 약하지 않다! 돌격하라!"
+  },
+  "Á! Đông quá — Neo ơi cứu tôi!": {
+    "en": "Whoa! There are too many — Neo, help me!",
+    "ko": "악! 너무 많아 — 네오, 도와줘!"
+  },
+  "Bám sát theo tôi Sam! Vượt qua đàn dơi hang đá này trước đã!": {
+    "en": "Stay close to me, Sam! Let's break through this cave bat swarm first!",
+    "ko": "내 뒤에 바짝 붙어, 샘! 이 동굴 박쥐 떼부터 뚫고 지나가자!"
+  },
+  "Hai người bị đánh lén liên tục vì góc khuất hang đá đấy! Để ta sửa chữa, bung nẹp và kích hoạt Màn Hình Vô Cực mở rộng góc nhìn cho Sam và Neo!": {
+    "en": "You two keep getting ambushed from the cave's blind spots! Let me patch things up, widen the frame, and activate Infinity Display to expand your field of view, Sam and Neo!",
+    "ko": "동굴 사각지대 때문에 둘 다 계속 기습당하고 있잖아! 내가 수리해서 베젤을 넓히고 인피니티 디스플레이를 가동해 샘과 네오의 시야를 넓혀 줄게!"
+  },
+  "Tầm nhìn đã mở rộng rõ rệt! Lộ hết lũ quái ẩn trong bóng tối rồi — tiến lên sâu trong hang thôi Neo!": {
+    "en": "Our field of view expanded dramatically! Every monster hiding in the dark is exposed — let's push deeper into the cave, Neo!",
+    "ko": "시야가 확 넓어졌어! 어둠 속에 숨어 있던 적들이 전부 보이네 — 동굴 깊숙이 나아가자, 네오!"
+  },
+  "Kẻ xâm nhập Project S... Mạng lưới hang cổ này thuộc quyền kiểm soát của gia tộc Táo. Thử thách thực sự bắt đầu từ đây!": {
+    "en": "Project S intruder... This ancient cavern network belongs to the Apple clan. Your real trial begins here!",
+    "ko": "프로젝트 S 침입자여... 이 고대 동굴망은 애플 가문의 통제 아래 있다. 진정한 시련은 지금부터다!"
+  },
+  "Ư... đau đầu quá! Hình như tôi gặp nó ở đâu rồi... Những mảnh ký ức mờ nhấp nhoáng này là gì thế?!": {
+    "en": "Ugh... my head hurts! I feel like I've met it somewhere before... What are these flickering fragments of memory?!",
+    "ko": "으... 머리가 너무 아파! 어디선가 본 것 같은데... 이 흐릿하게 스쳐 가는 기억의 조각들은 뭐지?!"
+  },
+  "Đừng phân tâm Sam! Giáp của cậu đã nâng cấp rất mạnh rồi, tôi sẽ yểm trợ bên cạnh — cùng hạ gục iPhone 8 nào!": {
+    "en": "Stay focused, Sam! Your armor is heavily upgraded now, and I've got your back — let's take down iPhone 8 together!",
+    "ko": "정신 집중해, 샘! 네 장갑은 이미 크게 강화됐고 내가 옆에서 엄호할게 — 함께 아이폰 8을 쓰러뜨리자!"
+  }
+}

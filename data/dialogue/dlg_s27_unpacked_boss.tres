@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s27_unpacked_boss"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "iphone18",
+"speaker": "iPhone Duo / iPhone 18 Pro Max",
+"text": "HỆ THỐNG KÉP TỐI THƯỢNG KHỞI CHẠY! KỶ NGUYÊN GALAXY SẼ CHẤM DỨT NGAY TRÊN SÂN KHẤU UNPACKED NÀY!"
+}, {
+"portrait": "galaxy_ai",
+"speaker": "Galaxy AI",
+"text": "Cảnh báo! Hắn có tia quét Dynamic Island và phân thân Duo! Hãy tận dụng Khiên Titanium và Bộ Đệm Pha Ngắn để chống đỡ!"
+}])

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s8_thach_dong_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "neo",
+"speaker": "Neo",
+"text": "(Thầm nghĩ: Lời tiên tri của HTC không phải S7... mà là cột mốc S21. Mình không thể để Sam biết chuyện này được...)"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Hừm, hang đá tối om đầy dơi thế này... Dơi bị mù, chả sợ!"
+}, {
+"portrait": "enemy_bat",
+"speaker": "Dơi Đầu Đàn",
+"text": "Mù nhưng không phế! Xông lên anh em!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Á! Đông quá — Neo ơi cứu tôi!"
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Bám sát theo tôi Sam! Vượt qua đàn dơi hang đá này trước đã!"
+}])

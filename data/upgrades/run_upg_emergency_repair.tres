@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_sxu05"]
+
+[resource]
+script = ExtResource("1_sxu05")
+id = "upg_emergency_repair"
+name = "Mạch Tự Sửa"
+description_template = "Hồi +1.5 HP/giây trong suốt lượt chơi này."
+icon_path = "res://assets/icons/upg_regen.png"
+category = "defense"
+rarity = 0
+effects_per_level = {
+"hp_regen_flat": 1.5
+}

@@ -1,0 +1,74 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/game_theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/hud/objective_pointer.gd" id="2_script"]
+[ext_resource type="FontVariation" path="res://ui/theme/font_head.tres" id="3_font_head"]
+[ext_resource type="FontVariation" path="res://ui/theme/font_subhead.tres" id="4_font_subhead"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pointer"]
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+bg_color = Color(0.055, 0.063, 0.149, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.882, 0.302, 1)
+shadow_color = Color(0.031, 0.027, 0.078, 1)
+shadow_size = 0
+shadow_offset = Vector2(2, 2)
+
+[node name="ObjectivePointer" type="CanvasLayer"]
+process_mode = 3
+layer = 12
+script = ExtResource("2_script")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_theme")
+
+[node name="PointerContainer" type="PanelContainer" parent="Root"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 160.0
+offset_top = 48.0
+offset_right = 380.0
+offset_bottom = 90.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_pointer")
+
+[node name="PointerRow" type="HBoxContainer" parent="Root/PointerContainer"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="PointerArrow" type="Label" parent="Root/PointerContainer/PointerRow"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.882, 0.302, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font_head")
+theme_override_font_sizes/font_size = 20
+text = "→"
+
+[node name="PointerText" type="Label" parent="Root/PointerContainer/PointerRow"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.973, 0.882, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("4_font_subhead")
+theme_override_font_sizes/font_size = 13
+text = "Mục tiêu (1m)"

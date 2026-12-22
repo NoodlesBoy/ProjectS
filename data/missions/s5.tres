@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/mission_data.gd" id="1_s5m"]
+
+[resource]
+script = ExtResource("1_s5m")
+id = "s5"
+generation_id = "s5"
+title = "Màn 05 — S5: Cầu Rồng Sông Hàn"
+subtitle = "Thu hồi Galaxy S5 và đối đầu Thủ Lĩnh Cầu Rồng"
+region_name = "Bãi biển / Đà Nẵng"
+duration_sec = 165.0
+antenna_spawn_time = 48.0
+arena_half_size = Vector2(448, 1280)

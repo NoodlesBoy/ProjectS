@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://world/orion_gate.gd" id="1_orion"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_orion"]
+radius = 58.0
+
+[node name="OrionGate" type="Node2D"]
+script = ExtResource("1_orion")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 4
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="PortalDisc" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.14, 0.24, 0.52, 0.75)
+polygon = PackedVector2Array(0, -56, 40, -40, 56, 0, 40, 40, 0, 56, -40, 40, -56, 0, -40, -40)
+
+[node name="EnterTrigger" type="Area2D" parent="."]
+collision_layer = 64
+collision_mask = 2
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnterTrigger"]
+shape = SubResource("CircleShape2D_orion")

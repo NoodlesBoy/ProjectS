@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_sig"]
+
+[resource]
+script = ExtResource("1_sig")
+id = "upg_signal_beacon"
+name = "Đèn Hiệu Khiêu Chiến"
+description_template = "+10% tốc độ, HP, tần suất & số lượng quái mỗi cấp để farm nhiều XP hơn."
+icon_path = "res://assets/icons/upg_signal_beacon.png"
+max_level = 5
+category = "utility"
+rarity = 3
+effects_per_level = {
+"curse_pct": 0.1
+}

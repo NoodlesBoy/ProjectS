@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_dnskim"]
+
+[resource]
+script = ExtResource("1_dnskim")
+id = "enemy_danang_skimmer"
+name = "Tàu Lướt Sóng Nhiễu"
+role = "runner"
+max_hp = 28.0
+move_speed = 148.0
+contact_damage = 10.0
+knockback_resist = 0.0
+xp_value = 16
+sprite_path = "res://assets/sprites/enemy_danang_skimmer.png"
+radius = 12.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = true

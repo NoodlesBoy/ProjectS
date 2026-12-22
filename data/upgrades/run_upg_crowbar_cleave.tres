@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_74otc"]
+
+[resource]
+script = ExtResource("1_74otc")
+id = "upg_crowbar_cleave"
+name = "Sốc Điện Lan"
+description_template = "Đòn đánh trúng ≥3 địch tạo xung điện lan gây thêm sát thương AOE."
+icon_path = "res://assets/icons/upg_cleave.png"
+category = "offense"
+rarity = 1
+effects_per_level = {
+"cleave_level": 1.0
+}

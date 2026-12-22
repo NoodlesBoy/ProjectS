@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_sbm"]
+
+[resource]
+script = ExtResource("1_sbm")
+id = "upg_s_beam_mastery"
+name = "Gươm S-Beam Cấp Cao"
+description_template = "Nâng cấp trực tiếp Gươm S-Beam: +18% sát thương và +6% tầm chém mỗi cấp."
+icon_path = "res://assets/icons/weapon_s_beam.png"
+max_level = 4
+category = "weapon"
+rarity = 2
+effects_per_level = {
+"s_beam_damage_pct": 0.18,
+"s_beam_range_pct": 0.06
+}
+required_permanent_upgrade_id = "perm_s3_s_beam"

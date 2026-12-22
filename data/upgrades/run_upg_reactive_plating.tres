@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_ret"]
+
+[resource]
+script = ExtResource("1_ret")
+id = "upg_reactive_plating"
+name = "Giáp Phản Xung"
+description_template = "+1 Giáp & phóng xung phản đòn (+25% lực xung/cấp) quanh Sam khi trúng đòn."
+icon_path = "res://assets/icons/upg_reactive_plating.png"
+max_level = 4
+category = "defense"
+rarity = 2
+effects_per_level = {
+"armor_flat": 1.0,
+"retaliation_pct": 0.25
+}

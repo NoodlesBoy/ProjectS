@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlgs4i"]
+
+[resource]
+script = ExtResource("1_dlgs4i")
+id = "dlg_s4_son_tra_intro"
+is_canon = false
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Tuyến phòng thủ ven biển Sơn Trà dày đặc Golem đá và phao radar nhiễu sóng. Hãy thu hồi Galaxy S4 để gia cố giáp cho khung thân!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Rõ rồi. Gươm S-Beam sẽ mở đường xuyên qua hàng rào phòng thủ."
+}])

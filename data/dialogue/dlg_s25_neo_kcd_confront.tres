@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s25_neo_kcd_confront"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "neo_red_eye",
+"speaker": "Neo (Mắt Đỏ)",
+"text": "...TIÊU DIỆT PROJECT S... KHÔNG CHO PHÉP BƯỚC QUA..."
+}, {
+"portrait": "kcd",
+"speaker": "Kiên Côn Đồ (Cuồng Nộ)",
+"text": "GÀOOO! MỌI KÝ ỨC ĐÃ BỊ XÓA SẠCH — ĐỪNG HÒNG THOÁT KHỎI ĐÂY!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Không thể nào... Neo đã bị tẩy não mắt đỏ và KCD cũng mất kiểm soát! Galaxy AI, F — tuyệt đối không được hạ sát họ, chỉ cần làm họ suy yếu để tôi đưa chip ký ức của Neo vào lại!"
+}])

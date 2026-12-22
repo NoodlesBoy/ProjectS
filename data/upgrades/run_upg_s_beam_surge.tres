@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_sbeam_surge"]
+
+[resource]
+script = ExtResource("1_sbeam_surge")
+id = "upg_s_beam_surge"
+name = "Xung Điện S-Beam"
+description_template = "+25% sát thương & -10% hồi chiêu Gươm S-Beam mỗi cấp."
+icon_path = "res://assets/icons/upg_s_beam_surge.png"
+max_level = 4
+category = "offense"
+rarity = 2
+effects_per_level = {
+"s_beam_cooldown_reduction_pct": 0.1,
+"s_beam_damage_pct": 0.25
+}
+required_permanent_upgrade_id = "perm_s3_s_beam"

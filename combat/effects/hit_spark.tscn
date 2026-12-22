@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/effects/hit_spark.gd" id="1_script"]
+
+[node name="HitSpark" type="CPUParticles2D"]
+z_index = 35
+emitting = false
+amount = 9
+lifetime = 0.24
+one_shot = true
+explosiveness = 0.92
+randomness = 0.25
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 55.0
+initial_velocity_max = 135.0
+damping_min = 180.0
+damping_max = 260.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(0.42, 0.88, 1, 1)
+script = ExtResource("1_script")

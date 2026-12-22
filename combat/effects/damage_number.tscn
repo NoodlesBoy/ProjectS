@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://combat/effects/damage_number.gd" id="1_script"]
+[ext_resource type="Font" path="res://ui/theme/font_head.tres" id="2_font"]
+
+[node name="DamageNumber" type="Node2D"]
+z_index = 40
+script = ExtResource("1_script")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -84.0
+offset_top = -22.0
+offset_right = 84.0
+offset_bottom = 22.0
+pivot_offset = Vector2(84, 22)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.031, 0.027, 0.078, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 18
+text = "22"
+horizontal_alignment = 1
+vertical_alignment = 1

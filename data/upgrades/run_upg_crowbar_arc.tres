@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_0i3ku"]
+
+[resource]
+script = ExtResource("1_0i3ku")
+id = "upg_crowbar_arc"
+name = "Quét Rộng 360"
+description_template = "+35° cung đánh & +14% tầm đánh Xà Beng mỗi cấp."
+icon_path = "res://assets/icons/upg_arc.png"
+max_level = 4
+category = "offense"
+rarity = 0
+effects_per_level = {
+"arc_deg_flat": 35.0,
+"range_pct": 0.14
+}

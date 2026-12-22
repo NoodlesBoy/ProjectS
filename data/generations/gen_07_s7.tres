@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_u5rne"]
+
+[resource]
+script = ExtResource("1_u5rne")
+id = "s7"
+index = 7
+code = "S7"
+region_name = "Miền Tây"
+feature_name = "Dual Pixel"
+permanent_upgrade_id = "perm_s7_dual_pixel"
+permanent_upgrade_name = "Dual Pixel — Tăng tốc độ tấn công & Chí mạng"
+permanent_upgrade_desc = "Tăng +12% tốc độ tấn công, +15% tốc độ di chuyển, +4% tỉ lệ chí mạng và +0.15 giây bất tử sau khi trúng đòn."
+suggested_item = "AI Input Giúp"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S7: Rừng tràm Trà Sư An Giang, rương dưới cây cổ thụ, Dual Pixel và lời cảnh báo của KCC."

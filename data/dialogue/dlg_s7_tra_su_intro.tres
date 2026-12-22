@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s7_tra_su_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Chúng ta đã vào sâu trong rừng tràm Trà Sư An Giang. Cảm biến ghi nhận bầy rắn cơ giới và côn trùng bay quanh gốc cây cổ thụ khổng lồ phía trước!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Dưới tán cây lớn đó có luồng năng lượng rất mạnh. Tôi sẽ dọn sạch đám hộ vệ quanh cây cổ thụ để mở rương."
+}])

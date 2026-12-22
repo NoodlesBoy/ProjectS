@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_yn2iy"]
+
+[resource]
+script = ExtResource("1_yn2iy")
+id = "perm_s26_privacy_display"
+generation_id = "s26"
+name = "Bộ Đệm Pha Ngắn (Privacy Display)"
+item_name = "Bộ Đệm Pha Ngắn"
+description = "Tích hợp nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn: +0.45 giây bất tử sau khi trúng đòn, tránh bị sốc sát thương liên tiếp."
+category = "defense"
+stat_modifiers = {
+"invuln_bonus_sec": 0.45
+}
+is_canon = true
+notes = "S26: Thay thế cơ chế Ẩn bằng nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn (+0.45s i-frames sau khi trúng đòn)."

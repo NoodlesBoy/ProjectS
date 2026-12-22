@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_tsg7q"]
+
+[resource]
+script = ExtResource("1_tsg7q")
+id = "perm_s23_nightography"
+generation_id = "s23"
+name = "Phát sáng"
+item_name = "Khả năng phát sáng"
+description = "Kích hoạt quầng sáng Chiến thần bóng đêm 200MP xua tan bóng tối và tăng +5% tỉ lệ chí mạng."
+category = "visual"
+stat_modifiers = {
+"crit_chance_pct": 0.05,
+"night_vision": 1.0
+}
+is_canon = true
+notes = "Đã chốt S23: Chiến thần bóng đêm + 200MP, nhìn trong map tối và +5% tỉ lệ chí mạng."

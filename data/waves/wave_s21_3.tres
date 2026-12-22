@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/wave_data.gd" id="1_wd"]
+
+[resource]
+script = ExtResource("1_wd")
+mission_id = "s21"
+wave_index = 3
+start_time = 108.0
+end_time = 170.0
+spawn_interval = 0.58
+max_active = 54
+enemy_weights = {
+"enemy_riot_mech": 0.32,
+"enemy_shadow_drone": 0.34,
+"enemy_tunnel_ambusher": 0.34
+}

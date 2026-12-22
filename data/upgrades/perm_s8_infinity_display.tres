@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_1p4wn"]
+
+[resource]
+script = ExtResource("1_1p4wn")
+id = "perm_s8_infinity_display"
+generation_id = "s8"
+name = "Màn Hình Vô Cực"
+item_name = "AI Input giúp"
+description = "Mở rộng góc nhìn camera chiến trường (+0.14 zoom out) để quan sát phục kích."
+category = "visual"
+stat_modifiers = {
+"camera_zoom_out": 0.14
+}
+is_canon = true
+notes = "Đã chốt S8: Màn Hình Vô Cực, mở rộng góc nhìn camera +0.14."

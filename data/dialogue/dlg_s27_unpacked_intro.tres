@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s27_unpacked_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Sân khấu LIVEEVENT UNPACKED... toàn bộ hành trình từ S1 tới S26 đều dẫn tới khoảnh khắc này."
+}, {
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Súng S-Pen và thanh kiếm của tôi luôn sát cánh cùng cậu, Sam!"
+}, {
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "Cùng mở khóa Kỷ Nguyên Galaxy Mới nào!"
+}])

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_2dccu"]
+
+[resource]
+script = ExtResource("1_2dccu")
+id = "s4"
+index = 4
+code = "S4"
+region_name = "Bãi biển / Đà Nẵng"
+feature_name = "Kính cường lực"
+permanent_upgrade_id = "perm_s4_gorilla_glass"
+permanent_upgrade_name = "Kính cường lực — Tăng khả năng chống chịu"
+permanent_upgrade_desc = "Tăng giáp và HP tối đa cho Sam."
+suggested_item = "Mũ bảo hiểm full-face"
+is_playable_in_build = true
+notes = "Đã chốt liên kết nâng cấp/vật phẩm (Thông số tạm)"

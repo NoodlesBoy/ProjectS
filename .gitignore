@@ -1,0 +1,23 @@
+# Godot 4 generated cache
+.godot/
+
+# Local build outputs
+builds/
+export/
+*.exe
+*.pck
+*.wasm
+*.zip
+*.rar
+*.7z
+
+# Agent/tool scratch & test artifacts
+.agent_out/
+.agent_out/collab/
+.forge/
+*.tmp
+*.log
+
+# Collaboration local config & bundles
+tools/collab/local_paths.json
+chronicles_of_s_*.zip

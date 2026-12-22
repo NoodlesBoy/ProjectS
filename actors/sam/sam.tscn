@@ -1,0 +1,81 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://actors/sam/sam.gd" id="1_sam"]
+[ext_resource type="Script" path="res://combat/weapons/crowbar_weapon.gd" id="2_crowbar"]
+[ext_resource type="Script" path="res://combat/weapons/s_beam_weapon.gd" id="3_s_beam"]
+[ext_resource type="Script" path="res://combat/weapons/s_pen_weapon.gd" id="4_s_pen"]
+[ext_resource type="Script" path="res://combat/weapons/galaxy_ai_drone_weapon.gd" id="5_drone"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sam"]
+radius = 12.0
+
+[node name="Sam" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_sam")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_sam")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+z_index = 2
+texture_filter = 1
+offset = Vector2(0, -22)
+scale = Vector2(1, 1)
+
+[node name="WeaponVisualSprite" type="Sprite2D" parent="."]
+visible = false
+z_index = 3
+texture_filter = 4
+offset = Vector2(0, -22)
+scale = Vector2(1, 1)
+hframes = 8
+vframes = 3
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="CrowbarWeapon" type="Node2D" parent="."]
+script = ExtResource("2_crowbar")
+
+[node name="SBeamWeapon" type="Node2D" parent="."]
+script = ExtResource("3_s_beam")
+
+[node name="SPenWeapon" type="Node2D" parent="."]
+script = ExtResource("4_s_pen")
+
+[node name="GalaxyAiDroneWeapon" type="Node2D" parent="."]
+script = ExtResource("5_drone")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+process_callback = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 9.0
+
+[node name="HealthBar" type="Node2D" parent="."]
+position = Vector2(0, 30)
+z_index = 20
+
+[node name="Bg" type="ColorRect" parent="HealthBar"]
+offset_left = -18.0
+offset_top = -3.0
+offset_right = 18.0
+offset_bottom = 3.0
+mouse_filter = 2
+color = Color(0.0313726, 0.027451, 0.0784314, 1)
+
+[node name="Track" type="ColorRect" parent="HealthBar"]
+offset_left = -17.0
+offset_top = -2.0
+offset_right = 17.0
+offset_bottom = 2.0
+mouse_filter = 2
+color = Color(0.0862745, 0.101961, 0.231373, 1)
+
+[node name="Fill" type="ColorRect" parent="HealthBar"]
+offset_left = -17.0
+offset_top = -2.0
+offset_right = 17.0
+offset_bottom = 2.0
+mouse_filter = 2
+color = Color(0.901961, 0.223529, 0.388235, 1)

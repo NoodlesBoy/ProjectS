@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_cbm"]
+
+[resource]
+script = ExtResource("1_cbm")
+id = "upg_crowbar_mastery"
+name = "Xà Beng Cấp Cao"
+description_template = "Nâng cấp trực tiếp Xà Beng bảo trì: +18% sát thương và +6% tầm đánh mỗi cấp."
+icon_path = "res://assets/icons/weapon_crowbar.png"
+max_level = 4
+category = "weapon"
+rarity = 1
+effects_per_level = {
+"crowbar_damage_pct": 0.18,
+"crowbar_range_pct": 0.06
+}

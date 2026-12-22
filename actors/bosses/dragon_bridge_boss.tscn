@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://actors/bosses/dragon_bridge_boss.gd" id="1_dboss"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_db_body"]
+radius = 46.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_db_hitbox"]
+radius = 56.0
+
+[node name="DragonBridgeBoss" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1_dboss")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_db_body")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+offset = Vector2(0, -12)
+scale = Vector2(1, 1)
+hframes = 4
+vframes = 2
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="BodyPoly" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.95, 0.72, 0.16, 1)
+polygon = PackedVector2Array(-54, -36, 48, -42, 62, 12, 34, 46, -48, 42)
+
+[node name="CrestPoly" type="Polygon2D" parent="FallbackVisual"]
+color = Color(1, 0.38, 0.14, 1)
+polygon = PackedVector2Array(-18, -56, 22, -50, 38, -24, -12, -22)
+
+[node name="HitboxArea" type="Area2D" parent="."]
+collision_layer = 16
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitboxArea"]
+shape = SubResource("CircleShape2D_db_hitbox")

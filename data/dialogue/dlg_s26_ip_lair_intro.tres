@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s26_ip_lair_intro"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "neo",
+"speaker": "Neo",
+"text": "Đây chính là Hang Ổ IP! Lực lượng tinh nhuệ của chúng đang đổ ra từ mọi hướng!"
+}, {
+"portrait": "f_upgraded",
+"speaker": "F",
+"text": "Có cả Sam, Neo và Galaxy AI cùng chiến đấu — đội hình mạnh nhất của chúng ta cuối cùng đã tập hợp đầy đủ!"
+}, {
+"portrait": "galaxy_ai",
+"speaker": "Galaxy AI",
+"text": "Phát hiện công nghệ Privacy Display của S26 ngay trong lõi hang ổ — nâng cấp vĩnh viễn Bộ Đệm Pha Ngắn sẽ tăng thời gian bất tử sau khi trúng đòn giúp cậu tránh sốc sát thương!"
+}])

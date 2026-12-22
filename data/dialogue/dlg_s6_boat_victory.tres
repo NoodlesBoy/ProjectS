@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlg"]
+
+[resource]
+script = ExtResource("1_dlg")
+id = "dlg_s6_boat_victory"
+is_canon = true
+lines = Array[Dictionary]([{
+"portrait": "old_man",
+"speaker": "Ông Lão Chèo Thuyền",
+"text": "Tuyệt vời quá! Cảm ơn Sam nhiều lắm! Nhờ cậu mà chiếc ghe hàng đã qua tới bờ bên kia bình an vô sự!"
+}, {
+"portrait": "old_man",
+"speaker": "Ông Lão Chèo Thuyền",
+"text": "Tôi có món quà nhỏ này tặng riêng cho cậu: mảnh ghép Galaxy S6 cùng chiếc Khiên Giáp Miền Tây để cậu vững vàng trước những kẻ thù mạnh phía trước!"
+}, {
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Mảnh ghép Galaxy S6 & Khiên Giáp đã đồng bộ! Màn Hình Cong mở khóa Quét Rộng 360°, +2 giáp, +25 HP tối đa và +12% tầm đánh — Cổng Thoát sang S7 Rừng Tràm Trà Sư đã mở!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Cảm ơn bác rất nhiều! Có mảnh S6 và chiếc Khiên mới này rồi, tiến sang Rừng Tràm Trà Sư thôi!"
+}])

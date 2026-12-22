@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://world/s3_beam_pickup.gd" id="1_s3bp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s3bp"]
+radius = 28.0
+
+[node name="S3BeamPickup" type="Area2D"]
+collision_layer = 64
+collision_mask = 2
+script = ExtResource("1_s3bp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_s3bp")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+scale = Vector2(0.95, 0.95)
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="PhoneBody" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.14, 0.22, 0.34, 1)
+polygon = PackedVector2Array(-10, -16, 10, -16, 10, 16, -10, 16)
+
+[node name="BeamCore" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.28, 0.94, 1, 1)
+polygon = PackedVector2Array(-6, -11, 6, -11, 6, 11, -6, 11)

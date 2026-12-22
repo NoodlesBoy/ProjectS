@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_cbujm"]
+
+[resource]
+script = ExtResource("1_cbujm")
+id = "enemy_spark_runner"
+name = "Mạch Xung Nhanh"
+role = "runner"
+max_hp = 18.0
+move_speed = 132.0
+contact_damage = 7.0
+xp_value = 12
+sprite_path = "res://assets/sprites/enemy_runner.png"
+radius = 11.0
+fire_interval = 0.0
+preferred_range = 0.0

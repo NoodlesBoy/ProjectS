@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://world/mekong_fruit_boat.gd" id="1_boat"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_top"]
+size = Vector2(792, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bot"]
+size = Vector2(792, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_left"]
+size = Vector2(36, 420)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_right"]
+size = Vector2(36, 420)
+
+[node name="MekongFruitBoat" type="Node2D"]
+z_index = -2
+script = ExtResource("1_boat")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 4
+
+[node name="HullWalls" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="TopWall" type="CollisionShape2D" parent="HullWalls"]
+position = Vector2(0, -92)
+shape = SubResource("RectangleShape2D_top")
+
+[node name="BottomWall" type="CollisionShape2D" parent="HullWalls"]
+position = Vector2(0, 92)
+shape = SubResource("RectangleShape2D_bot")
+
+[node name="LeftWall" type="CollisionShape2D" parent="HullWalls"]
+position = Vector2(-298, 0)
+shape = SubResource("RectangleShape2D_left")
+
+[node name="RightWall" type="CollisionShape2D" parent="HullWalls"]
+position = Vector2(308, 0)
+shape = SubResource("RectangleShape2D_right")

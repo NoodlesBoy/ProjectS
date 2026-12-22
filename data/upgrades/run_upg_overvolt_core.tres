@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_ovv"]
+
+[resource]
+script = ExtResource("1_ovv")
+id = "upg_overvolt_core"
+name = "Lõi Quá Áp"
+description_template = "+12% sát thương toàn bộ vũ khí mỗi cấp."
+icon_path = "res://assets/icons/upg_overvolt_core.png"
+max_level = 5
+category = "offense"
+rarity = 2
+effects_per_level = {
+"damage_pct": 0.12
+}

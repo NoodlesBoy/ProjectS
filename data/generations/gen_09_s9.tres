@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_cy0wk"]
+
+[resource]
+script = ExtResource("1_cy0wk")
+id = "s9"
+index = 9
+code = "S9"
+region_name = "Chợ điện tử"
+feature_name = "Khẩu Độ Kép"
+permanent_upgrade_id = "perm_s9_dual_aperture"
+permanent_upgrade_name = "Khẩu Độ Kép — Tăng tốc độ tấn công"
+permanent_upgrade_desc = "Tăng +12% tốc độ tấn công toàn bộ vũ khí và +1.5 giáp hông từ bộ giáp Eo 2 / 2 kiếm."
+suggested_item = "Eo 2 / 2 kiếm"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S9: Bãi phế liệu Chợ điện tử, quái không đầu và nâng cấp giáp Eo 2 / 2 kiếm."

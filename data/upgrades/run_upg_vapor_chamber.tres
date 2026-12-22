@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_vap"]
+
+[resource]
+script = ExtResource("1_vap")
+id = "upg_vapor_chamber"
+name = "Buồng Tản Nhiệt Hơi"
+description_template = "-8% thời gian hồi chiêu cho toàn bộ vũ khí mỗi cấp."
+icon_path = "res://assets/icons/upg_vapor_chamber.png"
+max_level = 5
+category = "utility"
+rarity = 1
+effects_per_level = {
+"cooldown_reduction_pct": 0.08
+}

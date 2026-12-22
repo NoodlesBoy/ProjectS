@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GenerationData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/generation_data.gd" id="1_tnhu8"]
+
+[resource]
+script = ExtResource("1_tnhu8")
+id = "s25"
+index = 16
+code = "S25"
+region_name = "Hang ổ của iPhone"
+feature_name = "Khung viền Titanium"
+permanent_upgrade_id = "perm_s25_titanium_shield"
+permanent_upgrade_name = "Khiên nâng cấp — Khung viền Titanium"
+permanent_upgrade_desc = "Nâng cấp khiên Titanium (+3.0 giáp, +40 HP tối đa) giảm 50% sát thương đòn Boss mỗi 5 giây."
+suggested_item = "Khiên kim loại"
+is_playable_in_build = true
+is_item_canon = true
+notes = "Đã chốt S25: Phòng nghiên cứu cũ, Sam bị thương, Neo mắt đỏ, KCD cuồng nộ và hội ngộ cả đội."

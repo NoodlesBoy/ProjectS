@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_bak"]
+
+[resource]
+script = ExtResource("1_bak")
+id = "upg_backup_firmware"
+name = "Sao Lưu Khẩn Cấp"
+description_template = "+1 lượt hồi sinh (hồi 50% HP, bất tử 2 giây & đẩy lùi địch khi cạn máu)."
+icon_path = "res://assets/icons/upg_backup_firmware.png"
+max_level = 2
+category = "defense"
+rarity = 3
+effects_per_level = {
+"revivals": 1.0
+}

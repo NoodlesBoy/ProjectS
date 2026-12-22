@@ -1,0 +1,158 @@
+{
+  "addons/gut/versions.json": {
+    "mtime": 1796104079.2463617,
+    "seen": 1796871329.4942954,
+    "ast_hash": "41c1e6c09b598d2ca8ea42fb4cf98e73",
+    "semantic_hash": "41c1e6c09b598d2ca8ea42fb4cf98e73"
+  },
+  "data/i18n/translations.json": {
+    "mtime": 1796885833.609014,
+    "seen": 1796888069.4826767,
+    "ast_hash": "0b3d6ed32240a030999b6506c00e1a71",
+    "semantic_hash": "0b3d6ed32240a030999b6506c00e1a71"
+  },
+  "tests/run_e2e.ps1": {
+    "mtime": 1796104565.6966667,
+    "seen": 1796871329.4943619,
+    "ast_hash": "404eb68f695e1149f197b4ee6b06d655",
+    "semantic_hash": "404eb68f695e1149f197b4ee6b06d655"
+  },
+  "README.md": {
+    "mtime": 1796118255.79534,
+    "seen": 1796871329.4944136,
+    "ast_hash": "fff9b1629d255ae09eb5d1d41362474a",
+    "semantic_hash": "fff9b1629d255ae09eb5d1d41362474a"
+  },
+  "addons/gut/LICENSE.md": {
+    "mtime": 1796104079.1533642,
+    "seen": 1796871329.4944153,
+    "ast_hash": "b6e6691ad140993e8e16b6a888431f9c",
+    "semantic_hash": ""
+  },
+  "addons/gut/double_templates/double_data_template.txt": {
+    "mtime": 1796104079.1552155,
+    "seen": 1796871329.4944172,
+    "ast_hash": "fdae0cf08572faeab9a88d600f103d04",
+    "semantic_hash": ""
+  },
+  "addons/gut/double_templates/function_template.txt": {
+    "mtime": 1796104079.1552155,
+    "seen": 1796871329.4944186,
+    "ast_hash": "dbaff5c50962124e896789e4abd3773a",
+    "semantic_hash": ""
+  },
+  "addons/gut/double_templates/init_template.txt": {
+    "mtime": 1796104079.1552155,
+    "seen": 1796871329.4944205,
+    "ast_hash": "046b52d5551f82dd93329ae535b4a8e2",
+    "semantic_hash": ""
+  },
+  "addons/gut/double_templates/script_template.txt": {
+    "mtime": 1796104079.1552155,
+    "seen": 1796871329.4944217,
+    "ast_hash": "77317e305f5c1214ba55bd7f0cf8a104",
+    "semantic_hash": ""
+  },
+  "addons/gut/double_templates/singleton_template.txt": {
+    "mtime": 1796104079.1659582,
+    "seen": 1796871329.4944234,
+    "ast_hash": "ebfd02af3e936b3dfdf9920bc0c18c40",
+    "semantic_hash": ""
+  },
+  "addons/gut/fonts/OFL.txt": {
+    "mtime": 1796104079.1811638,
+    "seen": 1796871329.4944248,
+    "ast_hash": "10119ab06bfc80b22eae36625b860f7b",
+    "semantic_hash": ""
+  },
+  "assets/ASSET_MANIFEST.md": {
+    "mtime": 1796885914.4587617,
+    "seen": 1796888069.4828265,
+    "ast_hash": "2a2964dd5e1ad57d46d5071039f8c5f7",
+    "semantic_hash": "2a2964dd5e1ad57d46d5071039f8c5f7"
+  },
+  "assets/fonts/OFL-Inter-LICENSE.txt": {
+    "mtime": 1790705578.0,
+    "seen": 1796871329.49443,
+    "ast_hash": "424d5437e785abcffbd252f6ba352328",
+    "semantic_hash": ""
+  },
+  "docs/ARCHITECTURE.md": {
+    "mtime": 1796118331.781038,
+    "seen": 1796871329.4944315,
+    "ast_hash": "1a0f6e98bd6fa6171ed73c2abb6df8e3",
+    "semantic_hash": "1a0f6e98bd6fa6171ed73c2abb6df8e3"
+  },
+  "docs/CAMPAIGN_17.md": {
+    "mtime": 1796118256.4948564,
+    "seen": 1796871329.4944332,
+    "ast_hash": "139b304a358a32d28287a66626fe1f7a",
+    "semantic_hash": "139b304a358a32d28287a66626fe1f7a"
+  },
+  "docs/GDD.md": {
+    "mtime": 1796118332.4994886,
+    "seen": 1796871329.4944348,
+    "ast_hash": "1573ffd00435514865d32b8ac4c10729",
+    "semantic_hash": "1573ffd00435514865d32b8ac4c10729"
+  },
+  "docs/HANDOVER.md": {
+    "mtime": 1796118331.092788,
+    "seen": 1796871329.4944363,
+    "ast_hash": "e9e6045d6e3400d1cf43575479a4b14c",
+    "semantic_hash": "e9e6045d6e3400d1cf43575479a4b14c"
+  },
+  "docs/RESOURCE_GUIDE.md": {
+    "mtime": 1796118257.216171,
+    "seen": 1796871329.494438,
+    "ast_hash": "2fd7612904d41fb3f40bd8f35b1fdd10",
+    "semantic_hash": "2fd7612904d41fb3f40bd8f35b1fdd10"
+  },
+  "assets/audio/bgm_boss_danang.wav": {
+    "mtime": 1796152367.0410361,
+    "seen": 1796888069.4831078,
+    "ast_hash": "79c6c9cf8c7eeb8052b5ecf2edee3a05",
+    "semantic_hash": "79c6c9cf8c7eeb8052b5ecf2edee3a05"
+  },
+  "assets/audio/bgm_boss_neo.wav": {
+    "mtime": 1796104936.1778865,
+    "seen": 1796888069.4831092,
+    "ast_hash": "e984d6da364f41248a72dd0e522ff47b",
+    "semantic_hash": "e984d6da364f41248a72dd0e522ff47b"
+  },
+  "assets/audio/bgm_combat_danang.wav": {
+    "mtime": 1796152366.8816333,
+    "seen": 1796888069.4831102,
+    "ast_hash": "7ffdf757616a16f71825959f0d474004",
+    "semantic_hash": "7ffdf757616a16f71825959f0d474004"
+  },
+  "assets/audio/bgm_combat_rd.wav": {
+    "mtime": 1796104935.9868772,
+    "seen": 1796888069.4831111,
+    "ast_hash": "d5f51710d7c1b86be3c05eee3dc4ef32",
+    "semantic_hash": "d5f51710d7c1b86be3c05eee3dc4ef32"
+  },
+  "assets/audio/bgm_menu.wav": {
+    "mtime": 1796104935.5725079,
+    "seen": 1796888069.4831133,
+    "ast_hash": "0ffc68b357fcc511a2dd0c289c647de7",
+    "semantic_hash": "0ffc68b357fcc511a2dd0c289c647de7"
+  },
+  "assets/audio/neo_dash.wav": {
+    "mtime": 1796104936.1828914,
+    "seen": 1796888069.4831142,
+    "ast_hash": "ace16c5775b9c00d95f5aefa9a36e40b",
+    "semantic_hash": "ace16c5775b9c00d95f5aefa9a36e40b"
+  },
+  "assets/audio/neo_pacify.wav": {
+    "mtime": 1796104936.1863964,
+    "seen": 1796888069.4831154,
+    "ast_hash": "bd80324a029f1750cb37068230a0d644",
+    "semantic_hash": "bd80324a029f1750cb37068230a0d644"
+  },
+  "assets/audio/neo_telegraph.wav": {
+    "mtime": 1796104936.181892,
+    "seen": 1796888069.4831164,
+    "ast_hash": "18a5c23bfa4491725779414eccc00fe5",
+    "semantic_hash": "18a5c23bfa4491725779414eccc00fe5"
+  }
+}

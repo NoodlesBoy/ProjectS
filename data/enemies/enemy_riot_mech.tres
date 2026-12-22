@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_riot_mech"
+name = "Robot Chống Bạo Động"
+role = "heavy"
+max_hp = 190.0
+move_speed = 80.0
+contact_damage = 24.0
+knockback_resist = 0.72
+xp_value = 44
+sprite_path = "res://assets/sprites/enemy_riot_mech.png"
+radius = 23.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

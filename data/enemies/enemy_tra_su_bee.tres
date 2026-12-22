@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_tra_su_bee"
+name = "Ong Bắn Kim Độc"
+role = "ranged"
+max_hp = 60.0
+move_speed = 92.0
+contact_damage = 12.0
+knockback_resist = 0.1
+xp_value = 24
+sprite_path = "res://assets/sprites/enemy_tra_su_bee.png"
+radius = 14.0
+shoots_projectiles = true
+fire_interval = 2.15
+preferred_range = 250.0
+is_prototype_proposal = false

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_sbeam_arc"]
+
+[resource]
+script = ExtResource("1_sbeam_arc")
+id = "upg_s_beam_arc"
+name = "Quét Rộng S-Beam"
+description_template = "+30° cung chém & +15% tầm quét Gươm S-Beam mỗi cấp."
+icon_path = "res://assets/icons/upg_s_beam_arc.png"
+max_level = 4
+category = "offense"
+rarity = 1
+effects_per_level = {
+"s_beam_arc_deg_flat": 30.0,
+"s_beam_range_pct": 0.15
+}
+required_permanent_upgrade_id = "perm_s3_s_beam"

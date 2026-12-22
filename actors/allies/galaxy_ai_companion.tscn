@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://actors/allies/galaxy_ai_companion.gd" id="1_gai"]
+
+[node name="GalaxyAiCompanion" type="Node2D"]
+z_index = 3
+script = ExtResource("1_gai")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 4
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="OuterHex" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.24, 0.86, 1, 0.88)
+polygon = PackedVector2Array(0, -14, 12, -7, 12, 7, 0, 14, -12, 7, -12, -7)
+
+[node name="InnerStar" type="Polygon2D" parent="FallbackVisual"]
+color = Color(1, 1, 1, 0.96)
+polygon = PackedVector2Array(0, -8, 3, -3, 8, 0, 3, 3, 0, 8, -3, 3, -8, 0, -3, -3)

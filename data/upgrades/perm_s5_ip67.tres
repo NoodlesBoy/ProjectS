@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_1orvb"]
+
+[resource]
+script = ExtResource("1_1orvb")
+id = "perm_s5_ip67"
+generation_id = "s5"
+name = "Kháng nước IP67"
+item_name = "Giáp thân"
+description = "Tăng khả năng chống chịu vĩnh viễn."
+category = "defense"
+stat_modifiers = {
+"armor_flat": 1.0,
+"max_hp_flat": 20.0
+}
+notes = "Đề xuất tạm cho S5: liên kết tăng chống chịu & Giáp thân đã chốt; thông số cụ thể chưa chốt."

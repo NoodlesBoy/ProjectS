@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_p2yqv"]
+
+[resource]
+script = ExtResource("1_p2yqv")
+id = "upg_crowbar_force"
+name = "Đòn Đẩy Mạnh"
+description_template = "+28% sát thương & +25% đẩy lùi Xà Beng mỗi cấp."
+icon_path = "res://assets/icons/upg_damage.png"
+max_level = 5
+category = "offense"
+rarity = 0
+effects_per_level = {
+"damage_pct": 0.28,
+"knockback_pct": 0.25
+}

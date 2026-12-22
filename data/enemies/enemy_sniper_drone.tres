@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_sniper_drone"
+name = "Drone Bắn Tỉa Tầng Cao"
+role = "ranged"
+max_hp = 86.0
+move_speed = 82.0
+contact_damage = 16.0
+knockback_resist = 0.25
+xp_value = 34
+sprite_path = "res://assets/sprites/enemy_sniper_drone.png"
+radius = 16.0
+shoots_projectiles = true
+fire_interval = 1.85
+preferred_range = 285.0
+is_prototype_proposal = false

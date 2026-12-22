@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_mekong_giant_catfish"
+name = "Cá Tra Khổng Lồ 2 Râu"
+role = "ranged"
+max_hp = 160.0
+move_speed = 64.0
+contact_damage = 14.0
+knockback_resist = 0.55
+xp_value = 120
+sprite_path = "res://assets/sprites/enemy_mekong_giant_catfish.png"
+radius = 22.0
+shoots_projectiles = true
+fire_interval = 2.6
+preferred_range = 175.0
+is_prototype_proposal = false

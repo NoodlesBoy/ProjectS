@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/mission_data.gd" id="1_s3m"]
+
+[resource]
+script = ExtResource("1_s3m")
+id = "s3"
+generation_id = "s3"
+title = "Màn 03 — S3: Bãi Biển Mỹ Khê"
+subtitle = "Thu hồi Galaxy S3 và đẩy lùi dị vật ven biển Đà Nẵng"
+region_name = "Bãi biển / Đà Nẵng"
+duration_sec = 142.5
+antenna_spawn_time = 42.0
+arena_half_size = Vector2(2048, 550)

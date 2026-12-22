@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_l6tmp"]
+
+[resource]
+script = ExtResource("1_l6tmp")
+id = "perm_s2_slim_design"
+generation_id = "s2"
+name = "Thiết kế mỏng"
+item_name = "Giáp chân"
+description = "Tăng tốc độ di chuyển cơ bản vĩnh viễn."
+category = "mobility"
+stat_modifiers = {
+"move_speed_pct": 0.12
+}
+is_canon = true
+notes = "Liên kết tính năng-nâng cấp & vật phẩm Giáp chân đã chốt; giá trị move_speed_pct=0.12 là thông số tạm cho prototype."

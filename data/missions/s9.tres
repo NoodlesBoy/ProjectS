@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/mission_data.gd" id="1_s9m"]
+
+[resource]
+script = ExtResource("1_s9m")
+id = "s9"
+generation_id = "s9"
+title = "Màn 09 — S9: Bãi Phế Liệu Điện Tử"
+subtitle = "Dọn sạch quái không đầu và thu hồi giáp Eo 2 / 2 kiếm S9"
+region_name = "Chợ điện tử"
+duration_sec = 150.0
+antenna_spawn_time = 52.0
+arena_half_size = Vector2(1280, 960)

@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://world/kcc_npc.gd" id="1_kcc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 12.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_prox"]
+radius = 72.0
+
+[node name="KccNpc" type="Node2D"]
+script = ExtResource("1_kcc")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="Shadow" type="Polygon2D" parent="FallbackVisual"]
+position = Vector2(0, 26)
+color = Color(0, 0, 0, 0.4)
+polygon = PackedVector2Array(-12, -4, 12, -4, 14, 4, -14, 4)
+
+[node name="Body" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.16, 0.18, 0.24, 1)
+polygon = PackedVector2Array(-10, -14, 10, -14, 12, 20, -12, 20)
+
+[node name="Head" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.92, 0.76, 0.62, 1)
+polygon = PackedVector2Array(-8, -28, 8, -28, 9, -14, -9, -14)
+
+[node name="BodyCollider" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyCollider"]
+position = Vector2(0, 14)
+shape = SubResource("CircleShape2D_body")
+
+[node name="ProximityArea" type="Area2D" parent="."]
+collision_layer = 64
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ProximityArea"]
+shape = SubResource("CircleShape2D_prox")

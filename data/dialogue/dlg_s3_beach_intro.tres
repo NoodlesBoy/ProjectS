@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlgs3i"]
+
+[resource]
+script = ExtResource("1_dlgs3i")
+id = "dlg_s3_beach_intro"
+is_canon = false
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Sam, ta đã tới bờ biển Mỹ Khê ở Đà Nẵng rồi! Tín hiệu Galaxy S3 đang phát ra từ giữa bãi cát bị máy dị biến phong tỏa."
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Đã nhận tín hiệu. Tôi sẽ dọn sạch đám cua cơ khí và giữ vững đội hình cho tới khi tìm thấy Galaxy S3."
+}])

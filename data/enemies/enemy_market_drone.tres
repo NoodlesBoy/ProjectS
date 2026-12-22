@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_market_drone"
+name = "Drone Chợ Nổi Bắn Tia"
+role = "ranged"
+max_hp = 56.0
+move_speed = 82.0
+contact_damage = 11.0
+knockback_resist = 0.15
+xp_value = 22
+sprite_path = "res://assets/sprites/enemy_market_drone.png"
+radius = 15.0
+shoots_projectiles = true
+fire_interval = 2.3
+preferred_range = 240.0
+is_prototype_proposal = false

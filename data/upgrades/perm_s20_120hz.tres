@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_v44be"]
+
+[resource]
+script = ExtResource("1_v44be")
+id = "perm_s20_120hz"
+generation_id = "s20"
+name = "120Hz"
+item_name = "AI Input Giúp"
+description = "Đồng bộ tần số 120Hz giúp tăng +15% tốc độ tấn công vĩnh viễn."
+category = "attack_speed"
+stat_modifiers = {
+"attack_speed_pct": 0.15
+}
+is_canon = true
+notes = "Đã chốt S20: 120Hz, AI Input Giúp và +15% tốc độ tấn công."

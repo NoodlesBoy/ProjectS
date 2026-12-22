@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_oi1r4"]
+
+[resource]
+script = ExtResource("1_oi1r4")
+id = "perm_s1_super_amoled"
+generation_id = "s1"
+name = "Super AMOLED"
+item_name = "Galaxy S1"
+description = "Mở màu thế giới vĩnh viễn — Khôi phục toàn bộ phổ màu rực rỡ của thế giới Chronicles of S."
+category = "visual"
+stat_modifiers = {
+"unlock_world_color": 1.0
+}
+is_canon = true
+notes = "Đã chốt (R3 Màn 01 S1)."

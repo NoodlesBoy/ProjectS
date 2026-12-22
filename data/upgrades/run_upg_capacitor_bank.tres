@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_cap"]
+
+[resource]
+script = ExtResource("1_cap")
+id = "upg_capacitor_bank"
+name = "Tụ Điện Siêu Bền"
+description_template = "+15% thời gian tồn tại của tia laser, vùng nhiệt & hiệu ứng kỹ năng mỗi cấp."
+icon_path = "res://assets/icons/upg_capacitor_bank.png"
+max_level = 4
+category = "offense"
+rarity = 1
+effects_per_level = {
+"duration_pct": 0.15
+}

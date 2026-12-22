@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DialogueData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/dialogue_data.gd" id="1_dlgs4u"]
+
+[resource]
+script = ExtResource("1_dlgs4u")
+id = "dlg_s4_helmet_unlock"
+is_canon = false
+lines = Array[Dictionary]([{
+"portrait": "kcc",
+"speaker": "Kiên Cún Con",
+"text": "Kính cường lực đã tiến hóa thành Mũ bảo hiểm full-face! Giáp và sinh lực tối đa của ngươi vừa tăng lên ngay lập tức!"
+}, {
+"portrait": "sam",
+"speaker": "Sam",
+"text": "Khả năng chịu đòn đã được tăng cường. Phía trước là Cầu Rồng — chuẩn bị đột phá thôi."
+}])

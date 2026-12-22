@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_gld"]
+
+[resource]
+script = ExtResource("1_gld")
+id = "upg_gold_scraper"
+name = "Chip Đào Vàng"
+description_template = "+12% lượng Vàng nhận được từ quái và rương mỗi cấp."
+icon_path = "res://assets/icons/upg_gold_scraper.png"
+max_level = 5
+category = "utility"
+rarity = 1
+effects_per_level = {
+"gold_gain_pct": 0.12
+}

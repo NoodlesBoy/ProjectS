@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/enemy_data.gd" id="1_ed"]
+
+[resource]
+script = ExtResource("1_ed")
+id = "enemy_mekong_croc"
+name = "Cá Sấu Sông Cửu Long"
+role = "chaser"
+max_hp = 88.0
+move_speed = 86.0
+contact_damage = 16.0
+knockback_resist = 0.45
+xp_value = 28
+sprite_path = "res://assets/sprites/enemy_mekong_croc.png"
+radius = 22.0
+shoots_projectiles = false
+fire_interval = 0.0
+preferred_range = 0.0
+is_prototype_proposal = false

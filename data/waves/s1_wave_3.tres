@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/wave_data.gd" id="1_kx85c"]
+
+[resource]
+script = ExtResource("1_kx85c")
+wave_index = 3
+start_time = 105.0
+end_time = 165.0
+spawn_interval = 0.85
+max_active = 34
+enemy_weights = {
+"enemy_chassis_heavy": 0.26,
+"enemy_drone_chaser": 0.2,
+"enemy_spark_runner": 0.42,
+"enemy_turret_probe": 0.12
+}

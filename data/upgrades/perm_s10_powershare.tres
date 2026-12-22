@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_kieru"]
+
+[resource]
+script = ExtResource("1_kieru")
+id = "perm_s10_powershare"
+generation_id = "s10"
+name = "Wireless Power Share"
+item_name = "AI Input Giúp"
+description = "Tăng hồi máu tự động mặc định (+1.2 HP/giây) và +1.5 giáp tay hoàn thiện LV2."
+category = "defense"
+stat_modifiers = {
+"armor_flat": 1.5,
+"hp_regen_flat": 1.2
+}
+is_canon = true
+notes = "Đã chốt S10: Wireless Power Share, +1.2 HP/s hồi máu mặc định và +1.5 giáp."

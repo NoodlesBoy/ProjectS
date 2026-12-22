@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/wave_data.gd" id="1_s5w2"]
+
+[resource]
+script = ExtResource("1_s5w2")
+mission_id = "s5"
+wave_index = 2
+start_time = 54.0
+end_time = 108.0
+spawn_interval = 0.76
+max_active = 38
+enemy_weights = {
+"enemy_danang_crab": 0.26,
+"enemy_danang_golem": 0.24,
+"enemy_danang_lantern": 0.22,
+"enemy_danang_skimmer": 0.28
+}

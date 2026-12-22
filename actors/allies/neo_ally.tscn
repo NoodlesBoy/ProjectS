@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://actors/allies/neo_ally.gd" id="1_neo_ally"]
+
+[node name="NeoAlly" type="Node2D"]
+z_index = 2
+script = ExtResource("1_neo_ally")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 4
+hframes = 4
+vframes = 3
+offset = Vector2(0, -24)
+
+[node name="FallbackVisual" type="Node2D" parent="."]
+
+[node name="Scarf" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.92, 0.22, 0.28, 1)
+polygon = PackedVector2Array(-14, -10, 10, -10, 14, -2, -16, 4)
+
+[node name="Body" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.90, 0.94, 0.98, 1)
+polygon = PackedVector2Array(-8, -8, 8, -8, 10, 14, -10, 14)
+
+[node name="Hair" type="Polygon2D" parent="FallbackVisual"]
+color = Color(0.76, 0.80, 0.92, 1)
+polygon = PackedVector2Array(-10, -22, 10, -22, 8, -10, -8, -10)

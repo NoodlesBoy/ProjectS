@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RunUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/run_upgrade_data.gd" id="1_rng"]
+
+[resource]
+script = ExtResource("1_rng")
+id = "upg_quantum_rng"
+name = "Thuật Toán May Mắn"
+description_template = "+12% May Mắn (rương & vật phẩm hồi máu) và +10% sát thương chí mạng mỗi cấp."
+icon_path = "res://assets/icons/upg_quantum_rng.png"
+max_level = 5
+category = "utility"
+rarity = 2
+effects_per_level = {
+"crit_damage_pct": 0.1,
+"luck_pct": 0.12
+}

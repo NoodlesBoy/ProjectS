@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/mission_data.gd" id="1_s24m"]
+
+[resource]
+script = ExtResource("1_s24m")
+id = "s24"
+generation_id = "s24"
+title = "Màn 15 — S24: Thành Phố Dẫn Vào Hang Ổ"
+subtitle = "Hạ 2 Hộ Vệ Thành Phố và thức tỉnh Kỷ Nguyên Galaxy AI"
+region_name = "Hang ổ của iPhone"
+duration_sec = 175.0
+antenna_spawn_time = 60.0
+arena_half_size = Vector2(1400, 960)

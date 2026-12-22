@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WaveData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/wave_data.gd" id="1_wd"]
+
+[resource]
+script = ExtResource("1_wd")
+mission_id = "s8"
+wave_index = 3
+start_time = 100.0
+end_time = 160.0
+spawn_interval = 0.65
+max_active = 46
+enemy_weights = {
+"enemy_cave_bat": 0.36,
+"enemy_cavern_stalker": 0.34,
+"enemy_stalagmite_turret": 0.3
+}

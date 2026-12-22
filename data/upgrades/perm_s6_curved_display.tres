@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PermanentUpgradeData" format=3]
+
+[ext_resource type="Script" path="res://data/resources/permanent_upgrade_data.gd" id="1_i8t1n"]
+
+[resource]
+script = ExtResource("1_i8t1n")
+id = "perm_s6_curved_display"
+generation_id = "s6"
+name = "Quét Rộng 360"
+item_name = "Kính VR"
+description = "Mở rộng góc quét cận chiến lên 360°, tăng +2 giáp, +25 HP tối đa và +12% tầm đánh."
+category = "defense"
+stat_modifiers = {
+"arc_deg_flat": 245.0,
+"armor_flat": 2.0,
+"max_hp_flat": 25.0,
+"range_pct": 0.12
+}
+is_canon = true
+notes = "Đã chốt S6: Màn Hình Cong — Quét Rộng 360, Kính VR, +2 giáp, +25 HP tối đa và +12% tầm đánh."
