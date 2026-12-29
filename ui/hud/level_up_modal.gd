@@ -4,6 +4,8 @@ signal upgrade_selected(upgrade_id: String)
 signal upgrade_skipped()
 signal quiz_answered(is_correct: bool, question_id: String)
 
+@onready var _overlay: ColorRect = $Overlay
+@onready var _modal_panel: PanelContainer = %ModalPanel
 @onready var _quiz_view: VBoxContainer = %QuizView
 @onready var _quiz_topic_label: Label = %QuizTopicLabel
 @onready var _quiz_question_label: Label = %QuizQuestionLabel
@@ -16,10 +18,22 @@ signal quiz_answered(is_correct: bool, question_id: String)
 @onready var _upgrade_view: VBoxContainer = %UpgradeView
 @onready var _cards_box: BoxContainer = %CardsContainer
 
+const SCREEN_BLUR_SHADER_PATH: String = "res://shaders/screen_blur_dim.gdshader"
 const AUTO_ADVANCE_CORRECT_SEC: float = 1.0
 const AUTO_ADVANCE_WRONG_SEC: float = 1.15
+const CARD_FLY_IN_OFFSET_Y: float = 420.0
 
 var _active_choice_ids: Array[String] = []
+var _card_buttons: Array[Button] = []
+var _card_backs: Array[Control] = []
+var _card_flashes: Array[ColorRect] = []
+var _card_icons: Array[TextureRect] = []
+var _card_flipped: Array[bool] = []
+var _blur_material: ShaderMaterial = null
+var _is_selecting: bool = false
+var _flying_icon: TextureRect = null
+var _active_tweens: Array[Tween] = []
+
 var _current_question: QuizQuestionData = null
 var _quiz_mode_active: bool = false
 var _quiz_has_answered: bool = false
@@ -39,6 +53,7 @@ func _ready() -> void:
 	visible = false
 	set_process(false)
 	_init_feedback_styles()
+	_init_blur_material()
 	if _quiz_continue_btn != null:
 		_quiz_continue_btn.visible = false
 		_quiz_continue_btn.pressed.connect(_on_quiz_continue_pressed)
@@ -128,10 +143,67 @@ func _init_feedback_styles() -> void:
 	_style_wrong.content_margin_bottom = 8.0
 
 
+func _is_headless_env() -> bool:
+	return DisplayServer.get_name().begins_with("headless")
+
+
+func _init_blur_material() -> void:
+	if _overlay == null or _is_headless_env():
+		return
+	if ResourceLoader.exists(SCREEN_BLUR_SHADER_PATH):
+		var sh: Shader = load(SCREEN_BLUR_SHADER_PATH) as Shader
+		if sh != null:
+			_blur_material = ShaderMaterial.new()
+			_blur_material.shader = sh
+			_blur_material.set_shader_parameter("k", 0.0)
+			_overlay.material = _blur_material
+
+
+func _register_tween(tw: Tween) -> Tween:
+	tw.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	_active_tweens.append(tw)
+	return tw
+
+
+func _kill_active_tweens() -> void:
+	for tw: Tween in _active_tweens:
+		if tw != null and tw.is_valid():
+			tw.kill()
+	_active_tweens.clear()
+	if _flying_icon != null and is_instance_valid(_flying_icon):
+		_flying_icon.queue_free()
+		_flying_icon = null
+
+
+func _animate_backdrop_open() -> void:
+	if _overlay != null:
+		_overlay.visible = true
+		_overlay.color = Color(0.031, 0.027, 0.078, 0.86)
+	if _modal_panel != null:
+		_modal_panel.visible = true
+	if _is_headless_env():
+		return
+	if _blur_material != null:
+		_blur_material.set_shader_parameter("k", 0.0)
+		var tw := _register_tween(create_tween())
+		tw.tween_property(_blur_material, "shader_parameter/k", 1.0, 0.2).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+	elif _overlay != null:
+		_overlay.modulate.a = 0.0
+		var tw2 := _register_tween(create_tween())
+		tw2.tween_property(_overlay, "modulate:a", 1.0, 0.2)
+
+
 func show_choices(choices: Array, current_levels: Dictionary, quiz_question: QuizQuestionData = null) -> void:
+	_kill_active_tweens()
+	_is_selecting = false
 	for child: Node in _cards_box.get_children():
 		child.queue_free()
 	_active_choice_ids.clear()
+	_card_buttons.clear()
+	_card_backs.clear()
+	_card_flashes.clear()
+	_card_icons.clear()
+	_card_flipped.clear()
 
 	for idx: int in range(choices.size()):
 		var item: Variant = choices[idx]
@@ -153,10 +225,17 @@ func show_choices(choices: Array, current_levels: Dictionary, quiz_question: Qui
 		var next_lvl: int = mini(cur_lvl + 1, max_lvl)
 
 		_active_choice_ids.append(upg_id)
+		var slot_wrap := Control.new()
+		slot_wrap.custom_minimum_size = Vector2(400, 114)
+		slot_wrap.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		slot_wrap.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		var card_btn: Button = _create_choice_card(card_idx, upg_id, upg_name, upg_desc, next_lvl, max_lvl, icon_path, rarity)
-		_cards_box.add_child(card_btn)
+		card_btn.set_anchors_preset(Control.PRESET_FULL_RECT)
+		slot_wrap.add_child(card_btn)
+		_cards_box.add_child(slot_wrap)
 
 	visible = true
+	_animate_backdrop_open()
 	AudioManager.play_sfx("level_up", 0.0)
 
 	if quiz_question != null and not quiz_question.options.is_empty():
@@ -280,6 +359,8 @@ func _complete_quiz_transition() -> void:
 
 
 func cancel() -> void:
+	_kill_active_tweens()
+	_is_selecting = false
 	_auto_advance_countdown = -1.0
 	_quiz_mode_active = false
 	_quiz_has_answered = false
@@ -287,6 +368,11 @@ func cancel() -> void:
 	_current_question = null
 	set_process(false)
 	_active_choice_ids.clear()
+	_card_buttons.clear()
+	_card_backs.clear()
+	_card_flashes.clear()
+	_card_icons.clear()
+	_card_flipped.clear()
 	_option_buttons.clear()
 	var vp: Viewport = get_viewport()
 	if vp != null:
@@ -301,6 +387,13 @@ func cancel() -> void:
 		_quiz_feedback_box.visible = false
 	if _quiz_continue_btn != null:
 		_quiz_continue_btn.visible = false
+	if _overlay != null:
+		_overlay.visible = true
+		_overlay.modulate.a = 1.0
+	if _modal_panel != null:
+		_modal_panel.visible = true
+	if _blur_material != null:
+		_blur_material.set_shader_parameter("k", 0.0)
 	visible = false
 
 
@@ -316,10 +409,89 @@ func _show_upgrade_phase() -> void:
 	_current_question = null
 	_quiz_view.visible = false
 	_upgrade_view.visible = true
-	if _cards_box.get_child_count() > 0:
-		var first_btn: Control = _cards_box.get_child(0) as Control
-		if first_btn != null:
-			first_btn.grab_focus()
+	if _modal_panel != null:
+		_modal_panel.visible = true
+	_play_cards_intro_sequence()
+	if not _card_buttons.is_empty():
+		_card_buttons[0].grab_focus()
+
+
+func _play_cards_intro_sequence() -> void:
+	var n: int = _card_buttons.size()
+	if n <= 0:
+		return
+	if _is_headless_env():
+		for i: int in range(n):
+			_card_buttons[i].position = Vector2.ZERO
+			_card_buttons[i].scale = Vector2.ONE
+			_card_buttons[i].modulate.a = 1.0
+			if i < _card_backs.size():
+				_card_backs[i].visible = false
+			if i < _card_flipped.size():
+				_card_flipped[i] = true
+		return
+
+	# Step 2 + Step 3: Cards fly in from below sequentially face-down (?), then flip open!
+	for i: int in range(n):
+		var btn: Button = _card_buttons[i]
+		var back: Control = _card_backs[i] if i < _card_backs.size() else null
+		if back != null:
+			back.visible = true
+		_card_flipped[i] = false
+		btn.pivot_offset = Vector2(200.0, 57.0)
+		btn.position = Vector2(0.0, CARD_FLY_IN_OFFSET_Y)
+		btn.scale = Vector2.ONE
+		btn.modulate.a = 0.0
+
+		var fly_delay: float = 0.08 * float(i)
+		var tw_fly := _register_tween(create_tween())
+		tw_fly.tween_interval(fly_delay)
+		tw_fly.set_parallel(true)
+		tw_fly.tween_property(btn, "position:y", 0.0, 0.28).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		tw_fly.tween_property(btn, "modulate:a", 1.0, 0.14)
+
+		var flip_delay: float = fly_delay + 0.22
+		var card_idx: int = i
+		var tw_flip := _register_tween(create_tween())
+		tw_flip.tween_interval(flip_delay)
+		tw_flip.tween_property(btn, "scale:x", 0.0, 0.08).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+		tw_flip.tween_callback(func() -> void:
+			if card_idx < _card_backs.size() and is_instance_valid(_card_backs[card_idx]):
+				_card_backs[card_idx].visible = false
+			if card_idx < _card_flipped.size():
+				_card_flipped[card_idx] = true
+		)
+		tw_flip.tween_property(btn, "scale:x", 1.0, 0.09).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+		tw_flip.tween_callback(func() -> void:
+			if card_idx == 0 and not _is_selecting and _card_buttons.size() > 0 and is_instance_valid(_card_buttons[0]):
+				_on_card_highlighted(0)
+		)
+
+
+func _on_card_highlighted(target_idx: int) -> void:
+	if _is_selecting or _is_headless_env():
+		return
+	if target_idx < 0 or target_idx >= _card_buttons.size():
+		return
+	if target_idx < _card_flipped.size() and not _card_flipped[target_idx]:
+		return
+	# Step 4: Highlighted card bounces up & scales to 1.06x, others dim to 0.55 alpha
+	for i: int in range(_card_buttons.size()):
+		var btn: Button = _card_buttons[i]
+		if not is_instance_valid(btn):
+			continue
+		btn.pivot_offset = btn.size * 0.5 if btn.size.x > 1.0 else Vector2(200.0, 57.0)
+		var tw := _register_tween(create_tween().set_parallel(true))
+		if i == target_idx:
+			btn.z_index = 2
+			tw.tween_property(btn, "modulate:a", 1.0, 0.14)
+			tw.tween_property(btn, "scale", Vector2(1.06, 1.06), 0.42).set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
+			tw.tween_property(btn, "position:y", -10.0, 0.42).set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
+		else:
+			btn.z_index = 0
+			tw.tween_property(btn, "modulate:a", 0.55, 0.16)
+			tw.tween_property(btn, "scale", Vector2.ONE, 0.18).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+			tw.tween_property(btn, "position:y", 0.0, 0.18).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
 
 
 func is_in_quiz_phase() -> bool:
@@ -405,7 +577,15 @@ func _create_choice_card(
 	btn.add_theme_stylebox_override("focus", card_hover)
 	btn.add_theme_stylebox_override("pressed", card_hover)
 	btn.pressed.connect(func() -> void: _select_upgrade(upg_id))
-	btn.mouse_entered.connect(_on_hover)
+	btn.mouse_entered.connect(func() -> void:
+		_on_hover()
+		_on_card_highlighted(idx)
+	)
+	btn.focus_entered.connect(func() -> void: _on_card_highlighted(idx))
+	btn.resized.connect(func() -> void:
+		if is_instance_valid(btn) and btn.size.x > 1.0:
+			btn.pivot_offset = btn.size * 0.5
+	)
 
 	var margin: MarginContainer = MarginContainer.new()
 	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -490,14 +670,156 @@ func _create_choice_card(
 	desc_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	right_col.add_child(desc_lbl)
 
+	# Cyber Card Back overlay ('?' face-down card shown during Step 2 fly-in before Step 3 flip)
+	var card_back := PanelContainer.new()
+	card_back.set_anchors_preset(Control.PRESET_FULL_RECT)
+	card_back.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	card_back.visible = false
+	var back_sb := StyleBoxFlat.new()
+	back_sb.bg_color = Color(0.11, 0.08, 0.27, 0.99)
+	back_sb.border_width_left = 3
+	back_sb.border_width_top = 3
+	back_sb.border_width_right = 3
+	back_sb.border_width_bottom = 3
+	back_sb.border_color = Color(0.42, 0.36, 0.85, 1.0)
+	card_back.add_theme_stylebox_override("panel", back_sb)
+	var back_lbl := Label.new()
+	back_lbl.set_anchors_preset(Control.PRESET_FULL_RECT)
+	back_lbl.text = "?"
+	back_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	back_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	UiTypography.apply_head(back_lbl, 34, 4)
+	back_lbl.add_theme_color_override("font_color", Color(0.68, 0.62, 1.0, 0.95))
+	card_back.add_child(back_lbl)
+	btn.add_child(card_back)
+
+	# White stamp flash overlay for Step 5
+	var flash_rect := ColorRect.new()
+	flash_rect.set_anchors_preset(Control.PRESET_FULL_RECT)
+	flash_rect.color = Color(1.0, 1.0, 1.0, 0.0)
+	flash_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	btn.add_child(flash_rect)
+
+	_card_buttons.append(btn)
+	_card_backs.append(card_back)
+	_card_flashes.append(flash_rect)
+	_card_icons.append(icon_rect)
+	_card_flipped.append(false)
+
 	return btn
 
 
 func _select_upgrade(upgrade_id: String) -> void:
+	if _is_selecting:
+		return
 	AudioManager.play_ui("ui_click")
-	visible = false
+
+	if _is_headless_env():
+		visible = false
+		_active_choice_ids.clear()
+		upgrade_selected.emit(upgrade_id)
+		return
+
+	var chosen_idx: int = _active_choice_ids.find(upgrade_id)
+	if chosen_idx < 0 or chosen_idx >= _card_buttons.size():
+		visible = false
+		_active_choice_ids.clear()
+		upgrade_selected.emit(upgrade_id)
+		return
+
+	_is_selecting = true
 	_active_choice_ids.clear()
-	upgrade_selected.emit(upgrade_id)
+	_kill_active_tweens()
+
+	# Capture chosen icon texture & screen center BEFORE hiding modal
+	var chosen_icon: TextureRect = _card_icons[chosen_idx] if chosen_idx < _card_icons.size() else null
+	var icon_tex: Texture2D = chosen_icon.texture if chosen_icon != null else null
+	var from_center: Vector2 = chosen_icon.global_position + chosen_icon.size * 0.5 if chosen_icon != null else Vector2(270.0, 480.0)
+
+	# Step 5: Chosen card flashes bright white while unselected cards drop & fade out
+	var chosen_btn: Button = _card_buttons[chosen_idx]
+	chosen_btn.z_index = 4
+	chosen_btn.modulate.a = 1.0
+	if chosen_idx < _card_flashes.size():
+		var fl: ColorRect = _card_flashes[chosen_idx]
+		fl.color = Color(1.0, 1.0, 1.0, 0.92)
+		var tw_fl := _register_tween(create_tween())
+		tw_fl.tween_property(fl, "color:a", 0.0, 0.28).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+
+	for i: int in range(_card_buttons.size()):
+		if i == chosen_idx:
+			continue
+		var other_btn: Button = _card_buttons[i]
+		var tw_drop := _register_tween(create_tween().set_parallel(true))
+		tw_drop.tween_property(other_btn, "position:y", other_btn.position.y + 420.0, 0.30).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+		tw_drop.tween_property(other_btn, "modulate:a", 0.0, 0.26)
+
+	if _blur_material != null:
+		var tw_blur := _register_tween(create_tween())
+		tw_blur.tween_property(_blur_material, "shader_parameter/k", 0.0, 0.28)
+	elif _overlay != null:
+		var tw_ov := _register_tween(create_tween())
+		tw_ov.tween_property(_overlay, "modulate:a", 0.0, 0.28)
+
+	# Wait 0.28s for stamp flash + drop, then apply upgrade & arc icon into HUD slot!
+	var tw_seq := _register_tween(create_tween())
+	tw_seq.tween_interval(0.28)
+	tw_seq.tween_callback(func() -> void:
+		if _overlay != null:
+			_overlay.visible = false
+		if _modal_panel != null:
+			_modal_panel.visible = false
+		upgrade_selected.emit(upgrade_id)
+		_launch_flying_icon_to_hud(upgrade_id, icon_tex, from_center)
+	)
+
+
+func _launch_flying_icon_to_hud(upgrade_id: String, icon_tex: Texture2D, from_center: Vector2) -> void:
+	if icon_tex == null:
+		_is_selecting = false
+		visible = false
+		return
+
+	var parent_mission: Node = get_parent()
+	var hud: Node = parent_mission.get("_hud") if parent_mission != null else null
+	var target_center: Vector2 = Vector2(44.0, 62.0)
+	if hud != null and hud.has_method("get_upgrade_slot_screen_center"):
+		target_center = hud.call("get_upgrade_slot_screen_center", upgrade_id)
+
+	var icon := TextureRect.new()
+	icon.texture = icon_tex
+	icon.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+	icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	icon.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	icon.size = Vector2(48.0, 48.0)
+	icon.pivot_offset = icon.size * 0.5
+	icon.position = from_center - icon.pivot_offset
+	icon.scale = Vector2(1.25, 1.25)
+	add_child(icon)
+	_flying_icon = icon
+
+	# Step 6: Shrink icon & fly along a smooth parabolic arc into the HUD slot!
+	var tw_arc := _register_tween(create_tween())
+	tw_arc.tween_method(func(u: float) -> void:
+		if not is_instance_valid(icon):
+			return
+		var su: float = smoothstep(0.0, 1.0, u)
+		var pos: Vector2 = from_center.lerp(target_center, su)
+		pos.y -= 115.0 * sin(u * PI)
+		icon.position = pos - icon.pivot_offset
+		var s: float = lerpf(1.25, 0.62, su)
+		icon.scale = Vector2(s, s)
+	, 0.0, 1.0, 0.38)
+	tw_arc.tween_callback(func() -> void:
+		if is_instance_valid(icon):
+			icon.queue_free()
+		_flying_icon = null
+		if hud != null and hud.has_method("pulse_upgrade_slot"):
+			hud.call("pulse_upgrade_slot", upgrade_id)
+		_is_selecting = false
+		visible = false
+	)
 
 
 func _on_hover() -> void:

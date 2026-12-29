@@ -177,6 +177,7 @@ func update_upgrades(upgrade_summary: Array, active_weapon_ids: Array = []) -> v
 		slot.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		if idx < items.size():
 			var entry: Dictionary = items[idx]
+			slot.set_meta("upgrade_id", str(entry.get("id", "")))
 			slot.add_theme_stylebox_override("panel", _slot_style_filled)
 			var icon_box: Control = Control.new()
 			icon_box.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -388,3 +389,43 @@ func update_boat_hp(visible_flag: bool, hp: float = 0.0, max_hp: float = 1.0) ->
 func update_skill_pips(_states: Dictionary) -> void:
 	if _skill_pips_box != null:
 		_skill_pips_box.visible = false
+
+
+func _find_upgrade_slot_node(upgrade_id: String) -> Control:
+	if _item_icons_grid == null:
+		return null
+	var last_filled: Control = null
+	for ch: Node in _item_icons_grid.get_children():
+		if not (ch is Control):
+			continue
+		var ctrl := ch as Control
+		var meta_id: String = str(ctrl.get_meta("upgrade_id", ""))
+		if not meta_id.is_empty():
+			last_filled = ctrl
+			if meta_id == upgrade_id:
+				return ctrl
+	return last_filled
+
+
+func get_upgrade_slot_screen_center(upgrade_id: String) -> Vector2:
+	var slot: Control = _find_upgrade_slot_node(upgrade_id)
+	if slot != null:
+		var sz: Vector2 = slot.size if slot.size.x > 1.0 else ICON_SLOT_SIZE
+		return slot.global_position + sz * 0.5
+	if _item_icons_grid != null:
+		return _item_icons_grid.global_position + ICON_SLOT_SIZE * 0.5
+	return Vector2(44.0, 60.0)
+
+
+func pulse_upgrade_slot(upgrade_id: String) -> void:
+	var slot: Control = _find_upgrade_slot_node(upgrade_id)
+	if slot == null or not is_instance_valid(slot):
+		return
+	slot.pivot_offset = (slot.size if slot.size.x > 1.0 else ICON_SLOT_SIZE) * 0.5
+	slot.scale = Vector2(1.45, 1.45)
+	slot.modulate = Color(1.6, 1.5, 1.0, 1.0)
+	var tw: Tween = create_tween()
+	tw.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	tw.set_parallel(true)
+	tw.tween_property(slot, "scale", Vector2.ONE, 0.24).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tw.tween_property(slot, "modulate", Color.WHITE, 0.24)
